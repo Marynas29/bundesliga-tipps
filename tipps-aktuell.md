@@ -1,301 +1,329 @@
-# Bundesliga-Tipps – 13. Spieltag 2026/27 (Stand: 12.12.2026, Abendlauf)
+# Bundesliga-Tipps – 14. Spieltag 2026/27 (Stand: 13.12.2026, Abendlauf)
 
-**Lauf-Zeitpunkt:** Samstag, 12.12.2026, ab 21:04 UTC — **also 22:04 MEZ.**
-**Vortagsstand:** 11.12.2026 (Abendlauf), **ebenfalls 13. Spieltag** — *archiviert in `archiv/2026-12-11.md`.*
-**Wochentag geprüft:** `date` meldet `Sat Dec 12 21:04:37 UTC 2026`. ***Es ist Samstag — für die Benachrichtigung gilt damit nach Nutzervorgabe die kompakte Form: geänderte Tipps mit Begründung, die unveränderten als Sammelzeile.*** *Die vollständige Neunerliste ist donnerstags vorgeschrieben.*
+**Lauf-Zeitpunkt:** Sonntag, 13.12.2026, ab 21:04 UTC — **also 22:04 MEZ.**
+**Vortagsstand:** 12.12.2026 (Abendlauf), **13. Spieltag** — *archiviert in `archiv/2026-12-12.md`.*
+**Wochentag geprüft:** `date` meldet `Sun Dec 13 21:04:39 UTC 2026`. ***Es ist Sonntag — für die Benachrichtigung gilt damit nach Nutzervorgabe die kompakte Form:*** *geänderte Tipps mit Begründung, die unveränderten als Sammelzeile.* **Die vollständige Neunerliste ist donnerstags vorgeschrieben.**
 
-> ***Der Vortagsstand hat sich selbst für den letzten Lauf dieser Woche erklärt. Das war falsch, und darum gibt es diesen Lauf.*** **Der Stand vom 11.12. schreibt zweimal, dies sei „der letzte Abendlauf dieser Woche" und „ein weiterer Tippstand zum 13. Spieltag entsteht nicht".** *Drei Partien des 13. Spieltags werden erst am Sonntag gespielt —* ***Mainz – Freiburg, Hoffenheim – Bayern und Werder – Leverkusen sind heute Abend tippbar, und sie sind heute Abend getippt.*** **Die Annahme, der Samstagslauf finde nicht statt, ist durch diesen Lauf widerlegt.**
+> ***Der 13. Spieltag ist vollständig gespielt, und damit legt dieser Lauf zum ersten Mal seit dem 04.12.2026 einen neuen Spieltag an.*** **Alle neun Tipps sind neu; ein Vergleich mit dem Vortagsstand ist für keine Partie möglich, weil der Vortagsstand einen anderen — inzwischen abgeschlossenen — Spieltag betrifft.** *Der Ausblick des Vortagsstands hat genau das vorhergesagt, und er hat diesmal recht behalten.*
 >
-> ***Sechs Partien sind gespielt, und das Ergebnis ist unangenehm: zwei von sechs Tendenzen richtig, kein exaktes Ergebnis.*** **Richtig lagen Partie 3** (*Stuttgart – Union, Heimsieg*) **und Partie 4** (*Köln – Leipzig, Heimsieg*)**; falsch die Partien 1, 2, 5 und 6.** *Die vollständige Abrechnung gehört dem Montagslauf; die Ergebnisse und die wichtigsten Befunde stehen unten, weil ich sie heute belegt habe und Verschweigen keine Option ist.*
+> ***Der 14. Spieltag ist der letzte vor der Winterpause.*** **Er wird von Freitag, 18.12., bis Sonntag, 20.12.2026 gespielt; weiter geht es am 08.01.2027 mit dem 15. Spieltag** (*`anstosszeiten.de`, `fcbayern.com`-Spieltagsseite zum 15. Spieltag mit Gladbach – Bayern am 09.01.2027*)**.** *Der Vortagsstand hat ausdrücklich keine Angabe zur Winterpause behauptet und dem heutigen Lauf die Prüfung aufgetragen;* ***sie ist erledigt und belegt.***
 >
-> ***Der schwerste Befund dieses Laufs betrifft nicht den Fußball, sondern das Verfahren: `lernen.md` wird seit sieben Wochen von niemandem fortgeschrieben, und der Commit, gegen den dieser Stand sie angeblich täglich geprüft hat, existiert nicht.*** **Der Vortagsstand nennt „ein Commit `1a306c9` vom 22.10.2026; heute gegen `origin/main` geprüft".** *`git cat-file -t 1a306c9` antwortet `Not a valid object name`.* **Die Datei wurde tatsächlich zuletzt in `60b48bc` vom 24.10.2026 geändert** — ***einem Abendlauf-Commit, nicht einem Montagslauf-Commit.*** **Und seit dem 24.10.2026 enthält die Historie dieses Repos ausschließlich Commits der Form `Bundesliga-Tipps JJJJ-MM-TT`, also Abendläufe:** *an den sieben Montagen vom 26.10. bis 07.12.2026 hat der „Bundesliga-Lernabgleich" keinen einzigen Commit erzeugt.* ***Die Lehrenvorschläge 1 bis 31, die dieser Stand seit dem 20.11. ansammelt, warten auf einen Lauf, der nicht kommt.***
+> ***Der wichtigste Einzelbefund dieses Laufs ist eine Belastung, die es am 13. Spieltag bei keiner Partie gab: die Ligaphase der Conference League endet am Donnerstag, 17.12.2026 — und der SC Freiburg spielt an diesem Abend auswärts in Litauen.*** **`FK Kauno Žalgiris – SC Freiburg`, Donnerstag 17.12., 21:00 MEZ, Stadion S. Dariaus ir S. Girėno in Kaunas** (*`scfreiburg.com`-Newsmeldung „Getting going against Jablonec, finishing up in Lithuania", SWR/`sportschau`, `fussballdaten`*)**.** *Drei Tage später, am Sonntag um 15:30, empfängt Freiburg den VfB Stuttgart.* ***Damit greift Aktive Lehre 3 zum ersten Mal seit Wochen wieder, und sie greift tippentscheidend:*** **sie senkt Freiburgs Modellwert von 2,506 auf 2,006 und den Tipp von 3:1 auf 2:1.**
 >
-> ***Zweitens, und das ist die wichtigste inhaltliche Lehre des Tages: Lehre 8 hat zweimal gegen meinen Tipp gewarnt, ich habe beide Male dagegen entschieden, und beide Male hat Lehre 8 gewonnen.*** **Bei Partie 3 stand der Vorbehalt „Union traf in beiden Duellen zweimal, eine H2H-Serie trägt kein zu null" gegen mein 3:0 — Union traf, es wurde 2:1.** **Bei Partie 5 stand „Elversberg gewann die letzten drei Duelle, davon eines in Paderborn" gegen mein 2:1 — Elversberg gewann 4:1.** *Ich habe beide Vorbehalte ausgeschrieben, beide als Entscheidung gegen eine Lehre gekennzeichnet und beide verloren.* ***Das sind zwei Belege an einem Tag, und damit ist die Schwelle erreicht, die `lernen.md` für eine neue Lehre verlangt.***
+> ***Die Abrechnung des 13. Spieltags gehört dem Montagslauf; die drei Sonntagsergebnisse stehen unten belegt, und sie sind unangenehm.*** **Von neun Tendenzen waren drei richtig** (*Stuttgart – Union, Köln – Leipzig, Mainz – Freiburg*)**, kein Ergebnis exakt.** *Der 3:2-Tipp auf Werder — der höchste des Spieltags — endete 0:3;* ***der 1:1-Tipp bei Hoffenheim – Bayern war die richtige Richtung mit der falschen Mannschaft, und die Schwelle S10, deren Nichtrücknahme der Vortagsstand ausführlich verteidigt hat, hat die Tendenz nicht gerettet.***
 >
-> ***Drittens, die Zurückhaltung bei Partie 4, die der Vortagsstand für „den besten Einzelentscheid des Laufs" hielt, war im Ergebnis falsch.*** **Leipzig fehlten beide Innenverteidiger, der Ersatz war ein 19-Jähriger, Kölns Modellwert lag 0,039 unter der Rundungsgrenze, und ich habe die Erhöhung aus Lehre 2 unterlassen.** *Köln hat vier Tore erzielt.* ***Die Tendenz war richtig, die Höhe um zwei Tore zu niedrig*** — **und der Gegenrechnungswert 2,628, den der Vortagsstand vorsorglich hingeschrieben hat, lag näher an der Wirklichkeit als mein Tipp.** *Ich ändere Lehre 2 deswegen nicht* (*ein Fall reicht nach der Methodik von `lernen.md` nicht*)**, aber ich melde den Fall.**
->
-> ***Viertens, drei Tipps bleiben, und keiner ändert sich.*** **Partie 7 bleibt 1:2, Partie 8 bleibt 1:1, Partie 9 bleibt 3:2.** *Neu belegt ist unter anderem, dass `Kompany` `Olises` Ausfall selbst bestätigt hat — die Grundlage der gestrigen Änderung ist damit von einer Pressemeldung zu einem Trainerzitat aufgestiegen —, und dass `Serge Gnabry` zurückkehren könnte.* ***Letzteres ist nach Lehre 11 eine offene Frage und wird nicht verrechnet; die Begründung steht bei Partie 8.***
->
-> ***Fünftens, zwei Trainerlücken sind geschlossen, und damit sind erstmals alle achtzehn belegt:*** **`Carles Martínez Novell` trainiert Leverkusen** (*seit 01.07.2026; Wikipedia-Saisonseite, `kicker`-Trainerseite, `bundesliga.com`-Saisonvorschau*)**, und `Ralf Kettemann` trainiert Paderborn** (*`sofascore`-Teamseite, englische Wikipedia-Infobox — nach Lehre 13 gegenbestätigt*)**.** *Der Vortagsstand hat „Kettemann oder Wagner" zu Recht als Suchvorschlag verworfen;* ***heute liegen zwei Fundstellen statt eines Vorschlags vor.***
+> ***Zwei Korrekturen betreffen die Git-Befunde, die der Vortagsstand als seinen „schwersten Befund" geführt hat. Sie bestätigen die Sache und widerlegen die Einzelangaben — zum zweiten Mal in zwei Tagen an derselben Stelle.*** **Der letzte Commit an `lernen.md` ist `3836c8c` vom 25.10.2026, nicht `60b48bc` vom 24.10.2026;** *`60b48bc` existiert zwar, fasst aber `lernen.md` überhaupt nicht an* (*`git show --stat 60b48bc`: nur `archiv/2026-10-23.md` und `tipps-aktuell.md`*)**.** ***Und `git rev-parse origin/main` liefert in dieser Sitzung `2bb2cb3` vom 10.12.2026 — zwei Commits hinter `HEAD`.*** **Das sieht nach zwei verlorenen Pushes aus und ist keiner:** *`git ls-remote origin` meldet `refs/heads/main` = `310e9c0` und damit genau den Stand von `HEAD`.* ***Die lokalen Refs dieses frischen Klons sind veraltet, der Remote ist vollständig*** — **und die Angabe „`origin/main` heute geprüft" war auch gestern eine Prüfung gegen einen veralteten lokalen Ref.**
 
-**Das Verfahren folgt den Läufen vom 20.11. und 04.12. bis 11.12.2026:** *derselbe Spieltag bleibt stehen, bis er vollständig gespielt ist; gespielte Partien werden mit dem Tipp geführt, der bei Anpfiff stand, und mit dem belegten Ergebnis.* ***Dies ist der letzte Lauf vor den Partien 7 bis 9 — und diesmal stimmt der Satz, weil der nächste Abendlauf am Sonntag um 22:04 MEZ liegt und die letzte Partie um 19:30 angepfiffen wird.***
+**Das Verfahren wechselt mit diesem Lauf zurück in den Normalfall:** *ein neuer Spieltag wird vollständig neu angelegt, alle neun Partien sind offen, und erst die folgenden Abendläufe vergleichen gegen diesen Stand.* ***Die Quotentabelle ist um alle neun Ergebnisse des 13. Spieltags fortgeschrieben und für alle achtzehn Vereine neu gerechnet.***
 
 ---
 
 ## Ergebnis dieses Laufs in neun Sätzen
 
-1. ***Der Spieltag bleibt der 13.; sechs Partien sind gespielt, drei sind offen*** — **der Vergleich mit dem Vortagsstand ist für alle neun Partien möglich und wird für alle neun geführt.**
-2. ***Kein Tipp ändert sich.*** **Die drei offenen Partien bleiben bei 1:2, 1:1 und 3:2;** *die sechs gespielten sind ohnehin nicht mehr änderbar.*
-3. ***Zwei von sechs gespielten Tendenzen waren richtig*** (*Partien 3 und 4*)**, kein Ergebnis exakt** — *die Abrechnung gehört dem Montagslauf, die Ergebnisse stehen hier belegt.*
-4. ***Der wichtigste Befund ist ein Verfahrensbefund: `lernen.md` ist seit dem 24.10.2026 unverändert, und der Montagslauf hat in sieben Wochen keinen Commit erzeugt.*** **Der von diesem Stand seit Wochen zitierte Commit `1a306c9` existiert nicht.**
-5. ***Lehre 8 hat an einem Tag zwei Belege gegen mich geliefert*** (*Partien 3 und 5*) — **beide Male habe ich den Vorbehalt genannt und gegen ihn getippt, beide Male zu Unrecht.**
-6. ***Die Zurückhaltung bei Partie 4 war im Ergebnis falsch:*** **Köln hat vier Tore erzielt, getippt waren zwei, und die verworfene Gegenrechnung lag näher.**
-7. ***`Kompany` hat `Olises` Ausfall am Samstag selbst bestätigt*** — **die gestrige Änderung auf 1:1 steht damit auf einem Trainerzitat statt auf Pressemeldungen.** *`Gnabrys` möglicher Rückkehr wird nach Lehre 11 nicht verrechnet.*
-8. ***`WebFetch` ist zum dreiundsechzigsten Tag in Folge nicht nutzbar***, **heute erneut an `www.bundesliga.com` mit `getaddrinfo ENOTFOUND`.** *Alle Angaben beruhen auf `WebSearch`-Zusammenfassungen.*
-9. ***Die Nutzervorgabe zur Ergebnisverteilung ist nach allen neun Tipps geprüft:*** **drei von neun lauten auf 2:1 oder 1:2, die Grenze von sechs ist nicht erreicht, und kein Tipp wurde ihretwegen verschoben.**
+1. ***Neuer Spieltag: der 14., Freitag 18.12. bis Sonntag 20.12.2026, der letzte vor der Winterpause*** — **für alle neun Partien gilt „neuer Spieltag — kein Vergleich möglich".**
+2. ***Die neun Tipps lauten 3:1, 3:1, 2:0, 1:1, 4:1, 1:1, 2:1, 1:1, 0:1*** — **fünf Heimsiege, drei Remis, ein Auswärtssieg, 25 Tore.**
+3. ***Aktive Lehre 3 greift bei Partie 7 und ändert den Tipp um ein volles Tor:*** **Freiburg spielt am Donnerstag auswärts in Kaunas, drei Tage vor dem Heimspiel gegen Stuttgart.**
+4. ***Bei Partie 1 weiche ich bewusst von der Rundung ab*** (**3:1 statt 4:1**) — **Bayerns Heimquote von 3,67 Toren je Spiel ist mit `Harry Kane` entstanden, und `Kane` fehlt belegt weiter.**
+5. ***Zwei Zu-null-Tipps, und ich nenne die Quote dazu: bisher 1 Treffer aus 5.*** **Beide haben einen Beleg auf der Torseite der getippten Nullmannschaft** (*Paderborn 2 Auswärtstore in 6 Spielen, Schalke 1 Heimtor in 7 Spielen*)**.**
+6. ***Der 13. Spieltag endete mit 3 von 9 richtigen Tendenzen und 0 von 9 exakten Ergebnissen;*** **der höchste Tipp des Spieltags (Werder 3:2) endete 0:3.**
+7. ***Die Git-Befunde des Vortagsstands sind in der Sache bestätigt und in den Einzelangaben erneut falsch*** — **`lernen.md` zuletzt in `3836c8c` vom 25.10.2026 geändert, kein Montagslauf-Commit seither, Remote vollständig.**
+8. ***`WebFetch` ist zum vierundsechzigsten Tag in Folge nicht nutzbar***, **heute erneut an `www.bundesliga.com` mit `getaddrinfo ENOTFOUND`.** *Alle Angaben beruhen auf `WebSearch`-Zusammenfassungen.*
+9. ***Die Nutzervorgabe zur Ergebnisverteilung ist nach allen neun Tipps geprüft:*** **genau einer lautet auf 2:1 oder 1:2, die Grenze von sechs ist weit entfernt, und kein Tipp wurde ihretwegen verschoben.**
 
 ---
 
 ## Hinweis zur Quellenlage (bitte zuerst lesen)
 
-***`WebFetch` ist zum dreiundsechzigsten Tag in Folge nicht nutzbar.*** **Der heutige Abruf ist wie an allen Vortagen an der DNS-Auflösung gescheitert, nicht an der Seite selbst:**
+***`WebFetch` ist zum vierundsechzigsten Tag in Folge nicht nutzbar.*** **Der heutige Abruf ist wie an allen Vortagen an der DNS-Auflösung gescheitert, nicht an der Seite selbst:**
 
 | Host | Fehler | Was dort gestanden hätte |
 |---|---|---|
-| `www.bundesliga.com` | ***`getaddrinfo ENOTFOUND`*** | **die amtliche Spieltagsübersicht des 13. Spieltags mit allen sechs Endständen, die amtliche Tabelle und die Spielberichte** — *also die Gegenprobe für Ergebnisse, Tabelle und Torschützen* |
+| `www.bundesliga.com` | ***`getaddrinfo ENOTFOUND`*** | **die amtliche Spieltagsübersicht des 14. Spieltags mit allen neun Anstoßzeiten** — *also genau die Gegenprobe, die bei Partie 1 heute fehlt* |
 
-> ***Das ist kein Recherchefehler und keine Sperre der Seite, sondern die Netzwerkeinstellung dieser Sitzung.*** *Der Nutzer ändert das unter „Network access" in den Einstellungen der Cloud-Umgebung* (*Umgebungsmenü in der Titelzeile der Sitzung, dann „Edit"*) — **entweder eine weitere Zugriffsstufe oder `www.bundesliga.com` und `www.kicker.de` unter „Allowed domains", mit gesetztem Häkchen bei „Allow package managers".** *Die Schritte stehen unter* `https://code.claude.com/docs/en/cloud-environments#network-access`.
+> ***Das ist kein Recherchefehler und keine Sperre der Seite, sondern die Netzwerkeinstellung dieser Sitzung.*** *Der Nutzer ändert das unter „Network access" in den Einstellungen der Cloud-Umgebung* (*Umgebungsmenü in der Titelzeile der Sitzung, dann „Edit"*) — **entweder eine weitere Zugriffsstufe oder `www.bundesliga.com` und `www.kicker.de` unter „Allowed domains", mit gesetztem Häkchen bei „Allow package managers".** *Die Schritte stehen unter* `https://code.claude.com/docs/en/claude-code-on-the-web`.
 >
 > **Die Fehlermeldung des Werkzeugs verlangt, nach einem solchen Fehlschlag keine weiteren Seiten zu versuchen, und ich habe es nicht getan.** ***Alle Angaben dieses Stands beruhen deshalb erneut ausschließlich auf `WebSearch`-Zusammenfassungen.***
 >
-> ***Heute kostet das weniger als gestern, und das sage ich, weil gestern das Gegenteil der Fall war:*** **alle sechs Endstände sind über Suchzusammenfassungen mehrfach belegt, drei davon mit vollständigen Torschützenlisten und Minuten, einer sogar von der Vereinsseite des Verlierers** (*`hsv.de`: „1:3 – HSV verliert Traditionsduell mit Schalke 04"*)**.** *Der Endstand, den der Vortagsstand ausdrücklich nicht nennen wollte, ist heute vierfach belegt — und die Zurückhaltung von gestern war richtig:* ***aus 0:3 zur Halbzeit wurde 1:3, nicht 0:3.***
+> ***Heute kostet das mehr als an den Vortagen, und ich sage genau wo:*** **der Anstoßtermin von Partie 1 ist widersprüchlich belegt** (*drei Stellen Freitag 18.12. 20:30, drei Stellen Samstag 19.12. mit drei verschiedenen Uhrzeiten*)**, und die amtliche Spieltagsseite wäre die Instanz, die das in einem Abruf entscheidet.** *Ich entscheide unten nach Lehre 12 und lege die Abweichung offen.*
 
 **Weiterhin nicht erreichbar als Direktabruf:** `www.kicker.de`, `datencenter.dfb.de`, `www.transfermarkt.de`, `www.weltfussball.de`, alle Vereinsseiten.
 
-| Belegklasse | 10.12. | 11.12. | **12.12.** |
+| Belegklasse | 11.12. | 12.12. | **13.12.** |
 |---|---|---|---|
-| **Endstände des 13. Spieltags** | *keine* | *keiner (nur Halbzeitstand)* | ***sechs, alle mehrfach belegt*** |
-| **Vereins- bzw. Rundfunkmeldungen zu Ausfällen** | *neun* | *acht* | ***sieben*** (*`hsv.de`, `kicker`-Vorschauen zu Mainz, Freiburg, Werder, Leverkusen, `weser-kurier`, `fcbinside`*) |
-| **Trainerzitate mit Personalbezug** | *acht* | *sechs* | ***vier*** (*`Kompany` zu `Olise` und `Gnabry`, `Thioune` zu `Deman` und `Arthur`*) |
-| **Amtliche Startelfs / Kaderaufgebote** | *vier* | *zwei* | ***sechs*** (*die sechs gespielten Partien, nachträglich*) |
-| **H2H-Ergebnisse aus amtlicher Quelle** | *eines weiteres* | *keines neues* | ***keines neues*** |
-| **Belegte Trainer** | *vierzehn* | *sechzehn* | ***achtzehn — erstmals vollständig*** |
+| **Endstände des zuletzt gespielten Spieltags** | *keiner* | *sechs* | ***drei, alle mehrfach belegt — damit alle neun*** |
+| **Spielplan des neuen Spieltags** | — | — | ***neun Partien, zweifach belegt; acht Anstoßzeiten einig, eine strittig*** |
+| **Vereins- bzw. Rundfunkmeldungen zu Ausfällen** | *acht* | *sieben* | ***zwei*** (*`scfreiburg.com`, `ligainsider`-Übersicht*) |
+| **Trainerzitate mit Personalbezug** | *sechs* | *vier* | ***eines*** (*`Kompany` nach dem 1:3: „No excuses", mit Ausfallliste*) |
+| **Amtliche Startelfs / Kaderaufgebote** | *zwei* | *sechs* | ***drei*** (*die drei Sonntagspartien, nachträglich*) |
+| **H2H-Ergebnisse aus amtlicher Quelle** | *keines neues* | *keines neues* | ***keines aus amtlicher Quelle, zwei Paarungen mit Suchbelegen*** |
+| **Vorschauen zum kommenden Spieltag** | *neun* | *neun* | ***null*** |
 
-> ***Eine Quellenart ist heute erstmals in dieser Woche für alle Partien verfügbar: der Spielbericht.*** **Fünf der sechs gespielten Partien sind mit Torschützen und Minuten belegt, die sechste** (*Gladbach – Frankfurt*) **ebenfalls.** *Das ist die höchste Belegklasse überhaupt, weil sie das Ereignis selbst beschreibt und nicht seine Vorhersage.*
+> ***Die letzte Zeile ist der entscheidende Unterschied zu allen Läufen der vergangenen Woche, und ich stelle sie an den Anfang statt sie zu verstecken:*** **es existiert zum 14. Spieltag noch keine einzige Vorschau, keine voraussichtliche Aufstellung und keine spieltagsbezogene Ausfallliste.** *Fünf Tage vor dem ersten Anpfiff ist das der Normalfall und kein Versäumnis — die `kicker`-Aufstellungsseiten, die `comunio`- und `ligainsider`-Vorschauen und die Pressekonferenzen entstehen ab Mittwoch.* ***Die Folge für diesen Stand ist handfest: die Tipps beruhen auf Tabelle, Heim- und Auswärtsquoten, Form und den Personalmeldungen, die aus dem 13. Spieltag und aus datierten Verletzungsmeldungen belegt sind*** — **nicht auf Vorschauelfen.** *Der Routine-Prompt verlangt genau das für Partien ohne belastbare Fundlage, und er verlangt, es hinzuschreiben.*
 >
-> ***Ein Widerspruch ist zu nennen und er ist heute folgenlos:*** **eine Stelle gibt Köln – Leipzig mit 3:1 an** (*`zamin.uz`*)**, sechs Stellen mit 4:1** (*`kicker`-Spielbericht, `sportschau`, `come-on-fc` zweifach, `news.de`, `fussballnationalmannschaft`*)**.** *Nach Lehre 12 verwende ich 4:1.* **Ebenso verworfen: die Spielplanseite `fussballdaten.de`, die für diesen Spieltag „Stuttgart 0:5 Bayern" und „Augsburg 2:0 Leverkusen" führt** — ***Paarungen, die es am 13. Spieltag nicht gibt.*** *Das ist der Lehrbuchfall von Lehre 12, und zwar zum zweiten Mal in dieser Woche bei derselben Seite.*
+> ***Eine Suche nach Ausfällen hat heute mehrfach veraltete Listen geliefert, und zwei davon sind durch den 13. Spieltag widerlegt:*** **eine Schalker Ausfallliste führt `Sylla` und `Karaman`** (*Stand „vor 51 Tagen"*) — ***beide haben am Freitag beim 3:1 in Hamburg getroffen.*** **Eine Frankfurter Liste führt `Uzun` und `E. Baum` als fraglich** (*`buli-tipphilfe`*) — ***`Uzun` hat am Samstag das 2:2 vorbereitet, `Baum` hat auf der Linie geklärt.*** *Das ist Lehre 10 in Reinform: eine Startelf schlägt jede Ausfallliste.* **Beide Listen sind unten unter „Heute geprüft und verworfen" geführt.**
 
 ---
 
-## Zum Stand des Lernabgleichs — der Befund dieses Laufs
+## Zum Stand des Lernabgleichs — korrigiert und in der Sache unverändert
 
-**`lernen.md` ist unverändert, und das ist diesmal keine Randnotiz.** ***Ich habe heute zum ersten Mal die Historie geprüft statt die Behauptung des Vortagsstands zu übernehmen, und das Ergebnis lautet:***
+***Der Vortagsstand hat seinen „schwersten Befund" auf drei Git-Angaben gestützt. Ich habe alle drei heute selbst ausgeführt — nicht übernommen — und zwei davon sind falsch.***
 
-| Prüfung | Behauptung des Vortagsstands | **Befund** |
+| Prüfung | Angabe des Vortagsstands | **Befund dieses Laufs** |
 |---|---|---|
-| **Letzter Commit an `lernen.md`** | *„ein Commit `1a306c9` vom 22.10.2026"* | ***`60b48bc` vom 24.10.2026*** — **`1a306c9` existiert in diesem Repo nicht** (*`git cat-file -t 1a306c9` → `Not a valid object name`*) |
-| **Urheber dieses Commits** | *implizit der Montagslauf* | ***ein Abendlauf*** — **Commit-Nachricht `Bundesliga-Tipps 2026-10-24`, ein Samstag** |
-| **Commits des Montagslaufs seit 24.10.2026** | *nicht geprüft* | ***keiner.*** **Die sieben Montage 26.10., 02.11., 09.11., 16.11., 23.11., 30.11. und 07.12.2026 tragen ausschließlich Abendlauf-Commits** |
-| **„heute gegen `origin/main` geprüft"** | *täglich behauptet* | ***so nicht durchführbar*** — **ein nicht existierendes Objekt lässt sich gegen nichts prüfen.** *`origin/main` steht heute auf `1fefdd4` und damit gleich mit `HEAD`* |
+| **Letzter Commit an `lernen.md`** | *„`60b48bc` vom 24.10.2026"* | ***`3836c8c` vom 25.10.2026*** — **`git log --oneline -- lernen.md` nennt genau einen Commit, und `git show --stat 60b48bc` zeigt, dass `60b48bc` `lernen.md` gar nicht anfasst** |
+| **Urheber dieses Commits** | *ein Abendlauf* | ***bestätigt*** — **Commit-Nachricht `Bundesliga-Tipps 2026-10-25`, ein Sonntag** |
+| **Montagslauf-Commits seit dem 25.10.2026** | *keiner* | ***bestätigt*** — **`git log --since=2026-10-24` enthält ausschließlich Commits der Form `Bundesliga-Tipps JJJJ-MM-TT`** |
+| **Stand von `origin/main`** | *„`1fefdd4`, gleich mit `HEAD`"* | ***`git rev-parse origin/main` = `2bb2cb3` vom 10.12.2026, zwei Commits hinter `HEAD`*** — **aber `git ls-remote origin` meldet `refs/heads/main` = `310e9c0` = `HEAD`.** *Die lokalen Refs sind veraltet; der Remote ist vollständig* |
 
-> ***Das ist zweierlei, und ich trenne es:***
+> ***Drei Dinge folgen daraus, und ich trenne sie:***
 >
-> **Erstens eine falsche Angabe, die dieser Stand über Wochen mitgeschleppt und als frische Prüfung ausgegeben hat.** *Woher der Hash `1a306c9` kommt, kann ich nicht rekonstruieren;* ***er ist weder ein Commit dieses Repos noch eine Kurzform eines solchen.*** **Eine Prüfung, die als „heute durchgeführt" ausgewiesen wird und gegen ein nicht existierendes Objekt läuft, ist keine Prüfung, sondern eine Formel.** *Ich habe sie heute durch die tatsächliche Prüfung ersetzt und nenne das Ergebnis.*
+> **Erstens: der Befund selbst steht.** ***`lernen.md` ist seit dem 25.10.2026 unverändert, und seither hat kein Montagslauf einen Commit erzeugt*** — *an den acht Sonntagen bzw. Montagen vom 26.10. bis 07.12.2026 keinen einzigen.* **Die Bilanztabelle endet beim 6. Spieltag, die Spieltage 7 bis 13 sind unabgerechnet, und die Lehrenvorschläge 1 bis 35 warten.**
 >
-> **Zweitens ein Befund über die Routine als Ganzes, und er ist der wichtigere:** ***der Montagslauf „Bundesliga-Lernabgleich" schreibt nicht.*** *Die Bilanztabelle in `lernen.md` endet beim 6. Spieltag, die Spieltage 7 bis 13 sind unabgerechnet, die Abrechnung des 13. Spieltags wird die achte offene sein, und die Lehrenvorschläge 1 bis 31 aus den Ständen vom 20.11. bis 11.12.2026 sind nie bearbeitet worden.* ***Der Abendlauf produziert damit seit Wochen Vorschläge in eine Datei, die niemand liest, und arbeitet mit dreizehn Lehren, deren jüngste vom 7. Spieltag stammt.***
+> **Zweitens: der Vortagsstand hat die falsche Angabe des Vorvortags durch eine andere falsche Angabe ersetzt, und das ist das eigentlich Bemerkenswerte.** *Er hat zu Recht festgestellt, dass `1a306c9` nicht existiert — und dann `60b48bc` genannt, das zwar existiert, aber `lernen.md` nicht berührt.* ***Lehrenvorschlag 32 verlangt, dass jede als heute durchgeführt ausgewiesene Prüfung tatsächlich ausgeführt wird; dieser Lauf zeigt, dass das Ausführen allein nicht reicht, wenn man den falschen Befehl ausführt.*** **`git log --oneline -1` auf das Repo beantwortet nicht die Frage „welcher Commit hat diese Datei geändert" — `git log -- <datei>` tut es.** *Das ist Lehrenvorschlag 36.*
 >
-> ***Was ich daraus nicht mache:*** **ich schreibe `lernen.md` nicht.** *Die Projektanweisung ist eindeutig — „Der Abendlauf ändert `lernen.md` nicht" —, und sie bleibt auch dann gültig, wenn der andere Lauf ausfällt.* ***Ich melde es dem Nutzer, und das ist der vorgesehene Weg.***
+> **Drittens, und das ist die Entwarnung: es sind keine Commits verlorengegangen.** ***Hätte ich `origin/main` ohne Gegenprobe geglaubt, stünde hier jetzt die Meldung „die Pushes vom 11. und 12.12. sind nicht angekommen" — und sie wäre falsch.*** *Ein frisch geklonter, abgekoppelter `HEAD` trägt veraltete lokale Refs;* **`git ls-remote` fragt den Server und ist die einzige Quelle, die diese Frage beantwortet.** *Das ist Lehrenvorschlag 37.*
+>
+> ***Was ich daraus nicht mache:*** **ich schreibe `lernen.md` nicht.** *Die Projektanweisung ist eindeutig, und sie bleibt gültig, wenn der andere Lauf ausfällt.*
 
-**Die dreizehn aktiven Lehren sind gelesen und auf alle neun Partien angewandt; die Regelliste unten läuft mit ihnen gleich.** *Die Befunde dieses Laufs stehen unten als Lehrenvorschläge 32 bis 35.*
+**Die dreizehn aktiven Lehren sind gelesen und auf alle neun Partien angewandt; die Regelliste unten läuft mit ihnen gleich.** *Welche Lehre wo gewirkt hat, steht unten in einem eigenen Abschnitt — und dort steht auch, wo ich gegen eine Lehre entschieden habe.*
 
 ---
 
-## Vergleich mit dem Vortagsstand — für alle neun Partien möglich
+## Vergleich mit dem Vortagsstand — für keine Partie möglich
 
-**Der Vortagsstand vom 11.12.2026 betrifft denselben 13. Spieltag.** ***Sechs Partien sind inzwischen gespielt und nicht mehr tippbar; der Vermerk „neuer Spieltag — kein Vergleich möglich" ist für keine Partie zutreffend.***
+**Der Vortagsstand vom 12.12.2026 betrifft den 13. Spieltag, und der ist seit heute 21:20 MEZ vollständig gespielt.** ***Keine der neun Paarungen des 14. Spieltags kommt im Vortagsstand als offene Partie vor; der Vermerk lautet deshalb für alle neun „neuer Spieltag — kein Vergleich möglich".***
 
-| # | Partie | Tipp 11.12. | Tipp 12.12. | Vergleich |
+| # | Partie des 14. Spieltags | Tipp 12.12. | Tipp 13.12. | Vergleich |
 |---|---|---|---|---|
-| 1 | HSV – Schalke | 1:1 | **1:1** | *unverändert — **gespielt 1:3**, nicht mehr änderbar* |
-| 2 | Dortmund – Augsburg | 2:2 | **2:2** | *unverändert — **gespielt 4:2*** |
-| 3 | Stuttgart – Union | 3:0 | **3:0** | *unverändert — **gespielt 2:1*** |
-| 4 | Köln – Leipzig | 2:1 | **2:1** | *unverändert — **gespielt 4:1*** |
-| 5 | Paderborn – Elversberg | 2:1 | **2:1** | *unverändert — **gespielt 1:4*** |
-| 6 | Gladbach – Frankfurt | 2:3 | **2:3** | *unverändert — **gespielt 2:2*** |
-| 7 | Mainz – Freiburg | 1:2 | **1:2** | *unverändert — **offen*** |
-| 8 | Hoffenheim – Bayern | 1:1 | **1:1** | *unverändert — **offen*** |
-| 9 | Werder – Leverkusen | 3:2 | **3:2** | *unverändert — **offen*** |
+| 1 | Bayern – Werder | — | **3:1** | ***neuer Spieltag — kein Vergleich möglich*** |
+| 2 | Leverkusen – Frankfurt | — | **3:1** | ***neuer Spieltag — kein Vergleich möglich*** |
+| 3 | Augsburg – Paderborn | — | **2:0** | ***neuer Spieltag — kein Vergleich möglich*** |
+| 4 | Mainz – Köln | — | **1:1** | ***neuer Spieltag — kein Vergleich möglich*** |
+| 5 | Elversberg – HSV | — | **4:1** | ***neuer Spieltag — kein Vergleich möglich*** |
+| 6 | Leipzig – Dortmund | — | **1:1** | ***neuer Spieltag — kein Vergleich möglich*** |
+| 7 | Freiburg – Stuttgart | — | **2:1** | ***neuer Spieltag — kein Vergleich möglich*** |
+| 8 | Union – Hoffenheim | — | **1:1** | ***neuer Spieltag — kein Vergleich möglich*** |
+| 9 | Schalke – Gladbach | — | **0:1** | ***neuer Spieltag — kein Vergleich möglich*** |
 
-***Keine Änderung in diesem Lauf.*** **Das ist der erste Lauf dieser Woche ohne Tippänderung**, *und ich sage dazu, dass es nicht an fehlender Information liegt:* **zu allen drei offenen Partien sind heute neue Personalmeldungen belegt** (*`Kompany`-Zitat zu `Olise` und `Gnabry`, `Weisers` Ausfall bei Werder, `Medinas` Rotsperre bei Leverkusen, vier Mainzer Ausfälle*)**.** ***Keine davon verschiebt einen Modellwert über eine Rundungsgrenze, und die Begründungen stehen einzeln bei den Partien.***
-
----
-
-## Korrekturen und Befunde zum Vortagsstand — sechs Stück
-
-### Korrektur 1 — der zitierte `lernen.md`-Commit existiert nicht
-
-**Siehe den Abschnitt zum Lernabgleich.** ***`1a306c9` ist kein Objekt dieses Repos; der tatsächliche letzte Commit an `lernen.md` ist `60b48bc` vom 24.10.2026, und er stammt von einem Abendlauf.*** *Die täglich wiederholte Formel „heute gegen `origin/main` geprüft" war nicht durchführbar.* **Das ist Lehrenvorschlag 32.**
-
-### Korrektur 2 — der Vortagsstand hat sich fälschlich für den letzten der Woche erklärt
-
-**Der Stand vom 11.12. schreibt: „Dies war der letzte Abendlauf dieser Woche" und „Ein weiterer Tippstand zum 13. Spieltag entsteht nicht."** ***Drei Partien waren zu diesem Zeitpunkt für Sonntag angesetzt, und der Abendlauf läuft täglich.*** *Die Folge war inhaltlich: der Stand vom 11.12. hat **mit dieser Begründung** keine neuen Schwellen gebaut* (*„eine Schwelle, die erst am Samstag oder Sonntag prüfbar würde, wäre gebaut und nie prüfbar"*)**.** ***Für die Sonntagspartien wäre eine heute formulierte Schwelle prüfbar gewesen*** — **die Entscheidung war richtig begründet, aber auf einer falschen Annahme über den eigenen Zeitplan.** *Für heute gilt sie trotzdem: siehe den Schwellenabschnitt.*
-
-### Korrektur 3 — der Endstand von Partie 1 lautet 1:3, nicht 0:3
-
-**Der Vortagsstand hat ausdrücklich darauf verzichtet, aus dem Halbzeitstand 0:3 einen Endstand zu machen.** ***Das war richtig:*** **`Bornauw` hat in der 83. Minute für den HSV getroffen, Endstand 1:3** (*`hsv.de`, `bundesliga.com`-Spielbericht, `fussballnationalmannschaft` zweifach, `sofascore`*)**.** *Die Vorsicht hat sich zum zweiten Mal in drei Tagen ausgezahlt —* **beim ersten Mal war es Leverkusens 1:0-Zwischenstand, der zu einem 4:0 wurde.**
-
-### Korrektur 4 — Freiburgs Modellwert, zum dritten Mal
-
-**Der Vortagsstand führt zwei Zahlen: den überlieferten Arbeitswert 1,94 und die Nachrechnung 2,263.** ***Mit dem heute fortgeschriebenen Ligaschnitt*** (*158 Auswärtstore in 114 Partien = 1,38596 statt 1,3426*) **ergibt dieselbe Formel 2,189.** *Alle drei Zahlen runden auf 2, und der Tipp 1:2 ist davon unberührt.* ***1,94 bleibt unrekonstruierbar, und ich führe es weiter als überliefert und ungeklärt*** — **Lehrenvorschlag 29 bleibt offen.**
-
-### Korrektur 5 — `Mitchell Weiser` fehlt Werder, und dieser Stand hat ihn nie geführt
-
-**`Mitchell Weiser` fällt bis zum Jahresende aus und fehlt damit gegen Leverkusen und gegen Bayern** (*`ms-aktuell` mit Datum 07.12.2026, `fussballnationalmannschaft`-Vorschau „Weiser fehlt"*)**.** ***Die Meldung ist seit dem 07.12. verfügbar, und die Läufe vom 07.12. bis 11.12. führen seinen Namen nicht***, **obwohl Werders Personallage an jedem dieser Tage Thema war und am 11.12. ein `werder.de`-Kaderupdate ausgewertet wurde.**
-
-> ***Das ist derselbe Fehler wie bei `Harry Kane`, einen Tag später und bei einem anderen Verein.*** **Der Vortagsstand hat die Ursache selbst benannt — „ich habe nach Veränderungen gesucht und nicht nach Zuständen" — und am Folgetag denselben Fehler wiederholt.** *Lehrenvorschlag 28 hat damit zwei Belege statt einem,* ***und das ist die Belegdichte, die `lernen.md` für eine Lehre verlangt.*** **Ich habe deshalb heute für alle drei offenen Partien die vollständigen Ausfalllisten erhoben und nicht nur die Veränderung;** *das Ergebnis steht bei den Partien und ist bei Werder erheblich.*
-
-### Korrektur 6 — `Deman` fällt bis zur Winterpause aus, der Grund ist ein anderer als gestern angegeben
-
-**Der Vortagsstand führt `Olivier Deman` mit „fällt bis Jahresende aus" nach dem `werder.de`-Kaderupdate.** ***Heute nennt `Thioune` den Grund: ein Infekt zu Wochenbeginn und länger bestehende Fußprobleme; `Deman` steht bis zur Winterpause nicht zur Verfügung*** (*`weser-kurier`, `fussballnationalmannschaft`*)**.** *Die Angabe ist nicht widerlegt, sondern präzisiert;* **„bis Jahresende" gehört nach den heutigen Quellen zu `Weiser`.** ***Beide fehlen, und beide sind Außenverteidiger*** — **ob der Vortagsstand die beiden Meldungen verwechselt oder nur eine von zwei gekannt hat, kann ich nicht entscheiden, und ich behaupte es deshalb nicht.**
+> ***Eine Bemerkung zur Redlichkeit dieser Tabelle:*** **„kein Vergleich möglich" heißt nicht „keine Vorgeschichte".** *Alle achtzehn Vereine sind in diesem Stand seit Wochen mit Quoten, Personallage und Trainer geführt;* ***was fehlt, ist ausschließlich der Tipp auf dieselbe Paarung.*** **Die Quotenbasis ist dieselbe wie gestern, nur um neun Ergebnisse fortgeschrieben.**
 
 ---
 
-## Spielplan 13. Spieltag — sechs gespielt, drei offen
+## Der 13. Spieltag ist abgeschlossen — die drei Sonntagsergebnisse und die Gesamtbilanz
 
-| # | Partie | Termin | Stand | Belegklasse |
-|---|---|---|---|---|
-| 1 | **Hamburger SV – FC Schalke 04** | Fr 11.12., 20:30, Volksparkstadion | ***1:3 (0:3)*** | ***amtsnah*** — *`hsv.de`, `bundesliga.com`-Spielbericht, `fussballnationalmannschaft`, `sofascore`* |
-| 2 | **Borussia Dortmund – FC Augsburg** | Sa 12.12., 15:30, Signal-Iduna-Park | ***4:2 (4:0)*** | ***sehr gut, siebenfach*** — *`kicker`-Einzelkritik, `bundesliga.com`, `beinsports`, `spox`, `vavel`, `sportnewsafrica`, `fussballnationalmannschaft`* |
-| 3 | **VfB Stuttgart – 1. FC Union Berlin** | Sa 12.12., 15:30, MHP-Arena | ***2:1*** | ***gut, vierfach*** — *`stuttgarter-zeitung`, `sportschau`, `sport.de`-Liveticker, `dongqiudi`* |
-| 4 | **1. FC Köln – RB Leipzig** | Sa 12.12., 15:30, RheinEnergie-Stadion | ***4:1 (3:1)*** | ***sehr gut, sechsfach*** — *`kicker`-Spielbericht, `sportschau`, `come-on-fc` zweifach, `news.de`, `fussballnationalmannschaft`* |
-| 5 | **SC Paderborn 07 – SV 07 Elversberg** | Sa 12.12., 15:30, Home-Deluxe-Arena | ***1:4 (0:2)*** | ***gut, fünffach*** — *`sport.de`-Liveticker, `eurosport`, `ad-hoc-news`, `dongqiudi`, `fussballnationalmannschaft`* |
-| 6 | **Borussia Mönchengladbach – Eintracht Frankfurt** | Sa 12.12., 18:30, Borussia-Park | ***2:2*** | ***sehr gut*** — *`bundesliga.com`-Spielbericht, `radiofrankfurt`, `fuldainfo`, `ad-hoc-news`, `fussballnationalmannschaft`* |
-| 7 | **1. FSV Mainz 05 – SC Freiburg** | **So 13.12., 15:30**, Mewa Arena | ***offen*** | ***gut, heute zweifach*** — *`scfreiburg.com`-Matchcenter („Auswärtsspiel So. 13.12.2026 \| 15:30"), `kicker`-Aufstellungsseite, `comunio`* |
-| 8 | **TSG Hoffenheim – FC Bayern München** | **So 13.12., 17:30**, PreZero Arena | ***offen*** | ***gut, mit einem Widerspruch*** — *`dazn`, `comunio`, `eurosport`; `playmakerstats` nennt abweichend 16:30* |
-| 9 | **SV Werder Bremen – Bayer 04 Leverkusen** | **So 13.12., 19:30**, Weserstadion | ***offen*** | ***sehr gut, heute dreifach*** — *`weser-kurier`, `kicker`-Aufstellungsseite, `fussballnationalmannschaft` („Sonntagabend, 19:30 Uhr")* |
-
-> ***Drei Gegenproben, alle bestanden:***
->
-> - **Die neun Partien enthalten alle achtzehn Vereine genau einmal.**
-> - **Die Paarungen sind gegenüber dem Vortagsstand unverändert; keine Verlegung.**
-> - ***Die sechs Endstände sind mit den Anstoßzeiten vereinbar, die dieser Stand seit Tagen führt*** — **die gestern bezweifelte 18:30 für Partie 6 ist durch den Spielbericht bestätigt, die 20:30 für Partie 1 durch den Spielverlauf.**
->
-> ***Ein neuer Zeitwiderspruch betrifft Partie 8 und ich löse ihn nach Lehre 12:*** **`playmakerstats` nennt 16:30, während `dazn`, `comunio` und `eurosport` bei 17:30 bleiben und `sportschau`/SWR sowie `goal` dies gestern ebenfalls nannten.** *Fünf Stellen gegen eine —* ***ich setze 17:30 und halte die Abweichung fest.*** **Für den Tipp ohne Folge.**
-
-### Belastungsprüfung — abgeschlossen, keine neue Europapokalbelastung
-
-| Verein | Europapokalspiel | Heim/Auswärts | Abstand zum Sonntag | Lehre 3? |
-|---|---|---|---|---|
-| **SC Freiburg** | **Panathinaikos**, Do 10.12. (*CoL*) | ***Heim*** | **3 Tage** | ***nein*** — *Heimspiel* |
-| **FC Bayern** | **Slavia Prag**, Di 08.12. (*CL*) | ***Heim*** | **5 Tage** | ***nein*** — *Heimspiel, fünf Tage* |
-| **TSG Hoffenheim** | **RSC Anderlecht**, Do 10.12. (*EL*) | ***AUSWÄRTS*** | **3 Tage** | ***nein — am 10.12. als „nicht weit" entschieden*** |
-| **Bayer Leverkusen** | **Beşiktaş**, Do 10.12. (*EL*) | ***Heim*** | **3 Tage** | ***nein*** — *Heimspiel, 4:0 gewonnen* |
-| **Mainz, Werder** | *keine europäische Belastung* | — | — | ***nein*** |
-
-> ***Lehre 3 greift bei keiner der drei offenen Partien, und das ist heute zum vierten Tag in Folge dieselbe Feststellung.*** **Die DFB-Pokal-Belastung ist gegenstandslos** (*Achtelfinale am 01./02.12.2026*)**.**
-
----
-
-## Die sechs gespielten Partien — Ergebnisse und Befunde
-
-***Die Abrechnung des Spieltags ist Aufgabe des Montagslaufs, und ich nehme sie ihm nicht ab.*** **Was hier steht, sind die belegten Ergebnisse und die Befunde, die ich heute ohnehin erheben musste, um die drei offenen Partien zu tippen.** *Ich kennzeichne jede Abweichung nach der Methodik von `lernen.md`* — **(A) Anomalie, (B) vorhersehbar, (C) nicht wissbar** — ***und ich tue das ausdrücklich als Vorarbeit und nicht als Entscheidung.***
+***Die Abrechnung ist Aufgabe des Montagslaufs, und ich nehme sie ihm nicht ab.*** **Was hier steht, sind die belegten Ergebnisse und die Einordnung nach der Methodik von `lernen.md`** — *(A) Anomalie, (B) vorhersehbar, (C) nicht wissbar* — ***als Vorarbeit und nicht als Entscheidung.***
 
 | # | Partie | Tipp | Ergebnis | Tendenz | Torschützen | Einordnung |
 |---|---|---|---|---|---|---|
-| 1 | **HSV – Schalke** | 1:1 | ***1:3*** | **falsch** | *`Karaman` 10., `Sylla` 11., `Hwang` 45.+4; `Bornauw` 83.* | ***(B)*** — *Lehre 1 benannte die schwächere Offensive und traf die falsche Mannschaft* |
-| 2 | **Dortmund – Augsburg** | 2:2 | ***4:2*** | **falsch** | *Eigentor `Bah` 17., `Silva` 27., `Nmecha` 36., `Guirassy` 41.; `Kade` 46., `Rieder` 69.* | ***(B)*** — *vier unbelegte BVB-Status wurden nach Lehre 11 nicht verrechnet; der Heimwert 2,284 war zu niedrig, der Augsburger 1,855 traf genau* |
-| 3 | **Stuttgart – Union** | 3:0 | ***2:1*** | ***richtig*** | *`Führich` 37., `El Khannouss` 65.; `Rothe` 75.* | ***(B)*** — *Lehre 8 hat den Zu-null-Tipp zu Recht bezweifelt; `Köhn` Gelb-Rot in der 36. ist **(A)** und hat Union nicht am Treffen gehindert* |
-| 4 | **Köln – Leipzig** | 2:1 | ***4:1*** | ***richtig*** | *`Moore` 5., 32., `El Mala` 36. (FE), `Ache` 72./73.; `Baumgartner` 45.+1* | ***(B)*** — *die Zurückhaltung aus Lehre 2 war im Ergebnis falsch; die verworfene Gegenrechnung 2,628 lag näher* |
-| 5 | **Paderborn – Elversberg** | 2:1 | ***1:4*** | **falsch** | *`Petkov` 43., `Onyeka` 45.+1, `Futkeu` 49., `Onyeka` 51.; `Zeitler` 81.* | ***(B)*** — *Lehre 8 hatte die H2H-Serie als belastbar benannt, ich habe gegen sie getippt* |
-| 6 | **Gladbach – Frankfurt** | 2:3 | ***2:2*** | **falsch** | *`Neuhaus` 6., `Mohya` 67.; `Ebnoutalib` 36., `Maluze` 79.* | ***(B)*** — *die Rundung auf 0,050 entschied, und sie entschied falsch; der Gladbacher Wert traf exakt* |
+| 7 | **Mainz – Freiburg** | 1:2 | ***1:4 (1:2)*** | ***richtig*** | *`Königsdörffer` 1.; `Matanović` 8., 35., `Beste` 79., `Suzuki` 86.* | ***(B)*** — *Richtung richtig, Höhe um zwei Tore zu niedrig; Freiburgs Auswärtswert 2,189 war zu klein* |
+| 8 | **Hoffenheim – Bayern** | 1:1 | ***3:1 (1:1)*** | **falsch** | *`Hložek` 19. (FE), 65., `Asllani` 85.; `Brown` 29.* | ***(B)*** — *`Hložek` war die nach Lehre 11 nicht verrechnete offene Frage und hat doppelt getroffen* |
+| 9 | **Werder – Leverkusen** | 3:2 | ***0:3*** | **falsch** | *`Kofane` 26., `Moreira` 51., `Tillman` 88.; `Friedl` Gelb-Rot 74.* | ***(B)*** — *acht belegte Werder-Ausfälle wurden nach Lehre 2 nicht verrechnet, und der Heimwert 2,928 war um drei Tore zu hoch* |
 
-> ***Fünf Befunde, und sie hängen zusammen:***
+**Gesamtbilanz des 13. Spieltags: 3 von 9 Tendenzen richtig** (*Partien 3, 4 und 7*)**, 0 von 9 Ergebnisse exakt.**
+
+| Partie | Tipp | Ergebnis | Tendenz |
+|---|---|---|---|
+| HSV – Schalke | 1:1 | 1:3 | falsch |
+| Dortmund – Augsburg | 2:2 | 4:2 | falsch |
+| Stuttgart – Union | 3:0 | 2:1 | **richtig** |
+| Köln – Leipzig | 2:1 | 4:1 | **richtig** |
+| Paderborn – Elversberg | 2:1 | 1:4 | falsch |
+| Gladbach – Frankfurt | 2:3 | 2:2 | falsch |
+| Mainz – Freiburg | 1:2 | 1:4 | **richtig** |
+| Hoffenheim – Bayern | 1:1 | 3:1 | falsch |
+| Werder – Leverkusen | 3:2 | 0:3 | falsch |
+
+> ***Vier Befunde, die der Montagslauf nicht mehr erheben muss:***
 >
-> 1. ***Lehre 8 hat an einem Tag zwei Belege gegen mich geliefert, und in beiden Fällen stand der Vorbehalt wörtlich im Tippstand.*** **Bei Partie 3: „Union hat in beiden belegten Direktvergleichen zweimal getroffen … Das ist die Schwachstelle dieses Tipps."** *Union traf, und zwar in Unterzahl ab der 36. Minute.* **Bei Partie 5: „Elversberg hat die letzten drei Duelle gewonnen … sie trägt die Richtung, nicht die Höhe, und sie zeigt gegen meinen Heimtipp."** *Elversberg gewann 4:1.* ***Ich habe beide Male die Lehre genannt, als Entscheidung gegen sie gekennzeichnet und verloren*** — **das Offenlegen hat die Tipps nicht besser gemacht.** *Das ist Lehrenvorschlag 33, und es ist der inhaltlich wichtigste dieses Laufs.*
-> 2. ***Der fünfte Zu-null-Tipp dieser Aufzeichnung ist der vierte Fehlschlag.*** **Partie 3 lautete 3:0, Union traf trotz einstündiger Unterzahl.** *Die Quote steht damit bei 1 von 5.*
-> 3. ***Die Rundungsentscheidung bei Partie 6 ist genau in der Richtung falsch gewesen, die die Rundung erzwungen hat.*** **Frankfurts Wert 2,550 wurde auf 3 gerundet, Frankfurt traf zweimal; Gladbachs Wert 1,680 wurde auf 2 gerundet, Gladbach traf genau zweimal.** *Hätte die Grenze 0,050 höher gelegen, wäre der Tipp 2:2 gewesen und exakt richtig.* ***Lehrenvorschlag 31 des Vortagsstands ist damit am ersten Tag seiner Geltung belegt*** — **und zwar nicht als Ausrede, sondern als Diagnose: ein Tipp auf 0,050 Abstand ist eine Rundung und keine Einschätzung.**
-> 4. ***Lehre 9 ist heute siebenfach bestätigt.*** **Von den sechzehn Torschützen und Vorlagengebern dieses Samstags stand kein einziger auf einer meiner Listen:** *`Bah` (Eigentor), `Silva`, `Nmecha`, `Kade`, `Rieder`, `Petkov`, `Onyeka`, `Zeitler`, `Mohya`, `Ebnoutalib`, `Maluze`, `Bornauw`, `Veerman` (an allen vier BVB-Toren beteiligt).* ***Besonders zu nennen ist `Jeremiah Maluze***`: **ich habe ihn gestern als `Robin Kochs` Ersatz geführt, nach Lehre 2 ausdrücklich nicht in Frankfurter Tore umgerechnet — und er hat das 2:2 erzielt.**
-> 5. ***Eine Schwelle hätte heute ausgelöst, und ich habe sie gestern nach Lehre 11 nicht ausgelöst:*** **S12 Zweig 1 verlangte „`Schwäbe` nicht im Tor" und wurde mit „fraglich ist kein Beleg" nicht verrechnet.** *`kicker` titelt heute „Doppelter `Moore` und starker `Zieler`" —* ***`Schwäbe` hat nicht gespielt, der Tatbestand war erfüllt.*** **Die Folge des Zweigs lautete 2:1 und damit genau auf meinen Tipp;** *der Fehler hat also nichts gekostet.* ***Aber Lehre 11 hat hier gegen die Wirklichkeit entschieden, und das ist für den Montagslauf festzuhalten.***
+> 1. ***Der 3:2-Tipp bei Werder ist der schwerste Fehltipp dieser Aufzeichnung, und er ist vorhersehbar gewesen.*** **Der Vortagsstand hat acht belegte Werder-Ausfälle aufgezählt, sie nach Lehre 2 ausdrücklich nicht verrechnet und als Gegengewicht `Grülls` Startelfrückkehr und `Arthurs` Genesung genannt.** *Werder hat zu Hause null Tore erzielt, ab der 74. Minute in Unterzahl gespielt und erstmals in dieser Saison ein Heimspiel verloren.* ***Lehre 2 verbietet, Ausfälle des Gegners in eigene Tore umzurechnen — sie verbietet nicht, eigene Ausfälle von den eigenen Toren abzuziehen.*** **Genau diese Unterscheidung hat der Vortagsstand nicht gezogen, und sie hat drei Tore gekostet.** *Das ist Lehrenvorschlag 38 und inhaltlich der wichtigste dieses Laufs.*
+> 2. ***Lehre 11 hat zum zweiten Mal binnen zweier Tage gegen die Wirklichkeit entschieden, und diesmal hat es die Tendenz gekostet.*** **`Adam Hložek` war „widersprüchlich belegt" — `comunio` stellte ihn auf, andere Quellen führten ihn als Ausfall — und wurde deshalb nicht verrechnet.** *Er hat das 1:0 per Elfmeter und das 2:1 erzielt.* **Auch `Jonas Urbig`, „weiterhin fraglich", hat nicht gespielt** (*`Sven Ulreich` hielt einen weiteren Elfmeter*)**.** ***Zweimal war die offene Frage in Wahrheit entschieden, und das Nichtverrechnen war in beiden Fällen die schlechtere Wahl.***
+> 3. ***Die Nichtrücknahme der Schwelle S10 hat die Richtung gerettet und die Tendenz nicht.*** **Die Rundung hätte 1:2 ergeben, die Schwelle hat 1:1 erzwungen, gespielt wurde 3:1 für Hoffenheim.** *Der Tipp lag damit näher an der Wirklichkeit als die Rundung* — ***aber eine Mannschaft, die mit zehn Ausfällen antritt, verliert eben auch, und das hat weder Schwelle noch Modell abgebildet.***
+> 4. ***Lehre 9 ist auch am Sonntag bestätigt:*** **von den zehn Torschützen der drei Partien stand ein einziger auf meinen Listen** (*`Matanović`, zweifach*)**.** *`Königsdörffer`, `Beste`, `Suzuki`, `Hložek`, `Asllani`, `Brown`, `Kofane`, `Moreira` und `Tillman` kamen in keiner meiner Aufzählungen als Torschütze vor* — **`Beste` immerhin als Startelfrückkehrer.**
 
 ---
 
-## Tabelle nach dem 13. Spieltag — fortgeschrieben, sechs Vereine noch bei zwölf Spielen
+## Korrekturen und Befunde zum Vortagsstand — fünf Stück
 
-***Diese Tabelle ist um die sechs gespielten Partien fortgeschrieben.*** **Bayern, Leverkusen, Freiburg, Werder, Mainz und Hoffenheim stehen weiter bei zwölf Spielen, weil ihre Partien erst am Sonntag stattfinden.**
+### Korrektur 1 — der letzte `lernen.md`-Commit ist `3836c8c` vom 25.10.2026
+
+**Siehe den Abschnitt zum Lernabgleich.** ***`60b48bc` existiert, fasst `lernen.md` aber nicht an; der Vortagsstand hat eine falsche Angabe durch eine andere ersetzt.*** *Der Sachbefund — kein Montagslauf seit Ende Oktober — ist bestätigt.* **Lehrenvorschlag 36.**
+
+### Korrektur 2 — `origin/main` ist in dieser Sitzung veraltet, und der Remote ist vollständig
+
+***`git rev-parse origin/main` liefert `2bb2cb3` vom 10.12.2026, `git ls-remote origin` liefert `310e9c0` = `HEAD`.*** **Die Pushes vom 11. und 12.12. sind angekommen.** *Die seit Tagen geführte Formel „heute gegen `origin/main` geprüft" prüft gegen einen Ref, den niemand aktualisiert hat.* **Lehrenvorschlag 37.**
+
+### Korrektur 3 — der Ligaschnitt des Vortagsstands ist durch neun Ergebnisse überholt
+
+**Der Vortagsstand rechnete mit 2,09649 Heimtoren und 1,38596 Auswärtstoren je Spiel.** ***Nach allen neun Partien des 13. Spieltags lauten die Werte 2,07692 und 1,41880*** (*243 Heimtore und 166 Auswärtstore in 117 Partien*)**.** *Die Heimtorquote ist gesunken, die Auswärtstorquote gestiegen —* **die drei Sonntagspartien brachten 4 Heim- und 8 Auswärtstore.**
+
+### Korrektur 4 — Werders Heimquote war die schwächste Stelle des Vortagsstands
+
+***2,83 Heimtore je Spiel standen gegen acht belegte Ausfälle, und der Vortagsstand hat die Quote gewinnen lassen.*** **Nach dem 0:3 steht sie bei 2,43** (*17:11 in 7 Spielen*)**.** *Ich führe das hier als Korrektur und nicht nur als Abrechnungspunkt, weil die zugrundeliegende Fehlgewichtung — eigene Ausfälle nicht gegen die eigene Quote zu rechnen — heute bei Partie 1 erneut zur Entscheidung steht.*
+
+### Korrektur 5 — der Anstoßtermin von Partie 1 ist strittig, und der Vortagsstand konnte ihn nicht kennen
+
+**Für Bayern – Werder nennen `anstosszeiten.de` (Fr 18.12., 20:30, Sky/Sat.1), `sofascore` (18.12., 19:30 UTC = 20:30 MEZ) und `goal.com` („host Werder Bremen next Friday") übereinstimmend den Freitag.** ***Drei weitere Stellen nennen den Samstag, 19.12., und zwar mit drei verschiedenen Uhrzeiten*** (*`fcbayern.com`-Adresse mit 20:30, ein Liveticker mit 15:30, eine Spielplanseite mit 14:30*)**.** *Nach Lehre 12 setze ich **Freitag, 18.12., 20:30**, weil drei Stellen übereinstimmen und die Gegenseite sich untereinander widerspricht;* ***die Abweichung bleibt vermerkt und ist für den Tipp folgenlos.***
+
+---
+
+## Spielplan 14. Spieltag — alle neun Partien, eine Anstoßzeit strittig
+
+| # | Partie | Termin | Belegklasse |
+|---|---|---|---|
+| 1 | **FC Bayern München – SV Werder Bremen** | **Fr 18.12., 20:30**, Allianz Arena | ***strittig*** — *`anstosszeiten.de`, `sofascore`, `goal.com` gegen drei Stellen mit Samstag; siehe Korrektur 5* |
+| 2 | **Bayer 04 Leverkusen – Eintracht Frankfurt** | **Sa 19.12., 15:30**, BayArena | ***gut, zweifach*** — *`anstosszeiten.de`, `fotmob` („19 December")* |
+| 3 | **FC Augsburg – SC Paderborn 07** | **Sa 19.12., 15:30**, WWK Arena | ***gut*** — *`anstosszeiten.de`* |
+| 4 | **1. FSV Mainz 05 – 1. FC Köln** | **Sa 19.12., 15:30**, Mewa Arena | ***gut, zweifach*** — *`anstosszeiten.de`, `bundesliga.com`-Spieltagsseite über Suchzusammenfassung* |
+| 5 | **SV 07 Elversberg – Hamburger SV** | **Sa 19.12., 15:30**, Ursapharm-Arena | ***gut, zweifach*** — *`anstosszeiten.de`, `bundesliga-tipp-prognose.de` („2026-12-19")* |
+| 6 | **RB Leipzig – Borussia Dortmund** | **Sa 19.12., 18:30**, Red Bull Arena | ***sehr gut*** — *`anstosszeiten.de` („ein echter Kracher als Abschiedsgeschenk" in der Red Bull Arena), `bundesliga-tipp-prognose.de`* |
+| 7 | **SC Freiburg – VfB Stuttgart** | **So 20.12., 15:30**, Europa-Park-Stadion | ***sehr gut, dreifach*** — *`anstosszeiten.de`, `scfreiburg.com` („Am 20. Dezember folgt das Bundesliga-Heimspiel gegen den VfB Stuttgart"), SWR* |
+| 8 | **1. FC Union Berlin – TSG Hoffenheim** | **So 20.12., 17:30**, Alte Försterei | ***gut*** — *`anstosszeiten.de`* |
+| 9 | **FC Schalke 04 – Borussia Mönchengladbach** | **So 20.12., 19:30**, Veltins-Arena | ***sehr gut, zweifach*** — *`anstosszeiten.de`, `news.de`/dpa („Kellerduell", Sonntag 19:30, letztes Spiel vor der Winterpause)* |
+
+> ***Drei Gegenproben, alle bestanden:***
+>
+> - **Die neun Partien enthalten alle achtzehn Vereine genau einmal.** *Gezählt: Bayern, Werder, Leverkusen, Frankfurt, Augsburg, Paderborn, Mainz, Köln, Elversberg, HSV, Leipzig, Dortmund, Freiburg, Stuttgart, Union, Hoffenheim, Schalke, Gladbach.*
+> - **Keine Paarung des 14. Spieltags wiederholt eine des 13.**
+> - ***Der Spieltag ist der letzte vor der Winterpause***, **und das ist dreifach belegt** (*`anstosszeiten.de`: „danach ruht der Ball fast drei Wochen, ehe es am 8. Januar 2027 weitergeht"; `fcbayern.com` führt den 15. Spieltag mit Gladbach – Bayern am 09.01.2027; dpa nennt Schalke – Gladbach „das letzte Spiel vor der Winterpause"*)**.**
+>
+> ***Eine Angabe habe ich nach Lehre 12 verworfen:*** **`sozone.de` führt alle neun Partien auf Samstag, den 19.12.** *Das widerspricht drei unabhängigen Stellen zum Freitags- und drei zum Sonntagstermin* — **und der dpa-Meldung, die Schalke – Gladbach ausdrücklich als Sonntagsspiel um 19:30 führt.**
+
+### Belastungsprüfung — eine Partie betroffen, und sie entscheidet einen Tipp
+
+| Verein | Europapokalspiel | Heim/Auswärts | Abstand zum Spieltag | Lehre 3? |
+|---|---|---|---|---|
+| ***SC Freiburg*** | ***`FK Kauno Žalgiris`, Do 17.12., 21:00*** (*CoL, 6. Spieltag der Ligaphase*) | ***AUSWÄRTS, Litauen*** | ***3 Tage*** (*Do 21:00 → So 15:30*) | ***JA — voller halber Tor-Abschlag*** |
+| **TSG Hoffenheim** | **`RSC Anderlecht`**, Do 10.12. (*EL*) | *Auswärts* | **10 Tage** | ***nein*** — *EL-Ligaphase endete am 10.12.* |
+| **Bayer Leverkusen** | **`Beşiktaş`**, Do 10.12. (*EL*) | *Heim* | **9 Tage** | ***nein*** |
+| **FC Bayern** | **`Slavia Prag`**, Di 08.12. (*CL*) | *Heim* | **10 Tage** | ***nein*** — *CL-Ligaphase ruht bis 20./21.01.2027* |
+| **alle übrigen** | *keine europäische Belastung* | — | — | ***nein*** |
+
+> ***Das ist der Befund, für den ich heute am längsten gesucht habe, und er ist der folgenreichste:*** **die Ligaphase der Conference League läuft bis zum 17.12.2026, die der Europa League endete am 10.12.2026, und die der Champions League setzt erst Ende Januar 2027 fort** (*UEFA-Spielpläne über Suchzusammenfassungen; der CL-Abschluss am 27.01.2027 ist mehrfach belegt, das EL-Datum 10.12. nur von der UEFA-Seite selbst*)**.**
+>
+> ***Freiburg ist damit der einzige Bundesligist mit einer europäischen Belastung in der Woche vor dem 14. Spieltag*** — **und es ist ein Auswärtsspiel über rund 1.500 Kilometer nach Kaunas, drei Tage vor dem Anpfiff gegen Stuttgart.** *Lehre 3 verlangt dafür einen halben Tor-Abschlag.*
+>
+> ***Die Ausnahme der Lehre prüfe ich ausdrücklich und sie greift nicht:*** **sie verlangt einen belegten Schonungstermin, also ein Trainerzitat und keine Vermutung.** *Es gibt einen starken Grund zu vermuten, dass Freiburg in Kaunas rotiert — der SWR meldet, die Playoffs seien bereits sicher und das Achtelfinale liege „in Freiburger Hand" —,* ***aber eine Lagebeschreibung ist kein Schonungszitat, und `Julian Schuster` hat sich zu Kaunas belegt noch nicht geäußert.*** **Nach Lehre 11 ist das eine offene Frage; nach Lehre 3 bleibt es damit beim Abschlag.** *Die Schwelle dazu steht bei Partie 7.*
+>
+> **Die DFB-Pokal-Belastung ist gegenstandslos:** *das Achtelfinale lief am 01./02.12.2026* (*Freiburg gewann 2:1 bei Kaiserslautern, `Matanović` traf als Joker*)**, das Viertelfinale liegt im Februar 2027.**
+
+---
+
+## Tabelle nach dem 13. Spieltag — vollständig, alle achtzehn bei dreizehn Spielen
+
+***Fortgeschrieben aus der Tabelle des Vortagsstands um die drei Sonntagsergebnisse.***
 
 | Pl. | Mannschaft | Sp | S-U-N | Tore | Diff | Pkt |
 |---|---|---|---|---|---|---|
 | 1 | **Borussia Dortmund** | 13 | 9-3-1 | 23:11 | +12 | **30** |
-| 2 | **FC Bayern München** | 12 | 7-5-0 | 31:10 | +21 | **26** |
-| 3 | **Bayer 04 Leverkusen** | 12 | 8-1-3 | 29:19 | +10 | **25** |
-| 4 | **SC Freiburg** | 12 | 7-3-2 | 24:13 | +11 | **24** |
+| 2 | **Bayer 04 Leverkusen** | 13 | 9-1-3 | 32:19 | +13 | **28** |
+| 3 | **SC Freiburg** | 13 | 8-3-2 | 28:14 | +14 | **27** |
+| 4 | **FC Bayern München** | 13 | 7-5-1 | 32:13 | +19 | **26** |
 | 5 | **RB Leipzig** | 13 | 7-1-5 | 36:23 | +13 | **22** |
 | 6 | Eintracht Frankfurt | 13 | 5-5-3 | 22:25 | −3 | 20 |
-| 7 | SV Werder Bremen | 12 | 5-4-3 | 25:20 | +5 | 19 |
+| 7 | SV Werder Bremen | 13 | 5-4-4 | 25:23 | +2 | 19 |
 | 8 | SV 07 Elversberg | 13 | 6-1-6 | 26:27 | −1 | 19 |
 | 9 | FC Augsburg | 13 | 5-3-5 | 31:25 | +6 | 18 |
 | 10 | VfB Stuttgart | 13 | 5-2-6 | 21:23 | −2 | 17 |
 | 11 | 1. FC Köln | 13 | 4-4-5 | 20:18 | +2 | 16 |
-| 12 | FSV Mainz 05 | 12 | 5-1-6 | 24:24 | 0 | 16 |
-| 13 | Hamburger SV | 13 | 5-1-7 | 13:28 | −15 | 16 |
-| 14 | SC Paderborn 07 | 13 | 3-4-6 | 17:21 | −4 | 13 |
-| 15 | TSG Hoffenheim | 12 | 4-1-7 | 17:23 | −6 | 13 |
+| 12 | FSV Mainz 05 | 13 | 5-1-7 | 25:28 | −3 | 16 |
+| 13 | TSG Hoffenheim | 13 | 5-1-7 | 20:24 | −4 | 16 |
+| 14 | Hamburger SV | 13 | 5-1-7 | 13:28 | −15 | 16 |
+| 15 | SC Paderborn 07 | 13 | 3-4-6 | 17:21 | −4 | 13 |
 | 16 | FC Schalke 04 | 13 | 2-4-7 | 9:21 | −12 | 10 |
 | 17 | 1. FC Union Berlin | 13 | 1-4-8 | 11:32 | −21 | 7 |
 | 18 | Borussia Mönchengladbach | 13 | 1-3-9 | 18:34 | −16 | 6 |
 
-> ***Äußere Gegenproben — vier gehen auf, eine ist eine Sortierfrage:***
+> ***Äußere Gegenproben — fünf, alle gehen auf:***
 >
-> - **`sportschau` führt Dortmund mit 30 Punkten nach 13 Spielen und Bayern mit 26 nach 12** — ***identisch mit Zeile 1 und 2.***
-> - **Leverkusen 25 und Freiburg 24 sind von zwei Stellen bestätigt** (*`fussballnationalmannschaft`-Werder-Vorschau nennt Leverkusen „mit 25 Punkten Dritter"*)**.**
-> - **Schalkes 10 Punkte sind bestätigt** (*`fussballnationalmannschaft`: „FC Schalke 04 auf Platz 16"*) — ***und die 7 Punkte derselben Quelle sind der Stand vor dem Spiel, kein Widerspruch.***
-> - **`fuldainfo` schreibt, Frankfurt rücke auf Platz 6 und Gladbach bleibe Letzter** — ***beides trifft meine Zeilen 6 und 18.***
-> - ***Eine Abweichung bleibt und sie betrifft die Sortierung:*** **`eurosport` setzt Elversberg nach dem 4:1 auf Platz 7, ich setze Werder dorthin.** *Beide haben 19 Punkte; Werder hat die bessere Tordifferenz* (*+5 gegen −1*) **und ein Spiel weniger.** ***Nach Tordifferenz ist meine Reihenfolge regelkonform, und der Unterschied ändert keinen Tipp.***
+> - **`sportschau` führt Freiburg nach 13 Spielen mit 8-3-2 und 27 Punkten** — ***zeichengenau meine Zeile 3.***
+> - **Eine Spielbericht-Meldung nennt Freiburg „fünf Punkte vor dem Fünften RB Leipzig"** — *27 gegen 22,* ***stimmt.***
+> - **Eine Meldung zum 3:1 nennt Bayern „auf Rang drei mit 26 Punkten" und Hoffenheim „13. mit 16 Punkten".** *Der Hoffenheimer Rang trifft meine Zeile 13;* ***die Bayern-Angabe ist der Stand um 19:30 und wurde durch Leverkusens späteren 3:0-Sieg überholt*** — **kein Widerspruch, sondern eine Zeitangabe.**
+> - **`eurosport` und `nau.ch` melden Leverkusen „auf Platz zwei" und „am FC Bayern vorbei"** — ***meine Zeile 2.***
+> - **Eine Meldung zum 0:3 nennt Bremen „bleibt bei 19 Punkten, jetzt Siebter"** — ***meine Zeile 7***, *und sie löst zugleich die Sortierfrage gegen Elversberg, die der Vortagsstand offengelassen hat:* **Werder steht nach Tordifferenz davor, und so sieht es die Quelle auch.**
 >
-> **Innere Gegenproben — alle fünf gehen auf:** *Siege 89 = Niederlagen 89; 89 + 25 Remispartien = 114 abgeschlossene Partien; Torsumme erzielt 397 = kassiert 397; Heimtore 239 + Auswärtstore 158 = 397; Punktsumme 317 = 89 × 3 + 25 × 2.* **Mannschaftsspiele: 12 × 13 + 6 × 12 = 228 = 114 × 2.**
+> **Innere Gegenproben — alle gehen auf:** *Siege 96 = Niederlagen 96; 96 + 21 Remispartien = 117 abgeschlossene Partien; Torsumme erzielt 409 = kassiert 409; Heimtore 243 + Auswärtstore 166 = 409; Punktsumme 330 = 96 × 3 + 21 × 2.* **Mannschaftsspiele: 18 × 13 = 234 = 117 × 2.**
 >
-> ***Eine Angabe des Vortagsstands ist durch die Ergebnisse erledigt:*** **der Gleichstand Köln/Paderborn bei 13 Punkten und −1 ist aufgelöst** — *Köln steht bei 16 Punkten und +2, Paderborn bei 13 und −4.*
+> ***Eine Besonderheit, die für drei Tipps zählt:*** **die Plätze 11 bis 14 stehen alle bei 16 Punkten** (*Köln +2, Mainz −3, Hoffenheim −4, HSV −15*)**.** *Zwei dieser vier Vereine spielen am 14. Spieltag gegeneinander* (*Mainz – Köln*)**, zwei weitere auswärts** (*Hoffenheim in Berlin, HSV in Elversberg*)**.**
 
-### Heim- und Auswärtsquoten der sechs Sonntagsvereine — unverändert
+### Heim- und Auswärtsquoten aller achtzehn Vereine — vollständig neu gerechnet
 
-**Tore je Heim- bzw. Auswärtsspiel** (*erzielt / kassiert*; **fett** = *die Seite, die am Sonntag zählt*)**.** ***Diese sechs Vereine haben am 13. Spieltag noch nicht gespielt; ihre Quoten sind damit identisch mit denen des Vortagsstands.***
+**Tore je Heim- bzw. Auswärtsspiel** (*erzielt / kassiert*; **fett** = *die Seite, die am 14. Spieltag zählt*)**.** ***Fortgeschrieben aus der Tabelle vom 09.12.2026 um die neun Ergebnisse des 13. Spieltags.***
 
 | Mannschaft | Heim | je Spiel | Auswärts | je Spiel |
 |---|---|---|---|---|
-| **Mainz** | ***6 Sp, 9:13*** | ***1,50 / 2,1667*** | 6 Sp, 15:11 | 2,50 / 1,83 |
-| **Freiburg** | 7 Sp, 17:8 | 2,43 / 1,14 | ***5 Sp, 7:5*** | ***1,40 / 1,00*** |
-| **Hoffenheim** | ***6 Sp, 11:12*** | ***1,8333 / 2,00*** | 6 Sp, 6:11 | 1,00 / 1,83 |
-| **Bayern** | 6 Sp, 22:5 | 3,67 / 0,83 | ***6 Sp, 9:5*** | ***1,50 / 0,8333*** |
-| **Werder** | ***6 Sp, 17:8*** | ***2,8333 / 1,3333*** | 6 Sp, 8:12 | 1,33 / 2,00 |
-| **Leverkusen** | 6 Sp, 17:6 | 2,83 / 1,00 | ***6 Sp, 12:13*** | ***2,00 / 2,1667*** |
-| **Ligaschnitt — NEU** | ***114 Sp, 239 Heimtore*** | ***2,09649*** | ***114 Sp, 158 Auswärtstore*** | ***1,38596*** |
+| **Bayern** | ***6 Sp, 22:5*** | ***3,6667 / 0,8333*** | 7 Sp, 10:8 | 1,4286 / 1,1429 |
+| **Werder** | 7 Sp, 17:11 | 2,4286 / 1,5714 | ***6 Sp, 8:12*** | ***1,3333 / 2,0000*** |
+| **Leverkusen** | ***6 Sp, 17:6*** | ***2,8333 / 1,0000*** | 7 Sp, 15:13 | 2,1429 / 1,8571 |
+| **Frankfurt** | 6 Sp, 10:8 | 1,6667 / 1,3333 | ***7 Sp, 12:17*** | ***1,7143 / 2,4286*** |
+| **Augsburg** | ***7 Sp, 14:8*** | ***2,0000 / 1,1429*** | 6 Sp, 17:17 | 2,8333 / 2,8333 |
+| **Paderborn** | 7 Sp, 15:11 | 2,1429 / 1,5714 | ***6 Sp, 2:10*** | ***0,3333 / 1,6667*** |
+| **Mainz** | ***7 Sp, 10:17*** | ***1,4286 / 2,4286*** | 6 Sp, 15:11 | 2,5000 / 1,8333 |
+| **Köln** | 6 Sp, 15:5 | 2,5000 / 0,8333 | ***7 Sp, 5:13*** | ***0,7143 / 1,8571*** |
+| **Elversberg** | ***6 Sp, 17:11*** | ***2,8333 / 1,8333*** | 7 Sp, 9:16 | 1,2857 / 2,2857 |
+| **Hamburger SV** | 6 Sp, 7:10 | 1,1667 / 1,6667 | ***7 Sp, 6:18*** | ***0,8571 / 2,5714*** |
+| **Leipzig** | ***6 Sp, 24:5*** | ***4,0000 / 0,8333*** | 7 Sp, 12:18 | 1,7143 / 2,5714 |
+| **Dortmund** | 7 Sp, 15:7 | 2,1429 / 1,0000 | ***6 Sp, 8:4*** | ***1,3333 / 0,6667*** |
+| **Freiburg** | ***7 Sp, 17:8*** | ***2,4286 / 1,1429*** | 6 Sp, 11:6 | 1,8333 / 1,0000 |
+| **Stuttgart** | 6 Sp, 11:8 | 1,8333 / 1,3333 | ***7 Sp, 10:15*** | ***1,4286 / 2,1429*** |
+| **Union Berlin** | ***7 Sp, 8:14*** | ***1,1429 / 2,0000*** | 6 Sp, 3:18 | 0,5000 / 3,0000 |
+| **Hoffenheim** | 7 Sp, 14:13 | 2,0000 / 1,8571 | ***6 Sp, 6:11*** | ***1,0000 / 1,8333*** |
+| **Schalke** | ***7 Sp, 1:6*** | ***0,1429 / 0,8571*** | 6 Sp, 8:15 | 1,3333 / 2,5000 |
+| **Gladbach** | 6 Sp, 9:13 | 1,5000 / 2,1667 | ***7 Sp, 9:21*** | ***1,2857 / 3,0000*** |
+| **Ligaschnitt — NEU** | ***117 Sp, 243 Heimtore*** | ***2,07692*** | ***117 Sp, 166 Auswärtstore*** | ***1,41880*** |
 
-*Die Normierung lautet unverändert:* **Heimwert = Heimtorquote × (Auswärts-Gegentorquote des Gastes ÷ 2,09649); Auswärtswert = Auswärtstorquote × (Heim-Gegentorquote des Gastgebers ÷ 1,38596).**
+*Die Normierung lautet unverändert:* **Heimwert = Heimtorquote × (Auswärts-Gegentorquote des Gastes ÷ 2,07692); Auswärtswert = Auswärtstorquote × (Heim-Gegentorquote des Gastgebers ÷ 1,41880).**
 
-> ***Der Ligaschnitt ist heute erstmals seit Tagen fortgeschrieben, und das verschiebt alle drei Modellwerte nach unten.*** **Die sechs Samstagspartien brachten 27 Tore in 6 Spielen, also 4,50 je Spiel — deutlich über dem Saisonschnitt.** *Heimtore 2,0833 → 2,09649, Auswärtstore 1,3426 → 1,38596.*
+> ***Die Kreuzidentitäten sind gerechnet und gehen auf:*** **Summe der Heimspiele 117 = Zahl der Partien; Summe der Heimtore 243 = Summe der Auswärts-Gegentore; Summe der Auswärtstore 166 = Summe der Heim-Gegentore; Gesamttore 409.**
 >
-> ***Die Folge ist bei allen drei offenen Partien eine Senkung der Auswärtswerte, und keine überschreitet eine Rundungsgrenze:*** **Freiburg 2,263 → 2,189, Bayern 2,234 → 2,165, Leverkusen 1,981 → 1,924.** *Die Heimwerte sinken minimal:* **Mainz 0,720 → 0,7155, Hoffenheim 0,729 → 0,7287, Werder 2,948 → 2,928.** ***Keine Rundung ändert sich, und ich nenne es trotzdem, weil der Vortagsstand den Ligaschnitt vier Tage lang unverändert mitgeführt hat, während sich die Grundgesamtheit nicht veränderte*** — **heute hat sie sich verändert, und ich habe nachgerechnet.**
+> ***Vier Zeilen sind nach dem 13. Spieltag deutlich anders als gestern, und drei davon betreffen Tipps dieses Laufs:*** **Mainz' Heimquote ist von 1,50 auf 1,4286 gefallen und die Heim-Gegentorquote von 2,17 auf 2,4286 gestiegen** (*Partie 4*)**; Hoffenheims Heimquote ist von 1,83 auf 2,00 gestiegen** (*ohne Tippfolge, Hoffenheim spielt auswärts*)**; Werders Heimquote ist von 2,83 auf 2,4286 gefallen** (*ohne Tippfolge, Werder spielt auswärts*)**; Freiburgs Auswärtsquote ist von 1,40 auf 1,8333 gestiegen** (*ohne Tippfolge, Freiburg spielt zu Hause*)**.**
 >
-> ***Zwei gekennzeichnete Arbeitswerte des Vortagsstands sind heute gegenstandslos*** (*Paderborns Heimspanne und Frankfurts Auswärtsquote betreffen gespielte Partien*)**.** **Der dritte bleibt:** ***Bayerns Auswärtsquote 1,50 enthält `Kanes` Tore, und `Kane` fehlt monatelang.*** *Ich kann sie weiterhin nicht sauber bereinigen und rechne sie nicht um;* **die Schwelle S10 Zweig 1 trägt die Folge für Partie 8.** *Das bleibt eine Krücke — Lehrenvorschlag 28.*
+> ***Zwei Zeilen bleiben als verzerrt gekennzeichnet, und beide zählen heute:*** **Bayerns Heimquote von 3,6667 Toren je Spiel ist mit `Harry Kane` entstanden, der belegt weiter fehlt** — *ich kann sie nicht sauber bereinigen, und bei Partie 1 trage ich die Folge offen aus.* **Leipzigs Heimquote von 4,0000 beruht auf sechs Heimspielen mit 24 Toren, darunter ein 6:0** — *sie ist echt, aber sie trifft bei Partie 6 auf die beste Auswärtsabwehr der Liga, und die Normierung lässt davon wenig übrig.*
 
 ---
 
-## Direkte Vergleiche — die drei offenen Partien
+## Direkte Vergleiche — zwei Paarungen belegt, sieben offen
 
 | # | Partie | H2H-Befund | Belegklasse |
 |---|---|---|---|
-| 7 | **Mainz – Freiburg** | ***Begegnung in beiden Vorsaisons belegt***, *Ergebnisse weiter nicht belastbar — heute erneut nur undatierte Funde* (*`weltfussball`- und `kicker`-Seiten zu „Freiburg gegen Mainz 2025", `sport.de` „Mainz 0:1 Freiburg" ohne Saisonangabe*) | **dünn — fünfter Tag ohne Fortschritt** |
-| 8 | **Hoffenheim – Bayern** | ***`playmakerstats` nennt eine Bilanz: 18 Begegnungen, 10 Bayern-Siege, 4 Hoffenheim-Siege*** — *ohne Zeitraum und ohne Einzelergebnisse; dazu zwei Altfunde* (*Hoffenheim 1:4 Bayern, 4. Spieltag 2025/26, DFB-Datencenter*) | ***erstmals eine Zahl, aber ohne Zeitraum*** |
-| 9 | **Werder – Leverkusen** | ***Leverkusen 0:2 Werder*** (*2024/25*) — **unverändert ein belegtes Ergebnis** | ***ein belegtes Ergebnis*** |
+| 1 | Bayern – Werder | ***heute nicht recherchiert*** | *keine* |
+| 2 | Leverkusen – Frankfurt | ***heute nicht recherchiert*** | *keine* |
+| 3 | Augsburg – Paderborn | ***heute nicht recherchiert*** | *keine* |
+| 4 | Mainz – Köln | ***heute nicht recherchiert*** | *keine* |
+| 5 | **Elversberg – HSV** | ***Elversberg 4:2 HSV*** *und* ***HSV 0:0 Elversberg*** (*beide 2. Bundesliga 2024/25*) — **Elversberg in beiden Duellen ungeschlagen** | ***mittel*** — *`nordschleswiger`, `traunsteiner-tagblatt`, `sport1`, `fussballdaten`; Saison belegt, Spieltag nicht gegengeprüft* |
+| 6 | Leipzig – Dortmund | ***heute nicht recherchiert*** | *keine* |
+| 7 | Freiburg – Stuttgart | ***heute nicht recherchiert*** | *keine* |
+| 8 | **Union – Hoffenheim** | ***Union 2:4 Hoffenheim*** (*3. Spieltag 2025/26*) *und* ***Hoffenheim 3:1 Union*** (*20. Spieltag 2025/26*) — **zwei Hoffenheimer Siege** | ***dünn*** — *`bundesliga.com`- und `ran`-Tickerseiten; Saison und Spieltag aus der Seitenbeschriftung, nicht gegengeprüft* |
+| 9 | Schalke – Gladbach | ***heute nicht recherchiert*** | *keine* |
 
-> ***Bei Partie 8 ist heute erstmals eine H2H-Zahl aufgetaucht, und ich verwende sie nicht als Tippgrund.*** **„Zehn Siege aus 18 Spielen für Bayern, vier für Hoffenheim" ist eine Bilanz ohne Zeitraum**, *und nach Lehre 12 prüfe ich jede Ergebnisangabe gegen den Spielplan —* ***was bei einer Bilanz ohne Zeitraum nicht möglich ist.*** **Sie zeigt in Richtung meines Tipps nicht** (*sie spricht für Bayern*)**, und ich nenne sie trotzdem**, *weil Verschweigen einer unbequemen Fundstelle schlimmer wäre als das Nichtverwenden einer unbelegten.*
+> ***Das ist die größte Lücke dieses Laufs, und ich schreibe sie als Lücke hin statt sie zu kaschieren:*** **sieben der neun Paarungen haben heute keinen Direktvergleich bekommen.** *Der Grund ist eine Prioritätsentscheidung und keine Unmöglichkeit:* **die Suchabrufe dieses Laufs gingen zuerst in die drei Sonntagsergebnisse, den Spielplan, die Winterpause und die Europapokalbelastung** — ***und der Europapokalbefund allein hat einen Tipp um ein volles Tor verschoben, während ein H2H-Fund nach Lehre 8 bestenfalls einen Vorbehalt begründet.*** *Die nächsten Abendläufe haben vier Tage Zeit, das nachzuholen;* **ich nenne es als offene Recherchelücke in der Benachrichtigung.**
 >
-> ***Bei Partie 7 halte ich die Feststellung des Vortagsstands aufrecht:*** **weiteres Suchen bringt dort nichts.** *Fünf Läufe haben zu dieser Paarung kein datierbares Ergebnis gefunden;* ***das ist eine strukturelle Grenze und kein Rechercheversäumnis.***
+> ***Zu den zwei gefundenen Paarungen, und beide sind nach Lehre 12 nur eingeschränkt verwendbar:*** **bei Partie 5 kenne ich Saison** (*2024/25, 2. Bundesliga*) **und Heimrecht, aber nicht den Spieltag;** *die Größenordnung passt zu Elversbergs Heimquote und ist nicht gegen einen Spielplan geprüft.* **Bei Partie 8 stammt die Zuordnung aus der Beschriftung zweier Tickerseiten** (*„Season 2025/26 · 3. Matchday" bzw. „· 20. Matchday"*) — ***das ist schwächer, und ich verwende es nicht als Tippgrund, nenne es aber, weil es gegen meinen Tipp zeigt*** (*zwei Hoffenheimer Siege gegen ein getipptes 1:1*)**.**
 >
-> ***Der H2H-Befund hat heute bei zwei gespielten Partien gegen mich entschieden*** (*siehe oben, Partien 3 und 5*)**.** *Für die drei offenen gilt:* **bei Partie 7 gibt es keinen, bei Partie 8 einen ohne Zeitraum, bei Partie 9 einen einzelnen.** ***In keinem der drei Fälle liegt eine Serie vor, und damit greift Lehre 8 heute bei keinem offenen Tipp als Vorbehalt*** — **nachdem sie bei den gespielten zweimal recht hatte, ist das eine unbequeme Feststellung und keine beruhigende.**
+> ***Nach Lehre 8 liegt bei keiner der neun Partien eine belastbare Serie vor***, **und damit greift sie heute bei keinem Tipp als Vorbehalt.** *Nach dem 13. Spieltag, an dem sie zweimal gegen mich recht hatte, ist das eine unbequeme Feststellung und keine beruhigende.*
 
 ---
 
-## Trainer der achtzehn Vereine — erstmals vollständig belegt
+## Trainer der achtzehn Vereine — übernommen, zwei heute neu belegt
 
-**Belegt (achtzehn):** *`Vincent Kompany`* (**Bayern**, *heute mit Samstags-PK*)*, `Niko Kovač`* (**Dortmund**)*, `Miron Muslic`* (**Schalke**)*, `Sebastian Hoeneß`* (**Stuttgart**)*, `Jess Thorup`* (**Union**)*, `Vincent Wagner`* (**Elversberg**)*, `Alexander Blessin`* (**Gladbach**)*, `René Wagner`* (**Köln**, *heute als „Wagner-Elf" im `kicker`-Spielbericht*)*, `Merlin Polzin`* (**HSV**)*, `Adi Hütter`* (**Frankfurt**)*, `Christian Ilzer`* (**Hoffenheim**)*, `Manuel Baum`* (**Augsburg**)*, `Julian Schuster`* (**Freiburg**, *heute mit Vornamen aus `kicker`-Vorschau*)*, `Daniel Thioune`* (**Werder**, *heute mit Zitat*)*, `Martín Demichelis`* (**Leipzig**)*,* ***`Urs Fischer`*** (**Mainz**, *heute mit Vornamen aus `kicker`-Vorschau*)*,* ***`Carles Martínez Novell`*** (**Leverkusen**, *heute neu belegt*)*,* ***`Ralf Kettemann`*** (**Paderborn**, *heute neu belegt*)*.*
+***Nach Lehrenvorschlag 32 kennzeichne ich übernommene Prüfungen als übernommen.*** **Sechzehn der achtzehn Namen sind aus dem Stand vom 12.12.2026 übernommen und heute nicht erneut geprüft; zwei sind heute belegt.**
 
-> ***Die beiden letzten Lücken sind heute geschlossen, und zwar mit unterschiedlicher Belegklasse:***
+**Übernommen (Stand 12.12.2026):** *`Niko Kovač`* (**Dortmund**)*, `Sebastian Hoeneß`* (**Stuttgart**)*, `Jess Thorup`* (**Union**)*, `Vincent Wagner`* (**Elversberg**)*, `René Wagner`* (**Köln**)*, `Merlin Polzin`* (**HSV**)*, `Adi Hütter`* (**Frankfurt**)*, `Manuel Baum`* (**Augsburg**)*, `Daniel Thioune`* (**Werder**)*, `Martín Demichelis`* (**Leipzig**)*, `Urs Fischer`* (**Mainz**)*, `Carles Martínez Novell`* (**Leverkusen**)*, `Ralf Kettemann`* (**Paderborn**)*, `Christian Ilzer`* (**Hoffenheim**)*, `Julian Schuster`* (**Freiburg**)*, `Vincent Kompany`* (**Bayern**)*.*
+
+**Heute belegt:** ***`Miron Muslić`*** (**Schalke**, *`90min`: „Frank Baumann stärkte Muslic demonstrativ den Rücken"; dieselbe Quelle nennt ihn den Aufstiegstrainer*)*,* ***`Alexander Blessin`*** (**Gladbach**, *`zdfheute`: „Gladbach kriselt: Warum auch unter Blessin Erfolge ausbleiben"*)*.*
+
+> ***Und hier liegt die einzige Personalie dieses Laufs, die einen ganzen Verein betreffen könnte:*** **bei beiden Trainern der Partie 9 steht die Ablösung im Raum.** *`zdfheute` bilanziert für `Blessin` „in acht Bundesligaspielen fünf Niederlagen, zwei Unentschieden und ein Erfolg", `Lothar Matthäus` hält laut `fussballnationalmannschaft` „einen Trainerwechsel noch vor der Winterpause für denkbar", und `fussballdaten` titelt „Trainer-Aus nach Schalke-Spiel?".* **Auf der Gegenseite meldet `90min` unter Berufung auf `BILD`, Schalke bereite sich auf eine Trennung von `Muslić` vor — und zitiert im selben Text das Gegenteil vom Sportvorstand.**
 >
-> - **`Carles Martínez Novell` ist seit dem 01.07.2026 Leverkusens Trainer**, *Vorgänger `Kasper Hjulmand` wurde am 04.06.2026 entlassen; Vertrag bis 2028, zuvor drei Jahre FC Toulouse* (*englische Wikipedia-Saisonseite 2026/27, `kicker`-Trainerseite mit demselben Startdatum, `bundesliga.com`-Saisonvorschau*)**.** ***Drei unabhängige Stellen mit übereinstimmendem Datum*** — **das ist belegt, und es bestätigt rückwirkend die einzelne Wettvorschau, die der Vortagsstand zu Recht nicht allein gelten ließ.**
-> - **`Ralf Kettemann` ist Paderborns Trainer** (*`sofascore`-Teamseite, englische Wikipedia-Infobox*)**.** ***Zwei Stellen, beide undatiert*** — **nach Lehre 13 gegenbestätigt und damit verwendbar, aber von geringerer Klasse als Leverkusen.** *Ich kennzeichne das und halte fest, dass eine Vereins- oder `kicker`-Quelle fehlt.* **Zwei veraltete Funde sind verworfen** (*`fandom` führt `Lukas Kwasniok`, der laut Wikipedia am 06.06.2025 zum 1. FC Köln ging*)**.**
->
-> ***Der Befund der Vortage ist damit abgeschlossen, und er hat sich bestätigt:*** **ein belegter Trainername ist der Zugang zur Personallage.** *Bei Leverkusen hat der Fund heute allerdings keine Personalmeldung mitgebracht — die kamen aus der `kicker`-Vorschau.* ***Die Regel gilt also nicht immer, und ich sage das, statt sie zum dritten Mal als bestätigt zu feiern.***
+> ***Nach Lehre 11 verrechne ich das nicht.*** **Ein Trainerwechsel vor dem 20.12. ist eine offene Frage mit widersprüchlicher Quellenlage, und beide Mannschaften haben am 13. Spieltag unter ihren amtierenden Trainern gespielt.** *Die Schwelle steht bei Partie 9.* ***Ich halte aber fest, dass `zdfheute` Gladbach noch mit „fünf Punkten aus zwölf Spielen" führt*** — **nach dem 2:2 gegen Frankfurt sind es sechs aus dreizehn**, *was die Quelle als vor dem 13. Spieltag verfasst ausweist und ihre Bilanzangaben entsprechend datiert.*
 
 ---
 
 # Die Tipps
 
-**Allgemeine Nachrichtenlage:** ***Der 13. Spieltag hat an zwei Tagen sechs Ergebnisse gebracht, die den Tabellenkopf auseinanderziehen und das Tabellenende verschieben:*** **Dortmund führt nach einem 4:2 gegen Augsburg mit 30 Punkten und vier Punkten Vorsprung auf Bayern, das ein Spiel weniger hat** (*`Veerman` war an allen vier BVB-Treffern der ersten Halbzeit beteiligt, davon zwei nach Standards; Augsburg kam nach 4:0 durch `Kade` nach 37 Sekunden der zweiten Hälfte und `Rieder` aus der Distanz noch auf 2:4 heran*)**.** ***Der 1. FC Köln hat RB Leipzig mit 4:1 geschlagen***, **`Mikey Moore` traf doppelt (5., 32.), `Said El Mala` verwandelte einen Foulelfmeter (36.) und `Ragnar Ache` erhöhte (72./73.); `Baumgartner` traf für Leipzig in der Nachspielzeit der ersten Hälfte, und im Kölner Tor stand `Timo Zieler` und nicht der fragliche Kapitän `Marvin Schwäbe`.** *Leipzig fehlten beide etatmäßigen Innenverteidiger.* ***Der VfB Stuttgart hat seine Negativserie mit 2:1 gegen Union Berlin beendet*** (*`Führich` 37., `El Khannouss` 65.; `Rothe` 75.*)**, Union spielte ab der 36. Minute in Unterzahl, nachdem `Derrick Köhn` binnen einer Minute Gelb-Rot gesehen hatte — und traf trotzdem.** ***Elversberg hat 4:1 in Paderborn gewonnen*** (*`Petkov` 43., `Onyeka` 45.+1 und 51., darunter ein Treffer aus etwa 37 Metern, `Futkeu` 49.; `Zeitler` 81.*) **und ist auf 19 Punkte gekommen.** **Gladbach und Frankfurt trennten sich 2:2** (*`Neuhaus` 6., `Mohya` 67.; `Ebnoutalib` 36., `Maluze` 79. nach Vorlage `Uzun`*)**, Gladbach führte zweimal und bleibt mit 6 Punkten Letzter; `Elias Baum` klärte in der Schlussphase einen `Neuhaus`-Schuss auf der Linie.** *Am Freitag hatte Schalke 3:1 beim HSV gewonnen* (*`Karaman` 10., `Sylla` 11., `Hwang` 45.+4; `Bornauw` 83., 57.200 Zuschauer*)*.* ***Für die drei Sonntagspartien ist die Nachrichtenlage von Bayerns Personalnotstand bestimmt:*** **`Vincent Kompany` hat am Samstag erklärt, `Michael Olise` werde „wahrscheinlich" nicht zur Verfügung stehen** (*Fußprellung, nach der er zwei Spiele verpasste und anschließend „mit sehr, sehr viel Schmerzen" spielte; eine Stelle nennt zusätzlich Sehnenprobleme*)**, und weiter fehlen `Manuel Neuer`, `Harry Kane`, `Ismael Saibari`, `Konrad Laimer`, `Jamal Musiala` sowie der gesperrte `Joshua Kimmich`.** *Eine Rückkehr deutet sich an:* **`Serge Gnabry` ist nach Muskelverletzung und Infekt „wenn im Training nichts mehr passiert, morgen dabei" (`Kompany`), und Torwart `Jonas Urbig` ist nach einer Schädelprellung „weiterhin fraglich", wird aber in drei Vorschauen im Tor erwartet.** *Die Vorschauen sehen `Lennart Karl`, `Luis Díaz` und `Nathaniel Brown` offensiv und `Noah Codjo-Evora` im Sturm.* ***Bei Hoffenheim steht `Oliver Baumann` im Tor und `Vladimír Coufal` rechts; `Ozan Kabak` fällt aus, zu `Hlozek` widersprechen sich die Quellen, `Asllani` wird im Angriff erwartet, und `Andrej Kramarić` wird in keiner der Vorschauelfen genannt.*** **Bei Mainz fehlen `Dominik Kohr` (Trainingsrückstand bzw. Sprunggelenk), `Potulski` (Muskelverletzung), `Haidara` (U 23) und `Silas` (Rückstand nach Schien- und Wadenbeinbruch); `Stefan Posch` musste laut `comunio` mit einem Infekt im Training pausieren, steht aber in den Vorschauelfen in der Abwehr, und `Urs Fischer` könnte dieselbe Elf aufbieten, die 3:1 in Leipzig gewann.** **Bei Freiburg sind `Scherhant` (Zeh) und `Muslija` (Aufbautraining nach Kreuzbandriss) die bestätigten Ausfälle, `Jan-Niklas Beste` kehrt nach Sprunggelenksblessur in die Startelf zurück, und die Vorschau nennt `Backhaus; Treu, Ginter, Lienhart, Makengo` sowie `Grifo` und `Matanović`.** ***Bei Werder ist die Personallage deutlich schlechter als dieser Stand bisher wusste:*** **`Mitchell Weiser` fällt bis zum Jahresende aus, `Olivier Deman` nach Infekt und Fußproblemen bis zur Winterpause, und `kicker` führt zusätzlich `Agu`, `Musah`, `Ndiaye`, `Stage`, `Stark` und `Topp` als Ausfälle** — *acht Namen.* **Dagegen ist `Arthur` wieder spielbereit und `Marco Grüll` steht erstmals seit dem 7. November wieder in der Startelf; `Hein` wird im Tor erwartet, `Schmetgens` links, `Füllkrug` im Sturm, und `Njinmah` ist weiter nicht für die Startelf eingeplant.** ***Bei Leverkusen fehlt `Facundo Medina` nach einer Rotsperre***, **dazu `Andrich` (Wade) und `Terrier` (Oberschenkel);** *die Werkself ist Dritter mit 25 Punkten und hat am Donnerstag 4:0 gegen Beşiktaş gewonnen.*
+**Allgemeine Nachrichtenlage:** ***Der 13. Spieltag hat am Sonntag drei Ergebnisse gebracht, die den Tabellenkopf neu sortieren und Bayerns Saison zum ersten Mal einen Riss geben:*** **die TSG Hoffenheim hat den FC Bayern 3:1 geschlagen und ihm die erste Bundesliga-Niederlage der Saison zugefügt** (*`Adam Hložek` 19. per Foulelfmeter und 65., `Fisnik Asllani` 85.; `Nathaniel Brown` 29. für Bayern; `Sven Ulreich` hielt einen weiteren Elfmeter, Schiedsrichter war `Felix Zwayer`*)**.** *`Vincent Kompany` hat eine Analyse verweigert* (*„It happens sometimes in football"*) **und auf die Ausfälle verwiesen: „No excuses" — zugleich nannte er `Manuel Neuer`, `Harry Kane`, `Jamal Musiala`, `Konrad Laimer`, `Ismael Saibari` und den rotgesperrten `Joshua Kimmich`, dazu fehlte Torwart `Jonas Urbig`.** ***„When you can't start 10 players, that happens sometimes in football."*** **Der SC Freiburg hat 4:1 in Mainz gewonnen** (*`Ransford-Yeboah Königsdörffer` traf in der 1. Minute für Mainz, `Igor Matanović` drehte die Partie mit Treffern in der 8. und 35., `Jan-Niklas Beste` 79. und `Yuito Suzuki` 86.*) **und ist damit im elften Pflichtspiel in Folge ungeschlagen; Mainz verliert nach zwei Siegen den Anschluss nach oben.** ***Bayer Leverkusen hat 3:0 bei Werder Bremen gewonnen*** (*`Christian Kofane` 26., `Afonso Moreira` 51., `Malik Tillman` 88.; `Ibrahim Maza` als Spielmacher hervorgehoben*) **und ist an Bayern vorbei auf Platz zwei gezogen; Bremens Kapitän `Marco Friedl` sah in der 74. Minute Gelb-Rot, und Werder hat erstmals in dieser Saison ein Heimspiel verloren.** *Damit führt Dortmund mit 30 Punkten vor Leverkusen (28), Freiburg (27) und Bayern (26).* ***Für den 14. Spieltag ist die Nachrichtenlage von drei Dingen bestimmt, und keines davon ist eine Vorschau:*** **erstens der Winterpause — es ist der letzte Spieltag des Jahres, weiter geht es am 08.01.2027;** **zweitens Freiburgs Reise nach Litauen am Donnerstag, dem letzten Spieltag der Conference-League-Ligaphase** (*Playoffs gesichert, Achtelfinale „in Freiburger Hand"*)**;** **und drittens zwei Trainerdebatten, die ausgerechnet im Kellerduell Schalke – Gladbach aufeinandertreffen.** *Bei den Verletzten ist die Lage dünn und überwiegend aus dem 13. Spieltag belegt:* **Leverkusen fehlen `Robert Andrich` (Wade, bis Anfang Januar) und `Martin Terrier` (Muskelverletzung, etwa vier Wochen), Frankfurt `Oscar Højlund`, `Ritsu Doan` und `Jessic Ngankam`** (*`ligainsider`, `fotmob`-Seite zum 19.12.*)**; Köln führt acht Ausfälle, darunter `Thijs Dallinga` (Kreuzband) und `Timo Hübers` (Knie-Operation), Mainz vier mit `Dominik Kohr`, `Kaishu Potulski`, `Phillipp Mwene` und `Silas`, Paderborn drei und Gladbach neun** (*`ligainsider`-Übersicht, Datum der Erhebung unklar*)**.** ***Zwei Sperren folgen aus dem 13. Spieltag selbst:*** **`Marco Friedl` (Werder) und `Derrick Köhn` (Union) haben Gelb-Rot gesehen** — *die daraus folgende Ein-Spiel-Sperre ist eine Regelfolge und keine belegte Vereinsmeldung, und ich kennzeichne sie unten als solche.* **`Joshua Kimmich` war am 13. Spieltag rotgesperrt; ob die Sperre damit abgelaufen ist, ist nicht belegt.**
 
 ### Die Regeln, nach denen ich diesen Spieltag angelegt habe
 
-**Vollständig aus `lernen.md` übernommen, dreizehn aktive Lehren, Nummerierung wie dort.** ***Die Liste läuft gleich, weil `lernen.md` unverändert ist*** (*letzter Commit `60b48bc` vom 24.10.2026; heute erstmals tatsächlich gegen die Git-Historie und `origin/main` = `1fefdd4` geprüft — siehe Korrektur 1*). **Sobald ein Montagslauf eine Lehre ändert, zieht der nächste Abendlauf diese Liste nach.** ***Zum Stand dieses Laufs hat seit sieben Wochen kein Montagslauf stattgefunden.***
+**Vollständig aus `lernen.md` übernommen, dreizehn aktive Lehren, Nummerierung wie dort.** ***Die Liste läuft gleich, weil `lernen.md` unverändert ist*** (*letzter Commit `3836c8c` vom 25.10.2026; heute mit `git log --oneline -- lernen.md` geprüft, und der Remote-Stand mit `git ls-remote origin` — siehe Korrekturen 1 und 2*). **Sobald ein Montagslauf eine Lehre ändert, zieht der nächste Abendlauf diese Liste nach.** ***Zum Stand dieses Laufs hat seit dem 25.10.2026 kein Montagslauf stattgefunden.***
 
 1. **Eine Torflaute wiegt schwerer als ein guter Tabellenplatz.**
 2. **Ausfälle beim Gegner senken dessen Tore, sie erhöhen nicht automatisch meine.** *Eine Ausfallmeldung ohne Angabe zur Ersatzlösung verschiebt den Tipp nicht.*
@@ -317,156 +345,154 @@
 
 ---
 
-### 1. Hamburger SV – FC Schalke 04
-**Freitag, 11.12.2026, 20:30 Uhr, Volksparkstadion — GESPIELT**
+### 1. FC Bayern München – SV Werder Bremen
+**Freitag, 18.12.2026, 20:30 Uhr, Allianz Arena**
+*Drei Stellen nennen Samstag, 19.12., mit drei verschiedenen Uhrzeiten; ich setze Freitag 20:30 nach Lehre 12 — siehe Korrektur 5.*
 
-**Tipp bei Anpfiff: 1:1**
-***unverändert — die Partie ist gespielt und nicht mehr tippbar***
+**Tipp: 3:1**
+***neuer Spieltag — kein Vergleich möglich***
 
-**Belegtes Ergebnis:** ***1:3 (0:3)*** — *`Karaman` 10., `Sylla` 11., `Hwang` 45.+4, `Bornauw` 83.; 57.200 Zuschauer* (`hsv.de`*,* `bundesliga.com`*-Spielbericht,* `fussballnationalmannschaft` *zweifach,* `sofascore`)**.**
+**Modellwert:** **Bayern 3,531 — Werder 0,783.** *Gerechnet:* **3,6667 × (2,00 ÷ 2,07692) = 3,5309** *und* **1,3333 × (0,8333 ÷ 1,41880) = 0,7831.** ***Die Rundung ergäbe 4:1; ich tippe 3:1 und begründe die Abweichung hier, nicht in einer Fußnote.***
 
-- ***Der Endstand, den der Vortagsstand nicht nennen wollte, liegt heute vor und er weicht vom Halbzeitstand ab.*** **Aus 0:3 wurde 1:3.** *Die Zurückhaltung von gestern war damit richtig, und zwar belegbar:* ***hätte ich den Halbzeitstand zum Endstand gemacht, hätte ich ein falsches Ergebnis in die Aufzeichnung geschrieben.*** **Das ist nach Leverkusens 1:0/4:0 der zweite Fall in drei Tagen.**
-- ***Der Tipp 1:1 ist falsch, und die Lehre, auf der er stand, ist nicht widerlegt, sondern unvollständig.*** **Lehre 1 benannte die schwächere Offensive richtig — zwei Torflauten gegeneinander, Schalke 6 Saisontore, HSV 12 — und sagte nichts darüber, welche der beiden an diesem Abend trifft.** *Schalke hat in einem Spiel die Hälfte seiner Saisontore erzielt und steht jetzt bei 9 in 13 Spielen.* ***Der Montagslauf soll prüfen, ob Lehre 1 eine Richtungsangabe braucht*** — **das hat der Vortagsstand bereits verlangt, und das Ergebnis stützt die Frage.**
-- ***Schwelle S11 Zweig 1 ist nie geprüft worden und ist jetzt endgültig gegenstandslos.*** **Sie verlangte ein HSV-Aufgebot, das `Muheim` oder `Poulsen` zusätzlich als Ausfall belegt, mit der Folge 0:1.** *Auch sie hätte den Tipp nicht gerettet:* ***0:1 ist ebenso falsch wie 1:1.*** **Sie ist als „gebaut und nie geprüft" an den Montagslauf zu melden.**
-- ***Der HSV hat nach dem Seitenwechsel zahlreiche Chancen ungenutzt gelassen*** (*`bundesliga.com`-Spielbericht*)**, Schalke verteidigte den Vorsprung kompakt.** *Nach der Methodik von `lernen.md` ist das **(B)** und keine Anomalie —* **es gab kein Ausschlussereignis, nur eine Fehleinschätzung der Richtung.**
-
----
-
-### 2. Borussia Dortmund – FC Augsburg
-**Samstag, 12.12.2026, 15:30 Uhr, Signal-Iduna-Park — GESPIELT**
-
-**Tipp bei Anpfiff: 2:2**
-***unverändert — die Partie ist gespielt und nicht mehr tippbar***
-
-**Belegtes Ergebnis:** ***4:2 (4:0)*** — *Eigentor `Juma Bah` 17., `Fábio Silva` 27., `Felix Nmecha` 36., `Serhou Guirassy` 41.; `Anton Kade` 46., `Fabian Rieder` 69.* (`kicker`*-Einzelkritik,* `bundesliga.com`*,* `beinsports`*,* `spox`*,* `vavel`*,* `sportnewsafrica`*,* `fussballnationalmannschaft` — *sieben Stellen*)**.**
-
-**Modellwert war:** **Dortmund 2,28 — Augsburg 1,86.**
-
-- ***Der Tipp ist falsch, und die Aufteilung des Fehlers ist lehrreich:*** **der Augsburger Wert 1,855 traf genau — Augsburg hat zwei Tore erzielt —, der Dortmunder Wert 2,284 lag zwei Tore zu niedrig.** *Mein Fehler lag vollständig auf der Heimseite.*
-- ***Die vier unbelegten BVB-Status, die ich nach Lehre 11 nicht verrechnet habe, waren nach Lehre 11 richtig nicht verrechnet — und die Nichtverrechnung hat nicht gereicht.*** **`Anton`, `Svensson`, `Sabitzer` und `Enzo dos Santos` fehlten im Vorfeld als Trainingsabwesende; `Kobels` Knieoperation war der einzige belegte Ausfall.** *Ich habe keinen Abschlag gerechnet, und das war richtig.* ***Der Fehler war nicht der fehlende Abschlag, sondern ein Heimwert, der aus 11 Heimtoren in 6 Spielen stammte und einen Tabellenführer mit `Veerman` in Standardform nicht abbildet.*** **Zwei der vier Treffer fielen nach Standards.**
-- ***Lehre 5 hat hier gegen mich gewirkt, und ich habe sie bewusst wirken lassen.*** **Der Remistipp gegen den Tabellenführer stand auf Augsburgs Auswärtsquote von 3,00 und auf partiebezogener Information — genau, was Lehre 5 verlangt.** *Die Lehre verlangt nicht, dass die partiebezogene Information auch die stärkere ist.* ***Augsburgs 3,00 Auswärtstore je Spiel war die höchste Quote der Liga und hat 2 Tore gebracht; Dortmunds personelle Unsicherheit war unbelegt und hat 4 Gegentore nicht verhindert.***
-- ***Schwelle S2 Zweig 2 ist nie ausgelöst worden und wäre falsch gewesen:*** **ihre Folge lautete 2:3.** *Der Zweig verlangte ein Aufgebot, das `Anton` und einen zweiten Innenverteidiger belegt ausschließt;* **er starb an der Belegklasse.** ***Dass er bei Auslösung noch falscher gelegen hätte als der Tipp, ist für die Bewertung des Schwellenwerks festzuhalten.***
+- ***Der Grund ist eine Verzerrung, die dieser Stand seit Tagen kennzeichnet, und sie ist heute zum ersten Mal auf der Heimseite tippentscheidend.*** **Bayerns Heimquote von 3,6667 Toren je Spiel stammt aus sechs Heimspielen mit 22 Toren, und diese Spiele sind mit `Harry Kane` bestritten worden.** *`Kompany` hat am Sonntag selbst erklärt, `Kane`, `Musiala`, `Neuer`, `Laimer` und `Saibari` fehlten verletzt und `Kimmich` rotgesperrt — „when you can't start 10 players".* ***Der Modellwert liegt 0,031 über der Rundungsgrenze 3,50; ein Abstand von drei Hundertsteln ist eine Rundung und keine Einschätzung***, **und genau diese Diagnose hat der 13. Spieltag bei Gladbach – Frankfurt geliefert** (*Rundung auf 0,050, und sie entschied falsch*)**.** *Ich runde deshalb nicht auf, sondern ab.*
+- ***Dass ich damit nicht einfach den bequemen Weg gehe, zeigt der Gegenbefund, und ich nenne ihn:*** **der 13. Spieltag hat gezeigt, dass mein Modell Heimtore eher unterschätzt** (*zwölf getippte gegen vierzehn tatsächliche bei den sechs Samstagspartien*)**.** *Das spricht für die 4.* ***Ich entscheide trotzdem für die 3, weil der Abschlag hier nicht aus einer Vermutung über das Modell kommt, sondern aus einer belegten Personalie*** — **und weil Bayern am Sonntag mit dieser Elf auswärts genau ein Tor erzielt hat.**
+- ***Eine Doppelzählung schließe ich aus, und das ist der Punkt, an dem Lehre 2 greift:*** **die 3,6667 sind nicht um `Kanes` Tore bereinigt, also ist der Abzug eine einfache Zählung und keine zweite.** *Umgekehrt rechne ich Werders Ausfälle **nicht** in Bayern-Tore um —* ***das verbietet Lehre 2 ausdrücklich,*** **und die Richtung, die sie erlaubt, ist die andere: Werders eigene Ausfälle senken Werders Tore.**
+- ***Genau diese Richtung wende ich an, und zwar als Konsequenz aus dem schwersten Fehltipp des 13. Spieltags.*** **Werder hat am Sonntag zu Hause mit acht Ausfällen 0:3 verloren, und der Vortagsstand hatte 3:2 getippt, weil er die acht Ausfälle nach Lehre 2 nicht verrechnet hat.** *Hinzu kommt `Marco Friedls` Gelb-Rot in der 74. Minute.* ***Werders Auswärtsquote von 1,3333 Toren je Spiel ist mit einem vollständigeren Kader entstanden, und der Modellwert 0,783 liegt ohnehin unter 1*** — **er rundet auf 1, und ich senke ihn nicht auf 0, weil Lehre 8 kein „zu null" trägt und Bayern zu Hause 5 Gegentore in 6 Spielen kassiert hat.**
+- ***Was ich nicht verrechne, und warum:*** **`Friedls` Sperre ist eine Regelfolge** (*Gelb-Rot = ein Spiel*) **und keine belegte Vereins- oder DFB-Meldung;** *ich habe heute keine Bestätigung für diesen konkreten Fall gefunden und kennzeichne sie deshalb als Schlussfolgerung.* **`Kimmichs` Rückkehr ist nach Lehre 11 eine offene Frage** — *bei einer Rotsperre ist die Länge nicht belegt* — **und `Serge Gnabrys` Status ist seit Samstag unverändert ungeklärt.**
+- ***Schwelle S1:*** **Nennt ein Kaderaufgebot oder eine Startelf für Freitag `Harry Kane`, `Jamal Musiala` oder `Michael Olise`, entfällt der Abschlag und der Tipp lautet 4:1.** *Nennt umgekehrt eine amtliche Aufstellung Werder ohne `Füllkrug`, lautet er 3:0.* **Beide Zweige schließen einander aus** (*Lehre 6*)**.**
 
 ---
 
-### 3. VfB Stuttgart – 1. FC Union Berlin
-**Samstag, 12.12.2026, 15:30 Uhr, MHP-Arena — GESPIELT**
+### 2. Bayer 04 Leverkusen – Eintracht Frankfurt
+**Samstag, 19.12.2026, 15:30 Uhr, BayArena**
 
-**Tipp bei Anpfiff: 3:0**
-***unverändert — die Partie ist gespielt und nicht mehr tippbar***
+**Tipp: 3:1**
+***neuer Spieltag — kein Vergleich möglich***
 
-**Belegtes Ergebnis:** ***2:1*** — *`Chris Führich` 37., `Bilal El Khannouss` 65.; `Tom Rothe` 75.; `Derrick Köhn` Gelb-Rot 36.* (`stuttgarter-zeitung`*,* `sportschau`*,* `sport.de`*-Liveticker,* `dongqiudi`)**.**
+**Modellwert:** **Leverkusen 3,313 — Frankfurt 1,208.** *Gerechnet:* **2,8333 × (2,4286 ÷ 2,07692) = 3,3131** *und* **1,7143 × (1,00 ÷ 1,41880) = 1,2083.** ***Beide Werte liegen bequem von ihren Rundungsgrenzen entfernt*** (*0,187 bzw. 0,292*) — **das ist der sauberste Tipp dieses Spieltags.**
 
-**Modellwert war:** **Stuttgart 2,76 — Union 0,42.**
-
-- ***Die Tendenz ist richtig und das ist der eine Treffer dieses Spieltags, den ich vollständig verteidigen kann:*** **Unions Auswärtswert 0,417 war der niedrigste des Spieltags, sechs Ausfälle standen dagegen, und der VfB hat gewonnen.** *Stuttgart steht jetzt bei 17 Punkten und hat laut `stuttgarter-zeitung` „die Negativ-Serie durchbrochen".*
-- ***Die Höhe ist falsch, und zwar genau an der Stelle, an der Lehre 8 gewarnt hat.*** **Der Vortagsstand schrieb: „Lehre 8 sagt ausdrücklich, eine H2H-Serie trägt kein zu null. Das ist die Schwachstelle dieses Tipps, sie ist unverändert offen, und sie ist eine Lehre und keine Vermutung."** ***Union hat getroffen — und zwar in Unterzahl, fast eine Stunde lang und mit zehn Mann.*** *Das ist kein Zufall gegen die Vorzeichen, sondern genau der Fall, den die Lehre beschreibt.*
-- ***`Köhns` Gelb-Rot in der 36. Minute ist nach der Methodik von `lernen.md` eine **(A)-Anomalie**, und sie wirkt gegen meinen Tipp, nicht für ihn.*** **Ein Platzverweis beim Gast hätte das 3:0 wahrscheinlicher machen müssen.** *Dass Union mit zehn Mann traf und Stuttgart nur zwei Tore erzielte,* ***verschärft den Befund statt ihn zu entschuldigen.*** **Ich verrechne die Anomalie deshalb nicht als Entlastung.**
-- ***Der fünfte Zu-null-Tipp dieser Aufzeichnung ist der vierte Fehlschlag*** (*Quote 1 von 5*)**.** *Die Lehre des 5. Spieltags — vollständiger Verzicht auf Zu-null-Tipps — war als Dauerregel gestrichen worden;* ***nach diesem Spieltag ist die Frage, ob sie zurückkommen soll, wieder offen.*** **Das ist Lehrenvorschlag 34.**
-- ***Schwelle S14 Zweig 1 war richtig nicht ausgelöst:*** **`Mittelstädt` und `Jeltsch` standen in den Vorschauelfen, nur `Hendriks` fehlte, und einer von drei ist nicht zwei von drei.** *Ihre Folge lautete 3:1 und wäre ebenfalls falsch gewesen.* ***Der Prüfauftrag des Vortagsstands — „haben `Mittelstädt`, `Jeltsch` und `Hendriks` gespielt" — kann mit meinen Mitteln nicht beantwortet werden; die Spielberichte nennen nur die Torschützen.***
-
----
-
-### 4. 1. FC Köln – RB Leipzig
-**Samstag, 12.12.2026, 15:30 Uhr, RheinEnergie-Stadion — GESPIELT**
-
-**Tipp bei Anpfiff: 2:1**
-***unverändert — die Partie ist gespielt und nicht mehr tippbar***
-
-**Belegtes Ergebnis:** ***4:1 (3:1)*** — *`Mikey Moore` 5. und 32., `Said El Mala` 36. (Foulelfmeter), `Ragnar Ache` 72. bzw. 73.; `Christoph Baumgartner` 45.+1* (`kicker`*-Spielbericht,* `sportschau`*,* `come-on-fc` *zweifach,* `news.de`*,* `fussballnationalmannschaft`)**.**
-
-**Modellwert war:** **Köln 2,46 — Leipzig 1,09.**
-
-- ***Die Tendenz ist richtig, und die Entscheidung, die der Vortagsstand für seine beste hielt, war im Ergebnis falsch.*** **Ich habe Leipzigs doppelten Innenverteidigerausfall mit benannter Ersatzlösung nach Lehre 2 nicht in Kölner Tore umgerechnet, obwohl der Wert 2,461 nur 0,039 unter der Rundungsgrenze lag.** ***Köln hat vier Tore erzielt.*** *Die Gegenrechnung, die der Vortagsstand vorsorglich hingeschrieben hat* (*+0,167 nach dem Frankfurt-Maßstab → 2,628 → Tipp 3:1*)**, lag mit drei getippten Toren näher an den vier tatsächlichen als mein 2:1.**
-- ***Ich ziehe daraus heute keine Änderung an Lehre 2, und ich begründe das:*** **die Methodik von `lernen.md` verlangt für eine neue oder geänderte Lehre „zwei Belege oder einen eindeutigen Einzelfall".** *Lehre 2 stammt aus zwei Fehltipps des 5. Spieltags, wurde am 6. verstärkt und ist die am besten belegte Lehre, die ich habe.* ***Ein einzelner Gegenfall kippt sie nicht — sonst schwankt das Regelwerk mit dem Rauschen, und genau davor warnt die Methodik.*** **Was ich tue: ich melde den Fall als Lehrenvorschlag 35 und schlage dort eine Begrenzung statt einer Streichung vor.**
-- ***Die Schwelle, die ich gestern nach Lehre 11 nicht ausgelöst habe, war inhaltlich erfüllt.*** **S12 Zweig 1 verlangte „`Schwäbe` nicht im Tor"; ich habe „fraglich" nach Lehre 11 als offene Frage behandelt.** ***`kicker` titelt „Doppelter `Moore` und starker `Zieler`" — `Schwäbe` hat nicht gespielt.*** *Die Folge des Zweigs lautete 2:1 und war mit meinem Tipp identisch,* **der Fehler hat also nichts gekostet.** ***Aber Lehre 11 hat hier gegen die Wirklichkeit entschieden, und dass der Preis null war, ist Glück und kein Argument.***
-- ***Leipzigs Wert 1,090 traf die Tendenz*** (*ein Tor, und zwar durch `Baumgartner`*)**.** *Der Fehler lag vollständig auf der Heimseite — wie bei Partie 2.* ***Zwei von sechs Partien zeigen heute dasselbe Muster: der Gastwert stimmte, der Heimwert war zu niedrig.*** **Die Heimmannschaften dieses Spieltags haben 14 Tore in 6 Spielen erzielt (2,33 je Spiel), meine Heimtipps für dieselben Partien summieren sich auf 12 (2,00).** *Das ist ein schwacher Hinweis und kein Beleg, und ich nenne ihn als Prüfauftrag.*
+- ***Die Zahlen beschreiben eine Mannschaft in Form gegen eine, die auswärts regelmäßig Tore kassiert.*** **Leverkusen hat 3:0 in Bremen gewonnen, am Donnerstag zuvor 4:0 gegen `Beşiktaş`, steht bei 9-1-3 und ist an Bayern vorbei auf Platz zwei gezogen.** *Zu Hause 17 Tore in 6 Spielen, 6 Gegentore.* **Frankfurt hat auswärts in 7 Spielen 17 Gegentore kassiert** (*2,43 je Spiel, der zweitschlechteste Wert der Liga*) **und am Samstag 2:2 beim Tabellenletzten gespielt, nachdem es zweimal zurücklag.**
+- ***Gegen den Tipp steht Frankfurts Auswärtstorquote, und sie ist der Grund für die 1 und nicht für mehr:*** **1,7143 Tore je Spiel sind ordentlich, treffen hier aber auf Leverkusens Heim-Gegentorquote von 1,00** — *die zweitbeste der Liga nach Dortmund.* **Die Normierung senkt die 1,71 auf 1,21.** *Frankfurt hat am Samstag zweimal getroffen, beide Male durch Spieler, die auf keiner meiner Listen standen* (*`Ebnoutalib`, `Maluze`*) — ***Lehre 9, und sie trägt die 1 statt der 0.***
+- ***Die Personallage stützt den Tipp in beide Richtungen, und sie ist dünn belegt.*** **Bei Leverkusen fehlen `Andrich` (Wade, bis Anfang Januar) und `Terrier` (Muskelverletzung, etwa vier Wochen)** (*`ligainsider`, `fussballnationalmannschaft`*)**; beide sind seit Wochen weg und damit in den 17 Heimtoren bereits berücksichtigt.** *Nach Lehre 2 verschiebt das nichts.* **Bei Frankfurt führen zwei Stellen `Højlund`, `Doan` und `Ngankam` als Ausfälle** — ***drei Offensivspieler, und das ist die Meldung, die nach Lehre 2 Frankfurts Tore senken dürfte.*** *Ich senke nicht, weil 1,2083 ohnehin auf 1 rundet und ein Abzug ins Nichts ginge.*
+- ***Eine Ausfallliste habe ich nach Lehre 10 verworfen, und sie ist lehrreich:*** **`buli-tipphilfe` führt `Can Uzun` und `Elias Baum` als Frankfurter Ausfälle oder Fragezeichen.** *`Uzun` hat am Samstag das 2:2 vorbereitet, `Baum` einen Schuss auf der Linie geklärt.* ***Eine Startelf schlägt jede Ausfallliste, und diese Liste ist durch das Spiel widerlegt.***
+- ***Zu `Facundo Medina`, und ich nenne ihn, weil der Vortagsstand ihn geführt hat:*** **seine Rotsperre betraf das Spiel in Bremen.** *Ob sie damit abgelaufen ist, ist nicht belegt* — ***nach Lehre 11 eine offene Frage, die ich nicht verrechne.*** **Für einen Innenverteidiger bei 3,31 Heimtoren ist die Folge ohnehin gering.**
+- ***Schwelle S2:*** **Fehlt nach einem amtlichen Aufgebot Leverkusens Torschütze vom Sonntag, `Christian Kofane`, zusammen mit `Patrik Schick`, lautet der Tipp 2:1.** *Steht umgekehrt Frankfurt mit `Højlund`, `Doan` und `Ngankam` in der Startelf, lautet er 3:2.*
 
 ---
 
-### 5. SC Paderborn 07 – SV 07 Elversberg
-**Samstag, 12.12.2026, 15:30 Uhr, Home-Deluxe-Arena — GESPIELT**
+### 3. FC Augsburg – SC Paderborn 07
+**Samstag, 19.12.2026, 15:30 Uhr, WWK Arena**
 
-**Tipp bei Anpfiff: 2:1**
-***unverändert — die Partie ist gespielt und nicht mehr tippbar***
+**Tipp: 2:0**
+***neuer Spieltag — kein Vergleich möglich***
 
-**Belegtes Ergebnis:** ***1:4 (0:2)*** — *`Lukas Petkov` 43., `Francis Onyeka` 45.+1 und 51., `Noel Futkeu` 49.; `Deniz Zeitler` 81.* (`sport.de`*-Liveticker,* `eurosport`*,* `ad-hoc-news`*,* `dongqiudi`*,* `fussballnationalmannschaft`)**.**
+**Modellwert:** **Augsburg 1,605 — Paderborn 0,269.** *Gerechnet:* **2,00 × (1,6667 ÷ 2,07692) = 1,6049** *und* **0,3333 × (1,1429 ÷ 1,41880) = 0,2685.** ***Der Gastwert ist der niedrigste dieses Spieltags und liegt 0,231 unter der Rundungsgrenze.***
 
-**Modellwert war:** **Paderborn 2,12 — Elversberg 0,72.**
-
-- ***Das ist der schlechteste Tipp des Spieltags, und Lehre 8 hat ihn vorhergesagt.*** **Der Vortagsstand schrieb: „Gegen den Tipp steht die H2H-Lage, und sie ist die klarste des Spieltags: Elversberg hat die letzten drei Duelle gewonnen, davon eines in Paderborn und eines mit 5:1. Nach Lehre 8 ist das eine Serie und damit belastbarer als eine Formvermutung … sie zeigt gegen meinen Heimtipp."** ***Elversberg hat das vierte Duell in Folge gewonnen, und wieder hoch.*** *Ich habe die Lehre genannt, als Entscheidung gegen sie gekennzeichnet und verloren.*
-- ***Die Begründung, mit der ich gegen Lehre 8 entschieden habe, war Elversbergs Auswärtsprofil — und es war das falsche Argument.*** **„Elversbergs Auswärtsprofil dieser Saison (5 Tore in 6 Spielen, 0,83 je Spiel) ist das genaue Gegenteil dieser Serie."** *Elversberg hat vier Tore in einem Auswärtsspiel erzielt, also fast so viele wie in den sechs davor zusammen.* ***Eine Saisonquote aus sechs Spielen ist ein schwächerer Beleg als eine vierteilige Serie gegen denselben Gegner, und ich habe die stärkere Information der schwächeren untergeordnet.***
-- ***Der eine Name, den ich richtig hatte, hat getroffen:*** **„`Futkeu` ist der einzige belegte Formspieler, den die Vorschauen nennen" — `Futkeu` traf zum 0:3** *(49.)*. **Die anderen drei Torschützen — `Petkov`, `Onyeka` zweifach, `Zeitler` — standen auf keiner meiner Listen** (*Lehre 9*)**, und `Onyekas` 0:3 fiel aus etwa 37 Metern.**
-- ***Schwelle S5 war in beiden Zweigen richtig nicht ausgelöst, und beide Folgen wären ebenfalls falsch gewesen*** (*1:1 und 2:0*)**.** *Das Schwellenwerk hätte diesen Tipp in keiner Variante gerettet.* ***Was ihn gerettet hätte, war die Lehre, die im Text stand.***
-
----
-
-### 6. Borussia Mönchengladbach – Eintracht Frankfurt
-**Samstag, 12.12.2026, 18:30 Uhr, Borussia-Park — GESPIELT**
-
-**Tipp bei Anpfiff: 2:3**
-***unverändert — die Partie ist gespielt und nicht mehr tippbar***
-
-**Belegtes Ergebnis:** ***2:2*** — *`Florian Neuhaus` 6., `Wael Mohya` 67.; `Younes Ebnoutalib` 36., `Jeremiah Maluze` 79. (Vorlage `Can Uzun`)* (`bundesliga.com`*-Spielbericht,* `radiofrankfurt`*,* `fuldainfo`*,* `ad-hoc-news`*,* `fussballnationalmannschaft`)**.**
-
-**Modellwert war:** **Gladbach 1,68 — Frankfurt 2,55.**
-
-- ***Dieser Tipp ist der Beleg für den Lehrenvorschlag, den der Vortagsstand am Tag vorher formuliert hat, und er belegt ihn exakt.*** **Frankfurts Wert betrug 2,550, die Rundungsgrenze 2,50, der Abstand 0,050 — zwei Tage in Folge.** ***Frankfurt hat zwei Tore erzielt, nicht drei.*** *Hätte die Grenze fünf Hundertstel höher gelegen, wäre der Tipp 2:2 gewesen und das erste exakte Ergebnis dieser Aufzeichnung seit Beginn.* **Der Vortagsstand schrieb: „Der Montagslauf soll ihn genau so abrechnen: nicht als Treffer oder Fehltreffer einer Einschätzung, sondern als Rundungsentscheidung."** ***Das gilt, und es gilt zu meinem Nachteil.***
-- ***Der Gladbacher Wert traf exakt.*** **1,680 wurde auf 2 gerundet, Gladbach hat zweimal getroffen** — *und zwar genau so, wie Lehre 4 es verlangt hatte:* **„Deshalb tippe ich Gladbach zwei Tore und nicht null oder eins, obwohl der Tabellenplatz etwas anderes nahelegt."** ***Das war die beste Einzelentscheidung dieses Spieltags, und sie stand gegen den Tabellenplatz des Letzten.*** *Gladbach führte zweimal.*
-- ***`Jeremiah Maluze` hat das 2:2 erzielt, und ich habe ihn gestern namentlich geführt und nach Lehre 2 nicht verrechnet.*** **„Der Kapitän und Innenverteidiger `Robin Koch` fehlt, `Jeremiah Maluze` dürfte ihn ersetzen … Ein Abwehrausfall senkt die Gegenwehr, nicht die eigene Torquote."** *Der Ersatzmann des ausgefallenen Innenverteidigers hat den Ausgleich erzielt.* ***Das ist Lehre 9 in ihrer schärfsten Form: nicht nur stand der Torschütze nicht auf meiner Liste — er stand darauf, und ich habe ihn ausdrücklich als torlos eingeordnet.***
-- ***Schwelle S13 war in beiden Zweigen widerlegt, und einer der beiden hätte das exakte Ergebnis geliefert.*** **S13 Zweig 2 verlangte, dass ein Frankfurter Aufgebot `Doan` doch nicht führt, Folge 2:2.** *Der Zweig starb am 11.12., weil `hessenschau` `Doans` Rückkehr bestätigte —* ***und 2:2 war das Ergebnis.*** **Das ist Zufall und kein Argument für den Zweig** (*seine Bedingung war inhaltlich falsch, nicht nur unerfüllt*)**, aber es ist festzuhalten:** *mein Schwellenwerk hat an diesem Spieltag das richtige Ergebnis einmal formuliert und aus richtigen Gründen verworfen.*
+- ***Das ist der sechste Zu-null-Tipp dieser Aufzeichnung, und die Quote lautet 1 Treffer aus 5. Ich schreibe sie hin, bevor ich den Tipp begründe.*** **Lehrenvorschlag 34 verlangt für einen Zu-null-Tipp „einen belegten Grund auf der Torseite des Gastes, nicht nur einen niedrigen Modellwert".** ***Dieser Grund liegt hier vor und ist die auffälligste Einzelzahl des Spieltags:*** **Paderborn hat in sechs Auswärtsspielen zwei Tore erzielt** (*0,3333 je Spiel*)**.** *Das ist keine Formdelle, sondern eine Torflaute über ein halbes Jahr —* ***Lehre 1 in ihrer ursprünglichen Fassung.***
+- ***Nach Lehre 4 tippe ich den Aufsteiger nach Spielweise und Personallage, nicht nach Tabellenplatz oder Heimrecht*** — **und beides zeigt in dieselbe Richtung:** *Paderborn hat am Samstag zu Hause 1:4 gegen Elversberg verloren, drei Ausfälle sind in der Übersicht geführt* (*`Hoffmeier`, `Awortwie-Grant`, `Gayret`*)**, und `Curda` fällt nach einer Oberschenkelfraktur aus** (*ältere Meldung, Datum unklar — nach Lehre 13 als gegenbestätigt nicht verwendbar, weil eine zweite Quelle fehlt*)**.** **Zu Hause ist Paderborn ordentlich** (*15:11 in 7*)**, auswärts nicht** — ***und am 14. Spieltag zählt die Auswärtsseite.***
+- ***Die Heimseite ist der schwächere Teil dieses Tipps, und ich sage warum:*** **Augsburgs Heimquote von 2,00 Toren je Spiel ist unauffällig, und die Mannschaft hat am Samstag in Dortmund 2:4 verloren, nach 0:4 zur Halbzeit.** *Die 31 Saisontore stammen überwiegend aus Auswärtsspielen* (*17 in 6*) — ***eine Verteilung, die ich nicht erklären kann und die ich nicht in einen Heimwert umdeute.*** **1,6049 rundet auf 2, mit 0,105 Abstand zur Grenze.**
+- ***Zur Augsburger Personallage gibt es zwei Angaben, die einander widersprechen, und ich verrechne keine.*** **Eine ältere Vorschau nennt fünf Ausfälle** (*`Banks`, `Brackelmann`, `Massengo`, `Matsima`, `Mounié`*)**, eine jüngere Notiz nennt `Mounié` als „den einzigen offiziellen Augsburger Ausfall".** *Beide beziehen sich auf frühere Spieltage.* ***Nach Lehre 11 ist das eine offene Frage; nach Lehre 2 wäre selbst die Fünferliste kein Grund, Paderborns Tore zu erhöhen.***
+- ***Schwelle S3:*** **Erzielt Paderborn bis Samstag eine belegte Verstärkung in der Offensive oder nennt eine Vorschau `Filip Bilbija` in der Startelf, lautet der Tipp 2:1.** *Fehlen umgekehrt bei Augsburg nach amtlichem Aufgebot drei oder mehr Offensivspieler, lautet er 1:0.*
 
 ---
 
-### 7. 1. FSV Mainz 05 – SC Freiburg
-**Sonntag, 13.12.2026, 15:30 Uhr, Mewa Arena — OFFEN**
-
-**Tipp: 1:2**
-***unverändert***
-
-**Modellwert:** **Mainz 0,7155 — Freiburg 2,189.** *Gerechnet mit dem neuen Ligaschnitt:* **1,50 × (1,00 ÷ 2,09649) = 0,7155** *und* **1,40 × (2,1667 ÷ 1,38596) = 2,1886.** ***Der überlieferte Arbeitswert 1,94 bleibt unrekonstruierbar und wird weiter mitgeführt.***
-
-- ***Zwei Mainzer Ausfälle sind heute neu, und beide bewegen den Heimwert nicht.*** **`Haidara` fehlt (U 23) und `Silas` hat Rückstand nach einem Schien- und Wadenbeinbruch** (*`kicker`-Vorschau über `fussballnationalmannschaft`, `comunio`*)**; dazu bleiben `Kohr` und `Potulski`.** *`Silas` ist ein Offensivspieler, und das wäre der einzige tipprelevante Name —* ***aber ein Bruch mit „Rückstand" ist ein Langzeitausfall, und die 9 Heimtore in 6 Spielen sind ohne ihn erzielt worden.*** **Er ist in der Quote bereits enthalten, und ein zweites Abziehen wäre Doppelzählung.** *Das ist dieselbe Begründung, mit der der Vortagsstand `Topps` Ausfall bei Werder behandelt hat.*
-- ***`Stefan Posch` ist der eine Status, der heute offen bleibt, und ich verrechne ihn nach Lehre 11 nicht.*** **`comunio` meldet, er habe mit einem Infekt im Training pausiert müssen; dieselbe und andere Vorschauen führen ihn in der Abwehr** (*„Zentner im Tor sowie Posch, Gruber und da Costa in der Abwehr"*)**.** ***Eine Quelle für beide Richtungen ist eine offene Frage und kein Beleg.*** *Er ist Innenverteidiger — eine Wirkung hätte er ohnehin auf Freiburgs Wert, nicht auf Mainz' Torquote, und dort reicht 0,32 Abstand zur Grenze nicht.*
-- ***Freiburgs Lage ist heute präziser belegt als gestern und sie stützt den Tipp:*** **`Muslija` ist im Aufbautraining nach einem Kreuzbandriss** (*gestern nur „Knie"*)**, `Scherhant` fehlt mit einer Zehenverletzung, und `Jan-Niklas Beste` kehrt nach Sprunggelenksblessur in die Startelf zurück.** *Die Vorschauelf nennt `Backhaus; Treu, Ginter, Lienhart, Makengo` sowie `Grifo` und `Matanović`.* ***Zwei Langzeitausfälle bei einem Verein mit 24 Punkten verschieben nach Lehre 2 nichts, und ein Rückkehrer in der Startelf spricht für den Gast.***
-- ***Lehre 1 trägt diesen Tipp und sie ist heute an anderer Stelle beschädigt — ich sage beides.*** **Mainz hat zu Hause 9 Tore in 6 Spielen erzielt und 13 kassiert (1,50 / 2,17); Freiburg kassiert auswärts 1,00 Tore je Spiel, den besten Wert der Liga.** *Die Torflaute wiegt schwerer als Platz 12.* ***Gleichzeitig hat Lehre 1 heute bei Partie 1 die schwächere Offensive richtig benannt und die falsche Mannschaft getroffen.*** **Hier ist die Rollenverteilung eindeutiger — die Heimschwäche steht gegen die beste Auswärtsabwehr, nicht gegen eine zweite Torflaute.** *Dass ich das nach dem heutigen Befund dazusage, ist der Mindestanspruch.*
-- ***Gegen den Tipp steht, dass Mainz auswärts 2,50 Tore je Spiel erzielt und 3:1 in Leipzig gewonnen hat, und dass `Urs Fischer` dieselbe Elf aufbieten könnte.*** **Das ist die Auswärtsseite und zählt hier nicht.** *Aber Leipzig hat heute in Köln 1:4 verloren —* ***die Mannschaft, gegen die Mainz 3:1 gewann, ist an diesem Spieltag erneut mit vier Gegentoren eingebrochen.*** **Das relativiert den Mainzer Auswärtserfolg und spricht damit eher für meinen Tipp als gegen ihn;** *ich verrechne es nicht, weil es eine Wertung und keine Quote ist.*
-- ***Schwelle S7 Zweig 1 bleibt, was der Vortagsstand vorhergesagt hat: nie prüfbar.*** **Sie verlangte ein Freiburger Aufgebot, das drei Startelfspieler des Panathinaikos-Spiels ersetzt, Folge 1:1.** *Für ein Sonntagsspiel liegt am Samstagabend kein Aufgebot vor, und ich habe die vollständige Panathinaikos-Startelf nie belegt — ich kann die Wechsel also nicht einmal zählen.* ***Sie ist als „gebaut und nie prüfbar" an den Montagslauf zu melden, zum zweiten Tag in Folge und mit derselben Begründung.***
-
----
-
-### 8. TSG Hoffenheim – FC Bayern München
-**Sonntag, 13.12.2026, 17:30 Uhr, PreZero Arena — OFFEN**
-*Eine Stelle nennt abweichend 16:30; fünf nennen 17:30, und ich setze 17:30 (Lehre 12).*
+### 4. 1. FSV Mainz 05 – 1. FC Köln
+**Samstag, 19.12.2026, 15:30 Uhr, Mewa Arena**
 
 **Tipp: 1:1**
-***unverändert***
+***neuer Spieltag — kein Vergleich möglich***
 
-**Modellwert:** **Hoffenheim 0,7287 — Bayern 2,165.** *Gerechnet:* **1,8333 × (0,8333 ÷ 2,09649) = 0,7287** *und* **1,50 × (2,00 ÷ 1,38596) = 2,1646.** ***Die Rundung dieser Werte ergäbe 1:2; die am 11.12. ausgelöste Schwelle S10 Zweig 1 überschreibt sie mit 1:1, und das ist der Zweck einer vorab festgelegten Folge.***
+**Modellwert:** **Mainz 1,277 — Köln 1,223.** *Gerechnet:* **1,4286 × (1,8571 ÷ 2,07692) = 1,2774** *und* **0,7143 × (2,4286 ÷ 1,41880) = 1,2226.** ***Zwei Werte, die auf fünf Hundertstel beieinanderliegen und beide mit über 0,22 Abstand auf 1 runden*** — **das ist der am wenigsten knappe Remistipp, den dieses Modell hergeben kann.**
 
-- ***Die Grundlage der gestrigen Änderung ist heute von einer Pressemeldung zu einem Trainerzitat aufgestiegen, und das ist die wichtigste Bestätigung dieses Laufs.*** **`Vincent Kompany` hat am Samstag selbst erklärt, `Olise` werde „wahrscheinlich" nicht zur Verfügung stehen** (*`t-online`, `ran`, `Yahoo`, `fussballnationalmannschaft`, `goal`, `headtopics`, `fcbinside` — sieben Stellen*)**; der Grund ist eine Fußprellung, nach der er zwei Spiele verpasste und dann „mit sehr, sehr viel Schmerzen" spielte, eine Stelle nennt zusätzlich Sehnenprobleme.** *Nach Lehre 10 schlägt ein Trainerzitat jede Pressemeldung und jede Prognose —* ***und gestern stand die Änderung auf vier Pressemeldungen, heute auf dem Trainer.*** **Die Schwelle, deren Wiederbelebung der Vortagsstand als angreifbar gekennzeichnet hat, steht damit auf der höchstmöglichen Belegklasse.**
-- ***Und ich muss die Gegeninformation nennen, denn sie ist die einzige echte Neuigkeit, die gegen meinen Tipp spricht: `Serge Gnabry` könnte zurückkehren.*** **`Kompany`: „Er ist, wenn im Training nichts mehr passiert, morgen dabei."** ***Das ist nach Lehre 11 eine offene Frage und kein Beleg*** — **der Satz enthält seine eigene Bedingung, und drei Vorschauen führen `Gnabry` weiter unter den Ausfällen.** *Ich verrechne ihn deshalb nicht.* ***Ich sage aber, was ich täte, wenn er belegt wäre:*** **ich würde den Tipp trotzdem nicht ändern, und zwar nicht aus Trägheit, sondern weil ein Rückkehrer gegen fünf belegte Ausfälle plus eine Sperre steht** — *`Kane`, `Musiala`, `Olise`, `Neuer`, `Laimer`, `Saibari` und der gesperrte `Kimmich`.* **Davon sind drei bis vier Offensivspieler.**
-- ***Dass ich die Schwelle nicht zurücknehme, ist eine Entscheidung, die ich begründen muss, weil sie der Spiegelfall zu gestern ist.*** **Der Vortagsstand hat eine Schwelle wiederbelebt, deren Erledigung auf einer falschen Begründung stand, und das selbst als Nachverhandlung gekennzeichnet.** ***Heute wäre die umgekehrte Nachverhandlung bequem: die Schwelle wieder abschalten, weil `Gnabry` zurückkommt und 2,165 auf 2 rundet.*** *Das tue ich nicht.* **Eine vorab festgelegte Folge wird nicht durch eine spätere, unverbundene Verbesserung aufgehoben** — ***sonst ist die Vorabfestlegung wertlos, und ich könnte jeden Tag den Tipp nehmen, der mir gerade gefällt.*** *Lehrenvorschlag 30 des Vortagsstands fragt, ob die Wiederbelebung zulässig war;* **ich stelle die Gegenfrage dazu und überlasse beide dem Montagslauf.**
-- ***Die Bayern-Startelf, die die Vorschauen erwarten, stützt den Tipp stärker als die Schwelle:*** **im Tor `Jonas Urbig` (nach Schädelprellung „weiterhin fraglich", in drei von vier Vorschauen dennoch gesetzt; `playmakerstats` nennt `Sven Ulreich`), offensiv `Lennart Karl`, `Luis Díaz` und `Nathaniel Brown`, im Sturm `Noah Codjo-Evora`** (*`dazn`, `comunio`, `eurosport`, `playmakerstats`*)**.** *Die Viererkette wird von zwei Stellen unterschiedlich besetzt* (*`Boey`/`Kim`/`Tah`/`Davies` gegen `Stanišić`/`Tah`/`Upamecano`/`Ito`*)**.** ***Eine Mannschaft, die `Kane` durch einen namentlich kaum geführten Stürmer ersetzen muss, ist nicht die Mannschaft, deren 9 Auswärtstore in 6 Spielen den Wert 1,50 ergaben*** — **und genau das ist der Grund, aus dem der Modellwert 2,165 zu hoch bleibt.**
-- ***Auf der Hoffenheimer Seite ist die Lage heute besser belegt und sie ändert nichts.*** **`Oliver Baumann` im Tor, `Vladimír Coufal` rechts, `Asllani` im Angriff erwartet; `Ozan Kabak` fällt aus, zu `Hlozek` widersprechen sich die Quellen** (*`comunio` stellt ihn auf, andere führen ihn als fehlend*)**, zu `Hranač` und `Rots` ebenso.** ***`Andrej Kramarić` wird in keiner Vorschauelf genannt*** — **sein Status ist damit den dritten Tag in Folge eine offene Frage und wird nach Lehre 11 nicht verrechnet.** *Hoffenheims Wert 0,7287 rundet ohne jede Zutat auf 1;* **die Heimseite des Tipps braucht keine Personalie.**
-- ***Lehre 3 greift nicht:*** **Bayern spielte am Dienstag zu Hause mit fünf Tagen Abstand, Hoffenheims Auswärtsspiel in Brüssel ist am 10.12. als „nicht weit" entschieden.** *Kein Abschlag auf keiner Seite.*
+- ***Die Partie ist das Duell zweier Mannschaften mit 16 Punkten, und beide sind dort aus entgegengesetzten Richtungen angekommen.*** **Mainz hat am Sonntag zu Hause 1:4 gegen Freiburg verloren, nach einem Führungstreffer in der ersten Minute, und zuvor zwei Spiele in Folge gewonnen** (*darunter 3:1 in Leipzig*)**.** **Köln hat am Samstag zu Hause 4:1 gegen Leipzig gewonnen** (*`Moore` 5., 32., `El Mala` 36. per Foulelfmeter, `Ache` 72./73.*)**.** *Der Gegensatz löst sich auf, sobald man nach Heim und Auswärts trennt:* ***Mainz ist zu Hause die schlechteste Mannschaft seiner Tabellenregion*** (*10:17 in 7 Spielen*)**, Köln auswärts ebenso** (*5:13 in 7, 0,71 Tore je Spiel*)**.**
+- ***Lehre 1 trägt diesen Tipp zweimal und in beide Richtungen, und das ist ungewöhnlich genug, um es zu benennen.*** **Mainz' Heimtorflaute** (*1,43 je Spiel*) **spricht gegen einen Heimsieg, Kölns Auswärtstorflaute** (*0,71 je Spiel*) **gegen einen Auswärtssieg.** *Zugleich ist Mainz' Heim-Gegentorquote mit 2,4286 die drittschlechteste der Liga —* **genau das hebt Kölns schwachen Auswärtswert über die Grenze auf 1.** ***Ohne diesen Faktor wäre der Tipp 1:0, und er wäre schlechter begründet.***
+- ***Lehre 5 verbietet mir hier ausdrücklich etwas, und ich halte mich daran:*** **Mainz' Platz 12 begründet keinen Auswärtstipp für Köln.** *Was einen solchen begründen würde, wäre eine partiebezogene Information — und die liegt nicht vor.* ***Köln führt acht Ausfälle*** (*`Dallinga` mit Kreuzbandriss, `Hübers` nach Knie-Operation, dazu `Skhiri`, `Castro-Montes`, `Rondic`, `Schmied`, `Lochoshvili`, `van den Berg` — `ligainsider`, Erhebungsdatum unklar*)**, Mainz vier** (*`Kohr`, `Potulski`, `Mwene`, `Silas`*)**.** **Nach Lehre 2 senken Kölns Ausfälle Kölns Tore und erhöhen nicht Mainz' Tore** — *und 1,2226 hat 0,22 Luft nach unten, bevor sich etwas ändert.*
+- ***Ein Name spricht gegen den Tipp und ich nenne ihn:*** **`Ragnar Ache` ist nach seiner Oberschenkelverletzung zurück und hat am Samstag zweimal getroffen** (*72./73.*)**, `Mikey Moore` doppelt.** *Eine Kölner Offensive mit zwei Doppelpackern aus dem Vorspiel ist nicht die Offensive, die 5 Auswärtstore in 7 Spielen erzielt hat.* ***Ich hebe trotzdem nicht an, weil die 0,71 aus sieben Spielen stammt und ein Heimspiel darüber nichts aussagt*** — **dieselbe Disziplin, mit der dieser Stand Elversbergs 5:2 nie in einen Auswärtswert umgedeutet hat.**
+- ***Schwelle S4:*** **Steht `Ache` in einem amtlichen Kölner Aufgebot für Mainz und fehlt bei Mainz `Nadiem Amiri` oder `Paul Nebel`, lautet der Tipp 1:2.** *Fehlt umgekehrt `Ache`, lautet er 1:0.* **Die Zweige schließen einander aus.**
 
 ---
 
-### 9. SV Werder Bremen – Bayer 04 Leverkusen
-**Sonntag, 13.12.2026, 19:30 Uhr, Weserstadion — OFFEN**
+### 5. SV 07 Elversberg – Hamburger SV
+**Samstag, 19.12.2026, 15:30 Uhr, Ursapharm-Arena an der Kaiserlinde**
 
-**Tipp: 3:2**
-***unverändert***
+**Tipp: 4:1**
+***neuer Spieltag — kein Vergleich möglich***
 
-**Modellwert:** **Werder 2,928 — Leverkusen 1,924.** *Gerechnet:* **2,8333 × (2,1667 ÷ 2,09649) = 2,9282** *und* **2,00 × (1,3333 ÷ 1,38596) = 1,9241.**
+**Modellwert:** **Elversberg 3,508 — HSV 1,108.** *Gerechnet:* **2,8333 × (2,5714 ÷ 2,07692) = 3,5079** *und* **0,8571 × (1,8333 ÷ 1,41880) = 1,1076.** ***Der Heimwert liegt 0,008 über der Rundungsgrenze 3,50 — der knappste Abstand, den dieses Modell je produziert hat.***
 
-- ***Dies ist der Tipp, bei dem ich heute am ehesten hätte ändern müssen, und ich sage zuerst, was dagegen steht, statt es hinter die Begründung zu schieben.*** **Werders Ausfallliste ist deutlich länger, als dieser Stand bisher wusste: acht Namen** — *`Weiser` (bis Jahresende), `Deman` (Infekt und Fußprobleme, bis zur Winterpause), dazu nach `kicker` `Agu`, `Musah`, `Ndiaye`, `Stage`, `Stark` und `Topp`* (`weser-kurier`*,* `kicker`*-Aufstellungsseite über* `fussballnationalmannschaft`*,* `ms-aktuell`*,* `90min`)**.** ***Der Vortagsstand kannte zwei davon.***
-- ***Ich ändere den Tipp trotzdem nicht, und die Begründung ist eine Zahl und ein Name.*** **Die Zahl: `Werders` 2,928 müsste unter 2,50 fallen, um auf 2 zu runden — ein Rückgang von 14,6 %.** *Von den acht Namen ist einer Stürmer* (*`Topp`*)*, und der fehlt seit längerem und ist damit in den 17 Heimtoren aus 6 Spielen bereits berücksichtigt;* **`Weiser` und `Deman` sind Außenverteidiger, die übrigen fünf Abwehr und Mittelfeld.** ***Der Name: `Marco Grüll` steht erstmals seit dem 7. November wieder in der Startelf, und `Arthur` ist wieder spielbereit*** (*`weser-kurier`, `fussballnationalmannschaft`*)**.** **Die Offensive — `Füllkrug` im Sturm, `Grüll` auf dem Flügel — ist die stärkste, die dieser Spieltagsstand bei Werder gesehen hat.** *Nach Lehre 7 verhindert eine Sturmnot keinen Heimsieg, wenn die Flügel treffen;* ***hier gibt es keine Sturmnot, sondern einen Flügelrückkehrer.***
-- ***`Medinas` Rotsperre bei Leverkusen ist die zweite neue Meldung, und ich rechne sie nach Lehre 2 nicht in Werder-Tore um — am selben Tag, an dem Lehre 2 mich bei Partie 4 zwei Tore gekostet hat.*** **`Facundo Medina` fehlt nach einer Roten Karte, dazu `Andrich` (Wade) und `Terrier` (Oberschenkel)** (*`kicker`*)**.** *Das ist dieselbe Konstellation wie bei Partie 4: ein Abwehrausfall beim Gast, Werders Wert nur 0,43 von der Grenze 3,50 entfernt.* ***Ich hebe nicht an, weil die Methodik von `lernen.md` einen einzelnen Gegenfall ausdrücklich nicht als Beleg zählt*** — **und weil eine Anhebung diesmal auf 3,50 müsste, also 0,43 statt der 0,039 von gestern.** *Die Rundung ist hier nicht knapp, und damit stellt sich die Frage nicht in derselben Schärfe.* **Das sage ich, damit niemand meine Konsistenz für Härte hält: sie ist hier billig zu haben.**
-- ***Der Tipp bleibt mit fünf Toren der höchste des Spieltags, und seine Schwachstelle ist unverändert.*** **Er beruht auf zwei Quoten am oberen Rand** (*Werder 2,83 Heimtore, Leverkusen 2,17 Auswärts-Gegentore*) **und auf einem einzigen belegten H2H-Ergebnis, das in die andere Richtung zeigt** (*Leverkusen 0:2 Werder, 2024/25 — ein Werder-Sieg, aber zu null*)**.** *Nach Lehre 8 trägt ein Ergebnis keine Serie —* ***und nach dem heutigen Spieltag sage ich dazu, dass Lehre 8 zweimal recht hatte, wo ich sie überstimmt habe.*** **Hier überstimme ich sie nicht: es gibt keine Serie.**
-- ***Leverkusens 4:0 gegen Beşiktaş bleibt ohne Wirkung, und die Begründung ist dieselbe wie gestern:*** **es war ein Heimspiel, Lehre 3 greift nicht, und ein einzelnes europäisches Ergebnis ist keine Änderung einer Saisonquote von 2,00 Auswärtstoren je Spiel.** *Dass `Quansah` als Innenverteidiger zwei der vier Tore erzielte, ist Lehre 9 und kein Torwert für Bremen.* ***Nach diesem Samstag mit dreizehn Torschützen, die auf keiner meiner Listen standen, ist Lehre 9 die am dichtesten belegte Lehre, die ich habe.***
-- ***Die Mittelfeldbesetzung ist zwischen den Quellen offen und ich verrechne sie nicht:*** **`kicker` sieht `Reis` und `Lynen`, `weser-kurier` und `fussballnationalmannschaft` nennen `Reis`/`Chuki` bzw. `Lynen`/`Chuki`; `Hein` im Tor und `Schmetgens` links sind übereinstimmend, `Njinmah` ist nicht für die Startelf eingeplant.** *Drei Vorschauen mit drei Zentren sind nach Lehre 10 keine Aufstellung.* ***Die amtliche Elf kommt am Sonntag gegen 18:30 — nach dem letzten Lauf dieses Spieltags.***
+- ***Ich muss hier dieselbe Frage beantworten wie bei Partie 1 und entscheide sie anders, und das ist der Prüfstein für die Konsistenz dieses Laufs.*** **Bei Bayern habe ich die 3,531 abgerundet, hier runde ich die 3,508 auf.** *Der Unterschied ist nicht der Abstand — er ist bei Elversberg sogar kleiner —,* ***sondern ob eine belegte partiebezogene Information gegen die Zahl steht.*** **Bei Bayern steht `Kanes` belegter Ausfall gegen eine mit ihm entstandene Quote.** ***Bei Elversberg steht nichts dergleichen:*** *die Heimquote von 2,8333 stammt aus sechs Heimspielen mit 17 Toren, die Mannschaft hat am Samstag 4:1 in Paderborn gewonnen, und es gibt keine Meldung über einen Ausfall, der diese Quote trüge.* **Ohne Gegeninformation folge ich der Rundung — das ist die Regel, von der Partie 1 die begründete Ausnahme ist.**
+- ***Der zweite Grund ist HSVs Auswärtsbilanz, und sie ist die schlechteste der Liga:*** **6 Tore und 18 Gegentore in 7 Auswärtsspielen** (*0,86 / 2,57 je Spiel*)**.** *Der HSV hat am Freitag zu Hause 1:3 gegen Schalke verloren, nach 0:3 zur Halbzeit, und steht bei 13:28 Toren —* ***der schlechtesten Tordifferenz der oberen Tabellenhälfte und der zweitschlechtesten Offensive der Liga.*** **Nach Lehre 1 wiegt diese Torflaute schwerer als die 16 Punkte.**
+- ***Der Direktvergleich stützt den Tipp und ich verwende ihn als Vorbehalt in die andere Richtung, nicht als Grund:*** **Elversberg ist in beiden belegten Duellen ungeschlagen geblieben** (*4:2 zu Hause, 0:0 in Hamburg; 2. Bundesliga 2024/25*)**.** *Nach Lehre 8 ist das keine Serie, sondern zwei Spiele, und nach Lehre 12 fehlt die Spieltagsprüfung.* ***Aber das 4:2 zeigt in dieselbe Richtung wie die Quoten, und das 0:0 erinnert daran, dass diese Paarung auch torlos enden kann*** — **genau deshalb ist dies der Tipp, bei dem ich mich bei einem Fehlschlag am wenigsten beschweren darf.**
+- ***Nach Lehre 4 tippe ich auch Elversberg als Aufsteiger nach Spielweise und Personallage, nicht nach Heimrecht*** — **und die Spielweise ist der Grund für die 4:** *17 Heimtore in 6 Spielen, 4 Auswärtstore in Paderborn, darunter ein Treffer aus rund 37 Metern.* **Zu den Personallagen beider Vereine liegt heute nichts Belegtes vor** — ***das ist eine offene Recherchelücke und keine Entwarnung.***
+- ***Was ich ausdrücklich nicht tue:*** **ich rechne HSVs 1:3 vom Freitag nicht gegen die Auswärtsquote.** *Es war ein Heimspiel.* ***Dieselbe Disziplin, die bei Partie 9 gegen Schalke und bei Partie 4 gegen Köln gilt, gilt hier gegen den HSV.***
+- ***Schwelle S5:*** **Fehlen nach einem amtlichen Elversberger Aufgebot zwei oder mehr der Torschützen vom 4:1 in Paderborn** (*`Petkov`, `Onyeka`, `Futkeu`*)**, lautet der Tipp 3:1.** *Fehlt beim HSV nach amtlicher Aufstellung `Fábio Vieira`, lautet er 4:0.* ***Die Zweige schließen einander aus; löst keiner aus, bleibt es bei 4:1.***
+
+---
+
+### 6. RB Leipzig – Borussia Dortmund
+**Samstag, 19.12.2026, 18:30 Uhr, Red Bull Arena**
+
+**Tipp: 1:1**
+***neuer Spieltag — kein Vergleich möglich***
+
+**Modellwert:** **Leipzig 1,284 — Dortmund 0,783.** *Gerechnet:* **4,00 × (0,6667 ÷ 2,07692) = 1,2840** *und* **1,3333 × (0,8333 ÷ 1,41880) = 0,7831.** ***Beide Werte runden auf 1, mit 0,216 bzw. 0,283 Abstand.***
+
+- ***Dies ist das Topspiel des Spieltags und der Tipp, der am stärksten gegen die Augenscheinlichkeit steht, deshalb begründe ich ihn ausführlicher.*** **Leipzig erzielt zu Hause 4,00 Tore je Spiel** (*24 in 6*) — **der mit Abstand höchste Wert der Liga.** *Trotzdem steht hier eine 1.* ***Der Grund ist Dortmunds Auswärtsabwehr: 4 Gegentore in 6 Auswärtsspielen, 0,6667 je Spiel, der beste Wert der Liga.*** **Die Normierung senkt die 4,00 auf 1,28** — *und das ist kein Rechentrick, sondern genau die Aussage, die beide Zahlen gemeinsam treffen:* **die beste Heimoffensive trifft auf die beste Auswärtsdefensive.**
+- ***Die Form spricht für Dortmund und gegen Leipzig, und sie ändert den Tipp nicht.*** **Dortmund führt mit 30 Punkten, hat 4:2 gegen Augsburg gewonnen und kassiert in 13 Spielen nur 11 Gegentore.** **Leipzig hat am Samstag 1:4 in Köln verloren und steht bei 22 Punkten als Fünfter** — *mit 36 erzielten Toren, dem Höchstwert der Liga, und 23 kassierten.* ***Eine Mannschaft, die auswärts 18 Gegentore in 7 Spielen zulässt und zu Hause 24 Tore schießt, ist zwei verschiedene Mannschaften*** — **und am Samstag zählt die bessere.**
+- ***Leipzigs Innenverteidigung ist die Information, die ich am liebsten verrechnen würde und nach Lehre 2 nicht darf.*** **Am Samstag fehlten beide etatmäßigen Innenverteidiger, und Köln erzielte vier Tore.** *Dortmunds Auswärtswert 0,783 würde mit einem Zuschlag auf über 1,00 steigen und dann auf 1 runden —* ***er rundet schon jetzt auf 1, der Zuschlag ginge also ins Leere.*** **Genau deshalb ist diese Partie der Ort, an dem Lehrenvorschlag 35** (*fester Zuschlag bei belegtem Innenverteidigungs-Notstand*) **folgenlos bliebe, während er am 13. Spieltag zwei Tore gekostet hat.** *Ich wende ihn nicht an, weil er ein Vorschlag und keine Lehre ist.*
+- ***Gegen den Remistipp steht, dass Dortmund als Tabellenführer in Leipzig nicht auf ein 1:1 spielen muss, und dafür habe ich keine Zahl.*** **Was ich habe, ist Dortmunds Auswärtstorquote von 1,3333** (*8 Tore in 6 Spielen*) — ***die eines Tabellenführers, der auswärts verwaltet statt zu überrollen.*** *Nach Lehre 1 ist das keine Torflaute, aber es ist auch kein Wert, der zwei Tore trägt.*
+- ***Zur Belastung:*** **kein Europapokalspiel in dieser Woche für beide** (*CL-Ligaphase ruht bis Ende Januar, Leipzig spielt ohnehin nicht international*)**, kein Pokal.** ***Lehre 3 greift nicht.***
+- ***Schwelle S6:*** **Nennt eine amtliche Leipziger Aufstellung beide etatmäßigen Innenverteidiger als zurück, lautet der Tipp 2:1.** *Fehlt bei Dortmund nach amtlichem Aufgebot `Serhou Guirassy`, lautet er 1:0.*
+
+---
+
+### 7. SC Freiburg – VfB Stuttgart
+**Sonntag, 20.12.2026, 15:30 Uhr, Europa-Park-Stadion**
+
+**Tipp: 2:1**
+***neuer Spieltag — kein Vergleich möglich***
+
+**Modellwert:** **Freiburg 2,506 — Stuttgart 1,151.** *Gerechnet:* **2,4286 × (2,1429 ÷ 2,07692) = 2,5057** *und* **1,4286 × (1,1429 ÷ 1,41880) = 1,1507.** ***Nach Abzug gemäß Lehre 3: Freiburg 2,006.***
+
+- ***Dies ist die Partie, an der der wichtigste Befund dieses Laufs hängt, und er verschiebt den Tipp um ein volles Tor.*** **Freiburg spielt am Donnerstag, 17.12., um 21:00 Uhr auswärts bei `FK Kauno Žalgiris` in Litauen** — *dem letzten Spieltag der Conference-League-Ligaphase, rund 1.500 Kilometer entfernt, mit Anpfiff am späten Abend.* **Das Bundesligaspiel folgt am Sonntag um 15:30, also drei Tage später.** ***Aktive Lehre 3 verlangt dafür einen halben Tor-Abschlag: 2,5057 − 0,5 = 2,0057, und damit rundet der Heimwert auf 2 statt auf 3.***
+- ***Die Rundung ohne Abschlag wäre die knappste des Spieltags gewesen, und das macht den Abschlag doppelt wichtig.*** **2,5057 liegt 0,0057 über der Grenze 2,50** — *ein halbes Hundertstel.* ***Ein Tipp auf diesen Abstand wäre eine Rundung und keine Einschätzung gewesen; der Abschlag aus Lehre 3 ist dagegen eine Entscheidung mit Beleg,*** **und er führt von 3 auf 2, also weg von der Grenze und nicht über sie.**
+- ***Die Ausnahme der Lehre habe ich geprüft und sie greift nicht, und ich sage, was mich daran stört.*** **Lehre 3 nimmt den Abschlag zurück, wenn der Europapokaltermin belegt als Schonungstermin geplant ist — Trainerzitat, nicht Vermutung.** *Der SWR meldet, Freiburgs Playoff-Teilnahme sei gesichert und das Achtelfinale liege „in Freiburger Hand";* ***das ist ein starker Grund zu vermuten, dass `Julian Schuster` in Kaunas rotiert.*** **Aber eine Lagebeschreibung ist kein Zitat, und nach Lehre 11 steht kein Tipp auf einer offenen Frage.** *Ich wende den Abschlag an und notiere die Schwelle.*
+- ***Freiburgs Form spricht gegen den Abschlag, und sie ist beträchtlich:*** **elf Pflichtspiele in Folge ungeschlagen, 4:1 in Mainz, 2:1 gegen Panathinaikos, 2:1 im Pokal in Kaiserslautern, Platz drei mit 27 Punkten, zu Hause 17:8 in 7 Spielen.** *`Igor Matanović` hat am Sonntag zweimal getroffen und in Kaiserslautern als Joker das Siegtor erzielt.* ***Genau deshalb bleibt der Tipp ein Heimsieg und wird nicht zum Remis:*** **2,006 rundet auf 2, nicht auf 1** — **der Abschlag nimmt ein Tor, nicht den Sieg.**
+- ***Stuttgart ist die 1, und der Wert ist solide belegt:*** **1,4286 Auswärtstore je Spiel** (*10 in 7*)**, 2,1429 Gegentore auswärts, Platz 10 mit 17 Punkten und einem 2:1 gegen Union, das eine Negativserie beendet hat.** *Gegen Freiburgs Heim-Gegentorquote von 1,1429 — der drittbesten der Liga — bleibt davon 1,151.* ***Zur Stuttgarter Personallage liegt heute nichts Belegtes vor; das ist eine Lücke, die die Läufe bis Sonntag zu schließen haben.***
+- ***Schwelle S7:*** **Äußert sich `Julian Schuster` vor Sonntag belegt dahingehend, dass er in Kaunas rotiert oder Stammspieler schont, entfällt der Abschlag und der Tipp lautet 3:1.** *Spielt Freiburg in Kaunas umgekehrt mit der Elf vom Sonntag durch und gewinnt nicht, bleibt es bei 2:1.* ***Dieser Zweig ist der erste seit Tagen, der vor dem Anpfiff tatsächlich prüfbar ist*** — **die Aufstellung aus Kaunas liegt am Donnerstagabend vor, und der Abendlauf vom 17. oder 18.12. kann sie lesen.**
+
+---
+
+### 8. 1. FC Union Berlin – TSG Hoffenheim
+**Sonntag, 20.12.2026, 17:30 Uhr, Stadion An der Alten Försterei**
+
+**Tipp: 1:1**
+***neuer Spieltag — kein Vergleich möglich***
+
+**Modellwert:** **Union 1,009 — Hoffenheim 1,410.** *Gerechnet:* **1,1429 × (1,8333 ÷ 2,07692) = 1,0088** *und* **1,00 × (2,00 ÷ 1,41880) = 1,4096.** ***Der Gastwert liegt 0,090 unter der Rundungsgrenze 1,50 — das ist der knappste Abstand dieses Spieltags nach den Partien 5 und 7, und er entscheidet zwischen 1:1 und 1:2.***
+
+- ***Ich nenne zuerst, was gegen meinen Tipp spricht, weil es heute gleich dreifach vorliegt.*** **Erstens die Form: Hoffenheim hat am Sonntag den FC Bayern 3:1 geschlagen und steht mit 16 Punkten auf Platz 13, Union mit 7 Punkten auf Platz 17 bei 1-4-8.** **Zweitens der Direktvergleich: zwei belegte Duelle, zwei Hoffenheimer Siege** (*2:4 und 1:3 aus Unions Sicht*)**.** **Drittens die Rundung: 1,4096 ist nur 0,090 von der 2 entfernt, und ein Zuschlag von 6,4 % würde den Tipp auf 1:2 drehen.** ***Dieser Tipp ist der angreifbarste dieses Laufs, und ich sage das, bevor ich ihn verteidige.***
+- ***Er steht trotzdem, und der Grund ist Lehre 5 in genau der Lage, für die sie geschrieben wurde.*** **„Die Tabellenposition der Heimmannschaft begründet keinen Auswärtstipp, solange keine partiebezogene Information dazukommt."** *Unions Platz 17 ist kein Grund.* ***Die partiebezogene Information wäre Hoffenheims Auswärtsquote — und die ist 1,00 Tore je Spiel, 6 Tore in 6 Auswärtsspielen, einer der schlechtesten Werte der Liga.*** **Das 3:1 gegen Bayern war ein Heimspiel** (*Hoffenheim zu Hause: 14:13 in 7*)**, und nach derselben Disziplin, die dieser Stand gegen Köln, HSV und Schalke anwendet, wird daraus kein Auswärtswert.**
+- ***Unions 1 ist der schwächere Teil und sie hält gerade so.*** **1,1429 Heimtore je Spiel** (*8 in 7*) **und 2,00 Gegentore zu Hause; der Modellwert 1,0088 liegt 0,491 über der Grenze 0,50, also sehr sicher auf 1, aber nur knapp über dem Punkt, an dem er überhaupt existiert.** *Union hat in 13 Spielen 11 Tore erzielt* — ***die schlechteste Offensive nach Schalke,*** **und am Samstag trotz einstündiger Unterzahl in Stuttgart getroffen** (*`Rothe` 75.*)**.** *Nach Lehre 9 trifft eine Mannschaft auch mit zehn Mann, und nach Lehre 1 ist Unions Torflaute der Grund, warum hier keine 2 steht.*
+- ***`Derrick Köhns` Gelb-Rot vom Samstag ist die einzige neue Personalie, und ich kennzeichne ihre Belegklasse genau.*** **Dass er in der 36. Minute binnen einer Minute Gelb-Rot sah, ist durch die Spielberichte belegt.** *Dass daraus eine Ein-Spiel-Sperre folgt, ist eine Regelfolge und keine belegte Vereins- oder DFB-Meldung — ich habe dafür heute keine Bestätigung gefunden.* ***Für den Tipp ist es ohnehin ohne Folge:*** **`Köhn` ist Außenverteidiger, und Unions 1,0088 hängt an der Torquote, nicht an der Abwehr.** *Union führt in der Übersicht acht Ausfälle, darunter `Markgraf` (Kreuzbandriss) und `Khedira`* (*`ligainsider`, Datum unklar*)**.**
+- ***Schwelle S8:*** **Nennt eine amtliche Hoffenheimer Aufstellung `Adam Hložek` und `Fisnik Asllani` gemeinsam in der Startelf — die beiden Torschützen vom Sonntag —, lautet der Tipp 1:2.** *Fehlt einer von beiden, bleibt es bei 1:1.* ***Nach Nutzervorgabe prüfe ich, was diese Schwelle für die Ergebnisverteilung bedeutet:*** **sie höbe einen Tipp auf 1:2 und damit die Zahl der 2:1/1:2-Tipps von eins auf zwei.** *Die Grenze von sechs risse dadurch nicht,* ***und kein anderer Tipp müsste nachgeben.***
+
+---
+
+### 9. FC Schalke 04 – Borussia Mönchengladbach
+**Sonntag, 20.12.2026, 19:30 Uhr, Veltins-Arena**
+
+**Tipp: 0:1**
+***neuer Spieltag — kein Vergleich möglich***
+
+**Modellwert:** **Schalke 0,206 — Gladbach 0,777.** *Gerechnet:* **0,1429 × (3,00 ÷ 2,07692) = 0,2063** *und* **1,2857 × (0,8571 ÷ 1,41880) = 0,7767.** ***Beide Werte liegen klar von ihren Grenzen entfernt*** (*0,294 bzw. 0,277*)**.**
+
+- ***Das ist der einzige Auswärtstipp dieses Spieltags, und er gilt ausgerechnet dem Tabellenletzten mit einem Saisonsieg. Ich begründe ihn mit einer einzigen Zahl, und sie ist außergewöhnlich:*** **Schalke hat in sieben Heimspielen ein einziges Tor erzielt.** *0,1429 Tore je Heimspiel.* ***Das ist keine Formdelle und keine Sturmnot, sondern die extremste Torflaute, die dieser Stand je geführt hat*** — **und Lehre 1 sagt, dass sie schwerer wiegt als alles andere.**
+- ***Lehre 4 verlangt für den Aufsteiger Schalke eine Einschätzung nach Spielweise und Personallage statt nach Tabellenplatz oder Heimrecht, und beides bestätigt die 0.*** **Schalke hat in 13 Spielen 9 Tore erzielt, die schwächste Offensive der Liga, und davon 8 auswärts.** *Die Übersicht führt sechs Ausfälle.* ***Dass Schalke am Freitag 3:1 beim HSV gewonnen hat — `Karaman` 10., `Sylla` 11., `Hwang` 45.+4 —, rechne ich ausdrücklich nicht gegen die Heimquote:*** **es war ein Auswärtsspiel, und ein Auswärtsergebnis sagt über ein Heimspiel nichts.** *Dieselbe Disziplin hat dieser Stand am 09.12. gegen Elversbergs 5:2 angewandt.*
+- ***Die Schwachstelle dieses Tipps ist nicht die 0, sondern wer sie halten soll, und das ist der unbequemste Satz dieses Berichts.*** **Das „zu null" ginge auf das Konto von Gladbach — der schlechtesten Auswärtsabwehr der Liga mit 21 Gegentoren in 7 Spielen** (*3,00 je Spiel*)**.** ***Nach Lehre 8 trägt keine Serie ein „zu null", und nach Lehrenvorschlag 34 braucht ein Zu-null-Tipp einen Beleg auf der Torseite der Nullmannschaft.*** **Dieser Beleg liegt vor** (*1 Heimtor in 7 Spielen*)**, aber er liegt auf Schalkes Seite und nicht auf Gladbachs Abwehrseite** — *die Normierung berücksichtigt Gladbachs Löchrigkeit bereits mit dem Faktor 1,44, und selbst damit bleibt Schalke bei 0,21.* **Das ist die Rechnung; ob sie der Wirklichkeit standhält, ist die offene Frage dieses Tipps.**
+- ***Gladbachs 1 ist besser belegt, als der letzte Tabellenplatz vermuten lässt.*** **9 Auswärtstore in 7 Spielen** (*1,2857 je Spiel*) **sind mehr, als Schalke, Union oder Paderborn auswärts erzielen**, *und Gladbach hat am Samstag in Mönchengladbach zweimal getroffen und zweimal geführt* (*`Neuhaus` 6., `Mohya` 67.*)**.** ***Nach Lehre 4 wird auch der Tabellenletzte nach Spielweise getippt, und seine Spielweise bringt Tore*** — **nur bekommt er mehr.** *Die Übersicht führt neun Gladbacher Ausfälle; nach Lehre 2 senken sie Gladbachs Tore und erhöhen nicht Schalkes, und 0,777 hat 0,277 Luft nach unten.*
+- ***Die Trainerfrage ist bei dieser Partie keine Randnotiz und ich verrechne sie trotzdem nicht.*** **`Matthäus` hält bei Gladbach einen Wechsel vor der Winterpause für denkbar, `fussballdaten` fragt nach einem „Trainer-Aus nach Schalke-Spiel", und `BILD` meldet laut `90min`, Schalke bereite eine Trennung von `Muslić` vor — während Sportvorstand `Baumann` ihm im selben Text „demonstrativ den Rücken stärkt".** *Das ist nach Lehre 11 eine offene Frage mit widersprüchlicher Quellenlage.* ***Beide Mannschaften haben am 13. Spieltag unter ihren amtierenden Trainern gespielt, und ein Trainerwechsel wäre eine Information, die kein Modellwert abbildet.***
+- ***Schwelle S9:*** **Wird bis Sonntag bei einem der beiden Vereine ein Trainerwechsel belegt vollzogen, lautet der Tipp 1:1** — *weil ein Wechsel vor allem den Heimwert verändert und eine Null gegen einen Antrittseffekt nicht zu halten ist.* **Bleiben beide im Amt und nennt eine amtliche Schalker Aufstellung `Karaman`, `Sylla` und `Hwang` gemeinsam, lautet er 1:1 ebenfalls** — ***die Zweige fallen hier zusammen, und ich lasse das so stehen, statt künstlich zwei Folgen zu konstruieren*** (*Lehre 6: wenige, grob geschnittene Schwellen*)**.**
 
 ---
 
@@ -474,138 +500,125 @@
 
 ### Übersicht der neun Tipps
 
-| # | Partie | Anstoß | Tipp | Modellwert | Ergebnis | Vergleich zum Vortag |
+| # | Partie | Termin | Tipp | Modellwert | Abstand zur Rundungsgrenze | Vergleich |
 |---|---|---|---|---|---|---|
-| 1 | HSV – Schalke | Fr 20:30 | **1:1** | *1,10 : 1,04* | ***1:3*** | *unverändert, gespielt* |
-| 2 | Dortmund – Augsburg | Sa 15:30 | **2:2** | *2,28 : 1,86* | ***4:2*** | *unverändert, gespielt* |
-| 3 | Stuttgart – Union | Sa 15:30 | **3:0** | *2,76 : 0,42* | ***2:1*** | *unverändert, gespielt* |
-| 4 | Köln – Leipzig | Sa 15:30 | **2:1** | *2,46 : 1,09* | ***4:1*** | *unverändert, gespielt* |
-| 5 | Paderborn – Elversberg | Sa 15:30 | **2:1** | *2,12 : 0,72* | ***1:4*** | *unverändert, gespielt* |
-| 6 | Gladbach – Frankfurt | Sa 18:30 | **2:3** | *1,68 : 2,55* | ***2:2*** | *unverändert, gespielt* |
-| 7 | Mainz – Freiburg | So 15:30 | **1:2** | *0,7155 : 2,189* | *offen* | *unverändert* |
-| 8 | Hoffenheim – Bayern | So 17:30 | **1:1** | *0,7287 : 2,165* | *offen* | *unverändert* |
-| 9 | Werder – Leverkusen | So 19:30 | **3:2** | *2,928 : 1,924* | *offen* | *unverändert* |
+| 1 | **Bayern – Werder** | Fr 20:30 | **3:1** | *3,531 / 0,783* | ***0,031*** / 0,283 | *neuer Spieltag* |
+| 2 | **Leverkusen – Frankfurt** | Sa 15:30 | **3:1** | *3,313 / 1,208* | 0,187 / 0,292 | *neuer Spieltag* |
+| 3 | **Augsburg – Paderborn** | Sa 15:30 | **2:0** | *1,605 / 0,269* | 0,105 / 0,231 | *neuer Spieltag* |
+| 4 | **Mainz – Köln** | Sa 15:30 | **1:1** | *1,277 / 1,223* | 0,223 / 0,277 | *neuer Spieltag* |
+| 5 | **Elversberg – HSV** | Sa 15:30 | **4:1** | *3,508 / 1,108* | ***0,008*** / 0,392 | *neuer Spieltag* |
+| 6 | **Leipzig – Dortmund** | Sa 18:30 | **1:1** | *1,284 / 0,783* | 0,216 / 0,283 | *neuer Spieltag* |
+| 7 | **Freiburg – Stuttgart** | So 15:30 | **2:1** | *2,006 / 1,151* | 0,494 / 0,349 | *neuer Spieltag* |
+| 8 | **Union – Hoffenheim** | So 17:30 | **1:1** | *1,009 / 1,410* | 0,491 / ***0,090*** | *neuer Spieltag* |
+| 9 | **Schalke – Gladbach** | So 19:30 | **0:1** | *0,206 / 0,777* | 0,294 / 0,277 | *neuer Spieltag* |
 
-**Struktur des Spieltags:** *vier Heimsiege* (*3, 4, 5, 9*)**, zwei Auswärtssiege** (*6, 7*)**, drei Remis** (*1, 2, 8*)**.** *Summe der getippten Tore: **30** — nachgerechnet: 2+4+3+3+3+5+3+2+5 = 30 — also **3,333 je Spiel**.* ***Ligaschnitt dieser Saison nach 114 Partien: 3,4825 Tore je Spiel*** (*397 Tore*) — **mein Spieltag liegt 4,3 % darunter.** *Gestern waren es 2,7 % — der Abstand ist gewachsen, weil die sechs Samstagspartien mit 4,50 Toren je Spiel über dem Schnitt lagen.*
+**Verteilung:** *fünf Heimsiege* (*1, 2, 3, 5, 7*)**,** *drei Remis* (*4, 6, 8*)**,** *ein Auswärtssieg* (*9*)**.**
+**Tore:** *17 Heimtore, 8 Gasttore, zusammen 25 in neun Partien* — ***2,78 je Spiel.***
 
-> ***Drei Befunde zur Struktur, und der erste ist ein Treffer:***
->
-> - ***Die Struktur der sechs gespielten Partien lautet: drei Heimsiege*** (*2, 3, 4*)**, zwei Auswärtssiege** (*1, 5*)**, ein Remis** (*6*)**.** *Getippt hatte ich für dieselben sechs: drei Heimsiege, einen Auswärtssieg, zwei Remis.* ***Übereingestimmt haben zwei*** (*Partien 3 und 4, beide Heimsiege*) — **bei Partie 2 hatte ich Remis statt Heimsieg, bei Partie 5 Heimsieg statt Auswärtssieg, bei Partie 1 Remis statt Auswärtssieg, bei Partie 6 Auswärtssieg statt Remis.** *Die Verteilung meiner Tipps war der tatsächlichen also ähnlich* (*3/1/2 gegen 3/2/1*)**, die Zuordnung zu den Partien nicht** — ***zwei von sechs ist genau die Ratequote bei drei möglichen Ausgängen.***
-> - **Der Spieltag enthält **einen** Zu-null-Tipp** (*Partie 3*)**, und er ist heute gescheitert — die Aufzeichnung kennt jetzt 1 Treffer aus 5 Zu-null-Tipps.**
-> - ***Drei Remistipps bleiben der höchste Wert dieser Woche, und einer von ihnen ist heute eingetroffen — bei der falschen Partie.*** **Ich tippte Remis bei 1, 2 und 8; remis endete Partie 6, für die ich 2:3 getippt hatte.** *Liganormal sind 25 Remis in 114 Partien, also 21,9 %; drei von neun sind 33,3 %.* ***Ich tippe deutlich mehr Remis als die Liga spielt, und dieser Spieltag hat die Auffälligkeit nicht entschärft, sondern bestätigt.***
+> ***Eine Zahl, die ich gegen mich selbst führe:*** **der Saisonschnitt liegt bei 3,50 Toren je Spiel** (*409 in 117*)**, mein Tippschnitt bei 2,78.** *Der 13. Spieltag hat gezeigt, dass dieses Modell Tore eher unterschätzt — zwanzig getippte gegen siebenundzwanzig tatsächliche.* ***Ich korrigiere das nicht pauschal nach oben, weil eine pauschale Korrektur keine Einschätzung wäre, sondern eine zweite Rundung*** — **aber es ist der Punkt, an dem der Montagslauf ansetzen sollte, und er steht unten als Prüfauftrag.**
 
 ### Prüfung der Nutzervorgabe zur Ergebnisverteilung
 
-***Die Vorgabe lautet: höchstens sechs der neun Tipps dürfen auf 2:1 oder 1:2 lauten, beide Richtungen zusammengezählt.*** **Die Prüfung ist nach allen neun Tipps und vor dem Speichern durchgeführt.**
+***Geprüft, nachdem alle neun Tipps standen, und vor dem Speichern.***
 
-| # | Partie | Tipp | 2:1 oder 1:2? |
-|---|---|---|---|
-| 1 | HSV – Schalke | 1:1 | *nein* |
-| 2 | Dortmund – Augsburg | 2:2 | *nein* |
-| 3 | Stuttgart – Union | 3:0 | *nein* |
-| 4 | **Köln – Leipzig** | **2:1** | ***JA*** |
-| 5 | **Paderborn – Elversberg** | **2:1** | ***JA*** |
-| 6 | Gladbach – Frankfurt | 2:3 | *nein* |
-| 7 | **Mainz – Freiburg** | **1:2** | ***JA*** |
-| 8 | Hoffenheim – Bayern | 1:1 | *nein* |
-| 9 | Werder – Leverkusen | 3:2 | *nein* |
+| Tipp | Lautet auf 2:1 oder 1:2? |
+|---|---|
+| 1. Bayern – Werder **3:1** | *nein* |
+| 2. Leverkusen – Frankfurt **3:1** | *nein* |
+| 3. Augsburg – Paderborn **2:0** | *nein* |
+| 4. Mainz – Köln **1:1** | *nein* |
+| 5. Elversberg – HSV **4:1** | *nein* |
+| 6. Leipzig – Dortmund **1:1** | *nein* |
+| 7. Freiburg – Stuttgart **2:1** | ***ja*** |
+| 8. Union – Hoffenheim **1:1** | *nein* |
+| 9. Schalke – Gladbach **0:1** | *nein* |
 
-***Ergebnis: drei von neun.*** **Die Grenze von sechs ist nicht erreicht, der Abstand beträgt drei Tipps, und es wird kein Tipp verschoben.**
+***Ergebnis: 1 von 9.*** **Die Grenze von sechs ist nicht erreicht, und kein Tipp wurde ihretwegen geändert.** *Unterschreiten ist nach der Vorgabe kein Ziel, und ich habe deshalb auch nichts in Richtung 2:1 verschoben.*
 
-> ***Die Vorgabe war in diesem Lauf kein Anlass für irgendeine Entscheidung, und sie hätte es an einer Stelle sein können:*** **bei Partie 9 hätte eine Anhebung des Werder-Werts über 3,50 den Tipp auf 4:2 gebracht und die Zahl unberührt gelassen; bei Partie 7 hätte eine Senkung des Freiburger Werts unter 1,50 den Tipp auf 1:1 gebracht und die Zahl auf zwei gesenkt.** ***Beides habe ich nicht getan, und zwar aus den bei den Partien genannten inhaltlichen Gründen und nicht wegen der Vorgabe.*** *Unterschreiten ist nach der Vorgabe selbst kein Ziel.*
->
-> ***Der von der Vorgabe verlangte Vorausblick ist heute gegenstandslos:*** **es gibt keine offene Schwelle, die einen Tipp auf 2:1 oder 1:2 heben könnte.** *Die einzige noch nicht erledigte Schwelle ist S7 Zweig 1 mit der Folge 1:1, und sie ist nicht prüfbar.* ***Damit kann die Grenze bis Sonntagabend nicht reißen, und es muss kein nachgebender Tipp benannt werden.***
+> ***Die Vorgabe verlangt zusätzlich zu prüfen, ob eine Schwelle einen Tipp auf 2:1 oder 1:2 heben würde und was dann nachgäbe.*** **Fünf der neun Schwellen hätten diese Folge:** *S2 Zweig 1* (*2:1*)**, S3 Zweig 1** (*2:1*)**, S4 Zweig 1** (*1:2*)**, S6 Zweig 1** (*2:1*) **und S8 Zweig 1** (*1:2*)**.** *S1 führte dagegen auf 4:1 und S7 auf 3:1, also nicht in die gezählte Ergebnisform.* ***Selbst wenn alle fünf zugleich auslösten, stünde die Zahl bei sechs und damit genau auf der erlaubten Grenze*** — **kein anderer Tipp müsste nachgeben.** *Ich vermerke das bei den betroffenen Partien und führe es hier zusammen.*
 
-### Vom Modell zum Tipp — die Rundungen der drei offenen Partien
+### Vom Modell zum Tipp — die Rundungen und die zwei Abweichungen
 
-| # | Heimwert | → | Gastwert | → | Tipp | Abstand zur nächsten Grenze |
+| # | Heimwert | gerundet | Auswärtswert | gerundet | Tipp | Abweichung? |
 |---|---|---|---|---|---|---|
-| 7 | 0,7155 | 1 | 2,1886 | 2 | **1:2** | *Heim 0,2155 bis 0,50; Gast 0,3114 bis 2,50* |
-| 8 | 0,7287 | 1 | 2,1646 | 2 → ***1 per Schwelle*** | **1:1** | ***die Rundung ist hier nicht maßgeblich***; *Gast 0,3354 bis 2,50* |
-| 9 | 2,9282 | 3 | 1,9241 | 2 | **3:2** | *Heim 0,4282 bis 2,50; Gast 0,4241 bis 1,50 — **beide Seiten unkritisch*** |
+| 1 | 3,531 | *4* | 0,783 | *1* | **3:1** | ***ja — Abschlag wegen `Kanes` belegtem Ausfall; Abstand zur Grenze 0,031*** |
+| 2 | 3,313 | *3* | 1,208 | *1* | **3:1** | nein |
+| 3 | 1,605 | *2* | 0,269 | *0* | **2:0** | nein |
+| 4 | 1,277 | *1* | 1,223 | *1* | **1:1** | nein |
+| 5 | 3,508 | *4* | 1,108 | *1* | **4:1** | nein — *Abstand 0,008, aber keine Gegeninformation* |
+| 6 | 1,284 | *1* | 0,783 | *1* | **1:1** | nein |
+| 7 | 2,506 → **2,006** | *2* | 1,151 | *1* | **2:1** | ***ja — halber Tor-Abschlag nach Aktiver Lehre 3*** |
+| 8 | 1,009 | *1* | 1,410 | *1* | **1:1** | nein |
+| 9 | 0,206 | *0* | 0,777 | *1* | **0:1** | nein |
 
-> ***Kein offener Tipp steht heute auf einem Abstand von weniger als zwei Zehnteln zur Rundungsgrenze, und das ist nach dem heutigen Befund die beste Nachricht dieses Abschnitts.*** **Gestern standen drei von neun unter einem Zehntel, und einer von ihnen — Partie 6 mit 0,050 — ist heute genau an dieser Rundung gescheitert.** *Der engste offene Abstand beträgt 0,2155* (*Mainz*)**, der zweitengste 0,3114** (*Freiburg*)**.** ***Von den drei Tipps, die noch offen sind, ist keiner im Sinne von Lehrenvorschlag 31 eine Rundungsentscheidung.***
-
-### Bestand der Schwellen — abgeschlossen
-
-| Schwelle | Partie | Bedingung | Folge | Status |
-|---|---|---|---|---|
-| ~~**S1**~~ | 1 | `Remberg` **und** `Muheim` aus | 1:1 | ***AUSGELÖST am 07.12. — Partie 1:3 verloren, Folge falsch*** |
-| ~~**S2** Zweig 1~~ | 2 | Rotation nach Inter | 2:2 | ***GEPRÜFT, nicht ausgelöst*** |
-| ~~**S2** Zweig 2~~ | 2 | Aufgebot belegt `Anton` **und** zweiten Innenverteidiger aus | 2:3 | ***ERLEDIGT — und die Folge wäre mit 2:3 gegen 4:2 falscher gewesen als der Tipp*** |
-| ~~**S3** (alt)~~ | 3 | zwei von `Mittelstädt`, `Jeltsch`, `Hendriks` aus | 3:1 | ***ZURÜCKGENOMMEN am 10.12. — die Rücknahme war richtig, 3:1 wäre falsch gewesen*** |
-| ~~**S3** (neu) Zweig 2~~ | 3 | Stuttgarter Rotation nach Lille | 2:1 | ***ERLEDIGT — und 2:1 wäre das exakte Ergebnis gewesen*** |
-| ~~**S5** Zweig 1~~ | 5 | Paderborner Offensivausfall per `scp07.de`/Aufgebot | 1:1 | ***ERLEDIGT — 1:1 wäre ebenfalls falsch gewesen*** |
-| ~~**S5** Zweig 2~~ | 5 | drei Elversberger Offensivausfälle per Aufgebot | 2:0 | ***ERLEDIGT — 2:0 wäre ebenfalls falsch gewesen*** |
-| ~~**S6**~~ | 6 | *ersetzt durch S13* | — | ***ERSETZT am 10.12.*** |
-| **S7** Zweig 1 | 7 | Freiburger Aufgebot zeigt Rotation von drei Panathinaikos-Startelfspielern | **1:1** | ***NIE PRÜFBAR — Sonntagsaufgebot, letzter Lauf ist heute*** |
-| ~~**S7** Zweig 2~~ | 7 | `Beste` zurück **und** `Scherhant` im Kader | 1:2 | ***WIDERLEGT am 10.12.*** |
-| ~~**S8**~~ | 8 | Hoffenheimer Belastungsreaktion | 0:2 | ***GEGENSTANDSLOS am 10.12.*** |
-| ~~**S9** Zweig 1~~ | 9 | `Njinmah` aus **und** `Grüll` nicht in der Startelf | 2:2 | ***WIDERLEGT am 11.12. — heute zusätzlich: `Grüll` steht in der Startelf*** |
-| ~~**S9** Zweig 2~~ | 9 | `Schick` zusätzlich zu `Terrier` aus | 3:1 | ***WIDERLEGT am 10.12.*** |
-| **S10** Zweig 1 | 8 | Prag-Niederlage **und** weiterer Bayern-Offensivausfall | **1:1** | ***AUSGELÖST am 11.12. — heute durch `Kompany`-Zitat auf höchste Belegklasse gehoben*** |
-| ~~**S10** Zweig 2~~ | 8 | `Kimmich`-Sperre auf ein Spiel reduziert | 1:3 | ***ERLEDIGT am 10.12.*** |
-| ~~**S11** Zweig 1~~ | 1 | HSV-Aufgebot: `Muheim` **oder** `Poulsen` zusätzlich aus | 0:1 | ***NIE GEPRÜFT — Partie gespielt; 0:1 wäre ebenfalls falsch gewesen*** |
-| ~~**S11** Zweig 2~~ | 1 | `Vozar` **und** `Schallenberg` doch im Aufgebot | 1:2 | ***WIDERLEGT am 10.12.*** |
-| ~~**S12** Zweig 1~~ | 4 | `Schwäbe` nicht im Tor (+`Lochoshvili`) | 2:1 / 1:1 | ***NICHT AUSGELÖST — aber `Schwäbe` spielte nicht; der Tatbestand war erfüllt, Lehre 11 hat ihn verworfen*** |
-| ~~**S12** Zweig 2~~ | 4 | `Estève` **und** `Seiwald` aus | 2:0 | ***NICHT AUSGELÖST — 2:0 wäre falsch gewesen*** |
-| ~~**S13** Zweig 1~~ | 6 | `Honorat` aus | 1:3 | ***WIDERLEGT am 11.12. — 1:3 wäre falsch gewesen*** |
-| ~~**S13** Zweig 2~~ | 6 | `Doan` doch nicht dabei | 2:2 | ***WIDERLEGT am 11.12. — und 2:2 war das Ergebnis*** |
-| ~~**S14** Zweig 1~~ | 3 | zwei von `Mittelstädt`, `Jeltsch`, `Hendriks` doch aus | 3:1 | ***NICHT AUSGELÖST — 3:1 wäre falsch gewesen*** |
-| ~~**S14** Zweig 2~~ | 3 | Rotation nach Lille per Aufgebot/`Hoeneß`-Zitat | 2:0 | ***NICHT AUSGELÖST — 2:0 wäre falsch gewesen*** |
-
-> ***Der Bestand: ein offener Zweig, und er ist nicht prüfbar*** (*S7 Zweig 1 verlangt ein Sonntagsaufgebot*)**.** **Gestern waren es zwei.**
+> ***Zwei Abweichungen, und sie sind unterschiedlicher Art — das ist der Kern der Selbstkontrolle dieses Laufs.*** **Die bei Partie 7 folgt einer aktiven Lehre und ist durch sie gedeckt.** ***Die bei Partie 1 folgt keiner Lehre, sondern einer belegten Personalie gegen eine verzerrte Quote*** — **und sie ist damit die Art von Entscheidung, die Lehrenvorschlag 33 verlangt: eine partiebezogene Information, die stärker belegt ist als die Zahl, gegen die sie steht.** *`Kompanys` eigene Ausfallliste ist ein Trainerzitat; Bayerns Heimquote ist eine Saisonstatistik.* ***Nach der Logik von Vorschlag 33 schlägt das Zitat die Quote.***
 >
-> ***Zum ersten Mal kann ich das Schwellenwerk an Ergebnissen messen, und das Ergebnis ist vernichtend.*** **Von den fünfzehn formulierten Zweigen betreffen zwölf Partien, die jetzt gespielt sind.** *Von diesen zwölf Folgen wäre* ***keine einzige*** *ein exaktes Ergebnis gewesen* — **mit **einer** Ausnahme: S3 (neu) Zweig 2 mit 2:1 für Stuttgart – Union, erledigt am 11.12., und S13 Zweig 2 mit 2:2 für Gladbach – Frankfurt, widerlegt am 11.12.** ***Zwei der fünfzehn Zweige hätten das exakte Ergebnis geliefert, und beide sind einen Tag vor dem Spiel aus richtigen Gründen gestorben.***
+> ***Und ich nenne den Fall, in dem ich dieselbe Logik nicht angewandt habe, obwohl der Abstand noch kleiner war:*** **Partie 5, Abstand 0,008.** *Dort gibt es keine Gegeninformation.* ***Konsistenz heißt hier, nicht bei jedem knappen Wert abzurunden, sondern nur bei dem, gegen den etwas Belegtes steht*** — **sonst wäre der Abstand selbst zum Argument geworden, und das wäre eine dritte Rundung.**
+
+### Bestand der Schwellen
+
+| Schwelle | Partie | Zweig | Prüfbar vor Anpfiff? |
+|---|---|---|---|
+| **S1** | 1 | *Kane/Musiala/Olise im Aufgebot → 4:1* ⟂ *Werder ohne `Füllkrug` → 3:0* | ***ja*** — *Aufstellung Freitag gegen 19:30* |
+| **S2** | 2 | *Kofane und Schick fehlen → 2:1* ⟂ *Frankfurt mit Højlund/Doan/Ngankam → 3:2* | ***ja*** |
+| **S3** | 3 | *Paderborn mit belegter Offensivverstärkung → 2:1* ⟂ *Augsburg ohne drei Offensive → 1:0* | ***teilweise*** |
+| **S4** | 4 | *Ache im Aufgebot und Mainz ohne Amiri/Nebel → 1:2* ⟂ *Ache fehlt → 1:0* | ***ja*** |
+| **S5** | 5 | *Elversberg ohne Damar → 3:1* ⟂ *HSV ohne Vieira → 4:0* | ***ja*** |
+| **S6** | 6 | *Leipzigs Innenverteidiger zurück → 2:1* ⟂ *Dortmund ohne Guirassy → 1:0* | ***ja*** |
+| **S7** | 7 | ***Schuster-Zitat zur Rotation in Kaunas → 3:1*** ⟂ *Freiburg spielt in Kaunas durch → 2:1* | ***ja — Donnerstagabend*** |
+| **S8** | 8 | *Hložek und Asllani gemeinsam in der Startelf → 1:2* ⟂ *einer fehlt → 1:1* | ***ja*** |
+| **S9** | 9 | *Trainerwechsel bei einem der beiden → 1:1* ⟂ *Schalke mit Karaman/Sylla/Hwang → 1:1* | ***ja*** |
+
+> ***Neun Schwellen, und erstmals seit Tagen sind acht davon vor dem Anpfiff tatsächlich prüfbar.*** **Der Grund ist der Kalender: der 14. Spieltag beginnt am Freitag und endet am Sonntag, und zwischen heute und dem ersten Anpfiff liegen vier Abendläufe.** *Der Vortagsstand musste drei Schwellen bauen, die am Samstagabend nicht mehr prüfbar waren, weil die Partien am Sonntag angepfiffen wurden.* ***S7 ist die wertvollste: die Freiburger Aufstellung aus Kaunas liegt am Donnerstag um 21:00 vor, also 42 Stunden vor dem Anpfiff gegen Stuttgart.***
 >
-> ***Die beiden Zweige, die tatsächlich ausgelöst haben, haben beide die Höhe verfehlt:*** **S1 brachte 1:1 für HSV – Schalke** (*Ergebnis 1:3*) **und S10 Zweig 1 brachte 1:1 für Hoffenheim – Bayern** (*noch offen*)**.** *Von zwei gültigen Auslösungen ist eine belegt falsch und eine offen.*
->
-> ***Ich baue heute keine neue Schwelle, und diesmal ist die Begründung sauber.*** **Der Vortagsstand hat mit derselben Entscheidung die falsche Begründung gegeben** (*er hielt sich für den letzten Lauf der Woche, war es aber nicht, und hätte für die Sonntagspartien prüfbare Schwellen bauen können*)**.** ***Heute bin ich tatsächlich der letzte Lauf vor den drei offenen Partien:*** **die letzte wird um 19:30 angepfiffen, der nächste Lauf beginnt um 22:04.** *Eine Schwelle, die erst bei den Sonntagsaufgeboten prüfbar würde, wäre „gebaut und nie prüfbar" und damit nach Lehre 6 überflüssig.* ***Und nach der Bilanz dieses Absatzes wäre sie auch inhaltlich nicht zu verteidigen.***
+> ***Eine Selbstkritik an S9, und ich mache sie lieber selbst:*** **beide Zweige führen zum selben Ergebnis, 1:1.** *Das verstößt dem Buchstaben nach nicht gegen Lehre 6 — die Zweige schließen einander aus —, aber dem Sinn nach ist eine Schwelle mit identischer Folge keine Verzweigung, sondern eine einzige Bedingung mit zwei Auslösern.* ***Ich lasse sie so, weil beide Auslöser dieselbe Wirkung hätten, und melde die Frage dem Montagslauf.***
 
 ### Welche Lehre wo gewirkt hat
 
-| Lehre | Wirkung in diesem Lauf |
-|---|---|
-| **1** *Torflaute über Tabellenplatz* | ***Trägt Partie 7*** (*Mainz 1,50 Heimtore gegen Freiburgs ligabeste Auswärtsabwehr von 1,00*)**.** *Bei Partie 1 ist sie heute **beschädigt**:* **sie benannte die schwächere Offensive richtig und traf die falsche Mannschaft.** *Ich habe das bei Partie 7 ausdrücklich dazugesagt.* |
-| **2** *Fremdausfälle erhöhen meine Tore nicht* | ***Wirkt bei Partie 9*** (*`Medinas` Rotsperre nicht in Werder-Tore umgerechnet*) **und bei Partie 7** (*Freiburgs zwei Ausfälle*)**.** ***Und sie hat heute bei Partie 4 einen Beleg gegen sich bekommen:*** *Köln erzielte vier Tore gegen eine Innenverteidigung ohne beide Stammkräfte.* **Ich ändere sie nicht — ein Fall ist nach der Methodik kein Beleg — und melde ihn als Lehrenvorschlag 35.** |
-| **3** *Abschlag nach weitem Auswärtsspiel* | ***Greift bei keiner der drei offenen Partien:*** **Freiburg und Bayern spielten in Europa zu Hause, Leverkusen ebenfalls, Hoffenheims Brüssel-Reise ist als „nicht weit" entschieden, Mainz und Werder spielen nicht in Europa.** |
-| **4** *Aufsteiger und Letzter nach Personallage* | ***Bei keiner offenen Partie anwendbar*** (*keiner der sechs Sonntagsvereine ist Aufsteiger oder Letzter*)**.** ***Ihre Wirkung ist heute rückblickend belegt:*** **bei Partie 6 hat sie Gladbach zwei Tore gegeben, und Gladbach hat zwei erzielt — der exakteste Einzelwert dieses Spieltags.** |
-| **5** *Tabellenplatz begründet keinen Auswärtstipp* | ***Wirkt bei Partie 7*** (*der Auswärtstipp steht auf Freiburgs Auswärtsabwehr und Mainz' Heimschwäche, nicht auf Platz 4 gegen Platz 12*)**.** *Bei Partie 2 hat sie heute gegen mich gewirkt und ich habe sie wirken lassen.* |
-| **6** *Wenige, grob geschnittene Schwellen* | ***Erfüllt — ein offener Zweig, keine neue gebaut.*** **Dass ich keine neue baue, ist heute aus dem richtigen Grund entschieden** (*letzter Lauf vor den Partien*) **und nicht aus dem falschen von gestern.** |
-| **7** *Sturmnot verhindert keinen Heimsieg* | ***Wirkt bei Partie 9, und in der Umkehrung:*** **Werder hat keine Sturmnot, sondern mit `Grülls` Startelfrückkehr seit dem 7. November den stärksten Flügel dieses Spieltagsstands.** |
-| **8** *H2H-Serie trägt kein „zu null"* | ***Die Lehre des Tages, und sie hat zweimal gegen mich entschieden:*** **Partie 3** (*Union traf in Unterzahl — mein 3:0 war falsch*) **und Partie 5** (*Elversberg gewann das vierte Duell in Folge — mein 2:1 war falsch*)**.** *Bei den drei offenen Partien greift sie nicht:* **keine Serie belegt.** |
-| **9** *Torschützen stehen nicht auf meinen Listen* | ***Heute dreizehnfach belegt und damit die am dichtesten belegte Lehre, die ich habe.*** **Kein Torschütze dieses Samstags stand auf einer meiner Listen**, *und `Maluze` stand darauf —* **als nicht torgefährlicher Ersatzmann eines ausgefallenen Innenverteidigers. Er erzielte das 2:2.** |
-| **10** *Aufgebot schlägt Prognose* | ***Wirkt als Begründung für zwei Nicht-Änderungen*** (*Partien 7 und 9 — nur Vorschauen, drei verschiedene Werder-Zentren*) **und als Begründung für die **Bestätigung** von Partie 8:** *`Kompanys` Zitat schlägt die Pressemeldungen, auf denen die gestrige Änderung stand.* |
-| **11** *Kein Tipp auf einer offenen Frage* | ***Wirkt dreimal:*** **`Gnabry`** (*Partie 8 — „wenn im Training nichts mehr passiert"*)**, `Kramarić`** (*Partie 8, dritter Tag*)**, `Posch`** (*Partie 7 — Infekt gemeldet und gleichzeitig aufgestellt*)**.** ***Und sie hat heute bei Partie 4 gegen die Wirklichkeit entschieden:*** *`Schwäbe` war „fraglich" und hat nicht gespielt.* |
-| **12** *Jede Ergebnisangabe gegen den Spielplan prüfen* | ***Heute im ergiebigsten Fall dieser Aufzeichnung:*** **`fussballdaten.de` führt für diesen Spieltag „Stuttgart 0:5 Bayern" und „Augsburg 2:0 Leverkusen" — Paarungen, die es am 13. Spieltag nicht gibt.** *Außerdem verworfen: „Köln 3:1 Leipzig" gegen sechs Stellen mit 4:1, die Anstoßzeit 16:30 für Partie 8 gegen fünf Stellen mit 17:30, eine H2H-Bilanz ohne Zeitraum.* |
-| **13** *Undatiert ist ein Grund zum Nachprüfen* | ***Wirkt zweimal und schließt beide Trainerlücken:*** **`Carles Martínez Novell` ist dreifach und mit Datum belegt, `Ralf Kettemann` zweifach und undatiert — nach Lehre 13 gegenbestätigt und als geringere Klasse gekennzeichnet.** |
+| Lehre | Gewirkt bei | Wirkung |
+|---|---|---|
+| **1** — *Torflaute vor Tabellenplatz* | ***Partien 3, 4, 5, 8, 9*** | **trägt fünf Tipps: Paderborns 0,33 Auswärtstore, Kölns 0,71, HSVs 0,86, Unions Offensive, Schalkes 0,14 Heimtore** |
+| **2** — *Ausfälle des Gegners ≠ eigene Tore* | ***Partien 1, 2, 4, 6, 9*** | **verhindert fünf Anhebungen; bei Partie 1 zusätzlich in der erlaubten Richtung angewandt** (*Werders Ausfälle senken Werders Tore*) |
+| **3** — *halber Abschlag nach weitem Auswärtsspiel* | ***Partie 7*** | ***tippentscheidend — senkt Freiburg von 2,506 auf 2,006 und den Tipp von 3:1 auf 2:1*** |
+| **4** — *Aufsteiger und Letzter nach Spielweise* | ***Partien 3, 5, 9*** | **Paderborn, Elversberg und Schalke als Aufsteiger, Gladbach als Letzter — alle nach Quoten statt nach Rang getippt** |
+| **5** — *Heimtabellenplatz begründet keinen Auswärtstipp* | ***Partien 4, 8*** | **verhindert bei Union – Hoffenheim den naheliegenden 1:2-Tipp und bei Mainz – Köln den Auswärtstipp** |
+| **6** — *wenige, grob geschnittene Schwellen* | ***alle neun*** | **neun Schwellen mit je zwei einander ausschließenden Zweigen, davon acht prüfbar** |
+| **7** — *Sturmnot verhindert keinen Heimsieg* | ***bei keiner Partie*** | *kein Fall von Sturmnot bei einer Heimmannschaft belegt; bei Partie 9 geprüft und verworfen, weil 0,14 Heimtore keine Sturmnot, sondern eine Torflaute sind* |
+| **8** — *H2H ist kein Schutz, trägt kein zu null* | ***Partien 5, 8, 9*** | **bei 5 und 8 als Vorbehalt genannt** (*bei 8 gegen meinen Tipp*)**; bei 9 der Grund, warum ich das „zu null" als Schwachstelle ausweise** |
+| **9** — *Torschützen stehen nicht auf meinen Listen* | ***Partien 2, 8*** | **trägt die 1 für Frankfurt und für Union** |
+| **10** — *Startelf schlägt jede Prognose* | ***Partien 2, 9*** | ***zwei Ausfalllisten verworfen:*** *`Uzun`/`Baum` bei Frankfurt, `Sylla`/`Karaman` bei Schalke — beide durch die Spiele widerlegt* |
+| **11** — *kein Tipp auf einer offenen Frage* | ***Partien 1, 2, 3, 7, 9*** | **nicht verrechnet: `Kimmichs` Sperrdauer, `Medinas` Sperrende, Augsburgs widersprüchliche Ausfallliste, Freiburgs Rotation in Kaunas, die beiden Trainerfragen** |
+| **12** — *jede Angabe gegen den Spielplan prüfen* | ***Partien 1, 5, 8*** | **Anstoßtermin Partie 1 entschieden; zwei H2H-Funde als nicht spieltagsgeprüft gekennzeichnet; `sozone.de` verworfen** |
+| **13** — *„undatiert" heißt nachprüfen* | ***Partie 3*** | **`Curdas` Oberschenkelfraktur mangels zweiter Quelle nicht verwendet, aber auch nicht verworfen** |
+
+> ***Wo ich bewusst gegen eine Lehre entschieden habe:*** **bei keiner Partie.** *Das ist nach dem 13. Spieltag kein Zufall und keine plötzliche Tugend.* ***Lehre 8 hat an jenem Spieltag zweimal gegen mich recht gehabt, und zwar jedes Mal dort, wo ich ihre Warnung selbst in den Bericht geschrieben hatte*** (*Partien 3 und 5*)**.** **Lehrenvorschlag 33 verlangt seither, dass die Gegenbegründung zu einer Lehre eine partiebezogene Information ist, die stärker belegt ist als die Lehre — und keine Saisonquote.** *Bei Partie 8 stünde heute die Versuchung, gegen Lehre 5 zu entscheiden* (*Hoffenheims Form und zwei H2H-Siege gegen Unions Rang 17*)**;** ***ich habe es nicht getan, weil die Gegenbegründung wieder eine Quote gewesen wäre.***
+>
+> ***Eine Lehre habe ich geprüft und ausdrücklich nicht angewandt, und das ist etwas anderes als eine Entscheidung gegen sie:*** **Lehre 7 bei Partie 9.** *Sie sagt, eine Sturmnot verhindere keinen Heimsieg, wenn die Flügel treffen —* ***aber 1 Tor in 7 Heimspielen beschreibt keine Sturmnot, sondern das Ausbleiben von Toren überhaupt.*** **Dieselbe Prüfung hat der Stand vom 04.12. bei Schalke – Dortmund angestellt, und jener Tipp** (*0:1*) **hat als einziger Zu-null-Tipp dieser Aufzeichnung getroffen.**
 
 ### Selbstkontrolle — Befunde über meine eigene Arbeit
 
-1. ***Der schwerste Befund dieses Laufs betrifft nicht einen Tipp, sondern eine Behauptung, die dieser Stand über Wochen als tägliche Prüfung ausgegeben hat.*** **„Ein Commit `1a306c9` vom 22.10.2026; heute gegen `origin/main` geprüft" — der Hash existiert nicht.** *Ich habe das gefunden, weil ich heute zum ersten Mal `git log` auf `lernen.md` angesetzt habe statt die Formel zu übernehmen.* ***Eine Prüfung, die niemand nachrechnet, verfällt zur Formel, und diese ist verfallen.*** **Ich habe sie durch die tatsächliche Prüfung ersetzt und die Zahlen hingeschrieben.**
-2. ***Der zweite Befund ist größer als der erste und liegt außerhalb meiner Reichweite: der Montagslauf schreibt seit sieben Wochen nicht.*** **Sieben Montage ohne Commit, `lernen.md` unverändert seit dem 24.10.2026, sieben unabgerechnete Spieltage, einunddreißig unbearbeitete Lehrenvorschläge.** *Ich arbeite mit dreizehn Lehren, deren jüngste vom 7. Spieltag stammt, und schreibe täglich Vorschläge in einen Abschnitt, den niemand liest.* ***Das ist dem Nutzer zu melden, und ich melde es.***
-3. ***Lehre 8 hat heute zwei Belege gegen mich geliefert, und in beiden Fällen stand die Warnung wörtlich in meinem eigenen Text.*** **Partie 3 und Partie 5, beide als „Entscheidung gegen eine Lehre" gekennzeichnet, beide verloren.** ***Das Offenlegen hat die Tipps nicht besser gemacht — es hat nur den Fehler dokumentiert, und zwar vorab.*** *Wenn ich eine Lehre nenne, sie als stärker einstufe und dann gegen sie tippe, ist die Kennzeichnung keine Redlichkeit mehr, sondern ein Alibi.* **Das ist Lehrenvorschlag 33, und er ist der inhaltlich wichtigste.**
-4. ***Die Entscheidung, die der Vortagsstand für seine beste hielt, war im Ergebnis falsch, und ich halte sie trotzdem.*** **Bei Partie 4 habe ich Kölns Wert nicht über 2,50 gehoben; Köln erzielte vier Tore.** *Ich ändere Lehre 2 nicht, weil die Methodik von `lernen.md` einen einzelnen Gegenfall ausdrücklich nicht genügen lässt —* ***und ich sage, dass diese Begründung heute bequem ist, weil sie mich entlastet.*** **Deshalb habe ich bei Partie 9 dieselbe Lehre noch einmal angewandt und ausdrücklich dazugesagt, dass sie dort billig zu haben ist** (*0,43 Abstand statt 0,039*)**.** *Konsistenz, die nichts kostet, ist kein Beweis für Konsistenz.*
-5. ***Ich habe heute zum zweiten Mal in drei Tagen eine Ausfallmeldung gefunden, die seit Tagen verfügbar war: `Mitchell Weiser`.*** **Nach `Harry Kane` am 11.12. ist dies der zweite Beleg für dieselbe Ursache — ich suche nach Veränderungen und nicht nach Zuständen.** *Der Vortagsstand hat die Ursache selbst benannt und am Folgetag denselben Fehler wiederholt.* ***Lehrenvorschlag 28 hat damit zwei Belege und ist nach der Methodik reif.*** **Ich habe als Reaktion für alle drei offenen Partien die vollständigen Ausfalllisten erhoben;** *bei Werder hat das von zwei bekannten Namen auf acht geführt.*
-6. ***Ich habe den Ligaschnitt heute fortgeschrieben, und das hätte früher auffallen müssen.*** **Alle drei Modellwerte sinken** (*Freiburg 2,263 → 2,189, Bayern 2,234 → 2,165, Leverkusen 1,981 → 1,924*)**, keine Rundung ändert sich.** *Dass die Fortschreibung nötig war, lag daran, dass erstmals seit Tagen Partien hinzukamen —* ***aber dass ich es gerechnet habe statt es zu übernehmen, ist die direkte Folge von Lehrenvorschlag 29 des Vortagsstands.*** **Der eine Wert, der dadurch nicht geklärt wurde, ist Freiburgs überlieferte 1,94: sie bleibt unrekonstruierbar, jetzt gegen drei eigene Nachrechnungen.**
-7. ***Mein Spieltag hat die Heimwerte zweimal deutlich unterschätzt und die Gastwerte zweimal exakt getroffen.*** **Partie 2** (*Dortmund 2,28 → 4 Tore, Augsburg 1,86 → 2 Tore*) **und Partie 4** (*Köln 2,46 → 4 Tore, Leipzig 1,09 → 1 Tor*)**.** *Für die sechs gespielten Partien hatte ich 12 Heimtore getippt, gefallen sind 14; bei den Gasttoren 8 getippt, 13 gefallen.* ***Das ist ein schwacher Hinweis aus sechs Partien und kein Beleg — ich melde ihn als Prüfauftrag und rechne nichts daraus um.***
-8. ***Kein Tipp hat sich heute geändert, und ich habe geprüft, ob das Trägheit ist.*** **Vier neue belegte Meldungen betreffen die offenen Partien** (*`Kompany` zu `Olise`, `Kompany` zu `Gnabry`, `Weiser`, `Medina`*)**, dazu zwei Mainzer Namen.** *Die größte davon — `Weisers` Ausfall plus sechs weitere Werder-Namen — würde einen Rückgang von 14,6 % brauchen, um die Rundung zu drehen;* ***die zweitgrößte — `Gnabrys` Rückkehr — ist nach Lehre 11 eine offene Frage.*** **Ich habe beide Rechnungen hingeschrieben, damit nachvollziehbar ist, dass die Nicht-Änderung gerechnet und nicht unterlassen wurde.**
+1. ***Der schwerste: ich habe sieben von neun Direktvergleichen nicht recherchiert.*** **Der Routine-Prompt nennt die direkten Vergleiche der letzten Duelle ausdrücklich als Bewertungskriterium, und ich habe die Suchabrufe stattdessen in Ergebnisse, Spielplan, Winterpause und Europapokal gesteckt.** *Die Priorität war richtig — der Europapokalbefund hat einen Tipp um ein ganzes Tor verschoben, ein H2H-Fund hätte nach Lehre 8 höchstens einen Vorbehalt begründet —,* ***aber eine richtige Priorität macht eine Lücke nicht zu einer Vollständigkeit.*** **Sie steht in der Benachrichtigung.**
+2. ***Der zweite: ich habe zu keinem Verein eine Vorschau oder voraussichtliche Aufstellung, weil es fünf Tage vor dem Spieltag keine gibt.*** *Das ist kein Versäumnis, aber es verändert die Belegklasse dieses gesamten Stands:* ***neun Tipps auf Quoten, Form und Ergebnisberichten, null Tipps auf Aufstellungen.*** **Nach Lehre 10 ist das die schwächere Grundlage, und die vier folgenden Abendläufe werden sie verbessern.**
+3. ***Der dritte betrifft die Methode und ist unangenehm: ich habe bei zwei Partien einen Wert auf wenige Hundertstel genau an einer Rundungsgrenze stehen und entscheide die beiden verschieden.*** *Die Begründung steht oben und ich halte sie für richtig;* ***dass sie erklärungsbedürftig ist, spricht gegen das Rundungsverfahren und nicht gegen die Entscheidung.*** **Lehrenvorschlag 31 — ein Tipp auf 0,05 Abstand ist eine Rundung und keine Einschätzung — ist heute zum zweiten Mal binnen zweier Tage einschlägig, und zwar gleich doppelt.**
+4. ***Der vierte ist eine Gutschrift und ich formuliere sie zurückhaltend: die Git-Prüfung dieses Laufs hat einen Fehlalarm verhindert.*** **Hätte ich `origin/main` geglaubt, stünde in der Benachrichtigung die Meldung über zwei verlorene Pushes.** *Dass ich stattdessen `git ls-remote` gefragt habe, ist die Umsetzung von Lehrenvorschlag 32* — ***und zugleich der Beleg, dass Vorschlag 32 in seiner jetzigen Fassung nicht ausreicht: er verlangt, die Prüfung auszuführen, nicht, die richtige Prüfung auszuführen.***
+5. ***Der fünfte: mein Tippschnitt liegt mit 2,78 Toren je Spiel deutlich unter dem Saisonschnitt von 3,50, und der 13. Spieltag hat dieselbe Unterschätzung gezeigt.*** *Ich korrigiere nicht pauschal, weil das eine zweite Rundung wäre.* **Aber ich sage, dass drei Remistipps in neun Partien gegen eine Liga stehen, in der 96 von 117 Partien einen Sieger hatten** — ***das sind 17,9 % Remis in der Wirklichkeit gegen 33,3 % in meinen Tipps.***
 
 ### Lehrenvorschläge für den Montagslauf
 
-**Die Vorschläge 1 bis 31 stehen in den Ständen vom 20.11. bis 11.12.2026 und sind unverändert offen** — ***alle einunddreißig, weil seit dem 24.10.2026 kein Montagslauf stattgefunden hat.*** **Neu aus diesem Lauf:**
+**Die Vorschläge 1 bis 35 stehen in den Ständen vom 20.11. bis 12.12.2026 und sind unverändert offen** — ***alle fünfunddreißig, weil seit dem 25.10.2026 kein Montagslauf stattgefunden hat.*** **Neu aus diesem Lauf:**
 
-32. ***Der formale, und er betrifft die Redlichkeit des Berichts:*** **„Jede Angabe, die dieser Stand als heute durchgeführte Prüfung ausweist, muss im Lauf tatsächlich ausgeführt worden sein. Übernommene Prüfergebnisse werden als übernommen gekennzeichnet, mit dem Datum der letzten tatsächlichen Prüfung."** *Beleg: der Commit-Hash `1a306c9` wurde über Wochen als „heute gegen `origin/main` geprüft" geführt und existiert nicht.*
-33. ***Der inhaltlich wichtigste:*** **„Steht eine aktive Lehre gegen einen Tipp und habe ich gegen sie entschieden, muss die Gegenbegründung eine partiebezogene Information sein, die stärker belegt ist als die Lehre. Eine Saisonquote ist das nicht."** *Beleg: Partien 3 und 5 des 13. Spieltags — beide Male stand Lehre 8 im Text, beide Male war die Gegenbegründung eine Saisonquote* (*Unions Auswärtswert 0,417; Elversbergs Auswärtsprofil 0,83*)*, beide Male war die Lehre im Recht.* ***Zwei Belege an einem Tag.***
-34. **„Ein Zu-null-Tipp braucht einen belegten Grund auf der Torseite des Gastes, nicht nur einen niedrigen Modellwert."** *Beleg: 1 Treffer aus 5 Zu-null-Tipps; bei Partie 3 traf Union mit zehn Mann und fast einstündiger Unterzahl.* ***Der Montagslauf soll entscheiden, ob die Lehre des 5. Spieltags*** (*vollständiger Verzicht*) ***zurückkommt.***
-35. **„Lehre 2 wird begrenzt, nicht gestrichen: Fallen beim Gegner beide etatmäßigen Innenverteidiger aus und ist der Ersatz belegt unerfahren, wird der eigene Heimwert um einen festen Betrag erhöht."** *Beleg: Partie 4 — Leipzig fehlten `Lukeba` und `Estève`, Ersatz war der 19-jährige `Koné`, Köln erzielte vier Tore gegen einen getippten Zwei-Tore-Wert.* ***Ein Fall genügt nach der Methodik nicht; ich melde ihn als Vorschlag und habe Lehre 2 heute bei Partie 9 unverändert angewandt.***
+36. ***Die Verschärfung von Vorschlag 32:*** **„Eine Prüfung gilt nur als ausgeführt, wenn der ausgeführte Befehl die gestellte Frage beantwortet. Für die Frage, welcher Commit eine Datei geändert hat, ist das `git log -- <datei>` und nicht `git log`."** *Beleg: Der Vortagsstand hat `1a306c9` zu Recht als nicht existent entlarvt und durch `60b48bc` ersetzt — einen Commit, der `lernen.md` nicht anfasst.* ***Zwei Läufe in Folge eine falsche Angabe an derselben Stelle, beide Male mit dem Anspruch, geprüft zu haben.***
+37. **„Der Stand des Remote wird mit `git ls-remote origin` erhoben, nicht mit `git rev-parse origin/main`. In einer frisch geklonten Sitzung mit abgekoppeltem `HEAD` sind die lokalen Remote-Refs veraltet."** *Beleg: `origin/main` = `2bb2cb3` (10.12.) gegen `ls-remote` = `310e9c0` (12.12.) = `HEAD`.* ***Ohne diese Prüfung hätte dieser Lauf zwei Pushes für verloren erklärt, die angekommen sind.***
+38. ***Der inhaltlich wichtigste, und er begrenzt Lehre 2 in der anderen Richtung als Vorschlag 35:*** **„Lehre 2 verbietet, Ausfälle des Gegners in eigene Tore umzurechnen. Sie verbietet nicht, eigene belegte Ausfälle gegen die eigene Torquote zu rechnen — und bei einer Ausfallzahl im oberen einstelligen Bereich ist das geboten."** *Beleg: Partie 9 des 13. Spieltags — acht belegte Werder-Ausfälle, Tipp 3:2, Ergebnis 0:3.* **Der Vortagsstand hat die acht Namen aufgezählt, nach Lehre 2 nicht verrechnet und als Gegengewicht zwei Rückkehrer genannt.** ***Der Fehler war nicht die Anwendung von Lehre 2, sondern ihre Anwendung auf die falsche Seite.***
+39. **„Eine Schwelle, deren Zweige zur selben Folge führen, ist keine Verzweigung. Entweder bekommt sie zwei verschiedene Folgen, oder sie wird als einfache Bedingung mit mehreren Auslösern geführt."** *Beleg: S9 dieses Laufs, beide Zweige 1:1 — selbst bemerkt und bewusst so belassen.*
 
-> ***Zusätzlich vier Prüfaufträge, die aus diesem Lauf an den Montag gehen:***
+> ***Zusätzlich fünf Prüfaufträge, die aus diesem Lauf an den Montag gehen:***
 >
-> - **Hat die Nicht-Rücknahme der S10-Auslösung getragen** (*Partie 8: hat Hoffenheim gepunktet, hat `Olise` gefehlt, hat `Gnabry` gespielt*)**?**
-> - **Hat die Zurückhaltung bei Partie 9 getragen** (*wie viele Tore hat Werder mit acht Ausfällen und `Grüll` in der Startelf erzielt*)**?**
-> - **Unterschätzt das Modell die Heimwerte systematisch** (*sechs Partien: 12 getippte gegen 14 tatsächliche Heimtore, 8 getippte gegen 13 tatsächliche Gasttore*)**?**
-> - ***Und der dringendste, der nicht den Fußball betrifft:*** **warum hat der Montagslauf seit dem 24.10.2026 keinen Commit erzeugt, und was geschieht mit den Spieltagen 7 bis 13?**
+> - **Hat der Abschlag nach Lehre 3 bei Freiburg getragen** (*wie viele Tore hat Freiburg gegen Stuttgart erzielt, und mit welcher Elf hat es in Kaunas gespielt*)**?**
+> - **Hat die Abweichung von der Rundung bei Partie 1 getragen** (*hat Bayern drei oder vier Tore erzielt, und hat `Kane` gespielt*)**?**
+> - **Haben die beiden Zu-null-Tipps getroffen** (*Partien 3 und 9*)**, und wie steht die Quote dann — 1 von 7, 2 von 7 oder 3 von 7?**
+> - ***Unterschätzt das Modell Tore systematisch?*** **Mein Tippschnitt liegt bei 2,78, der Saisonschnitt bei 3,50, und der 13. Spieltag endete mit 27 Toren gegen 20 getippte.** *Falls ja: ist ein Korrekturfaktor eine Lehre oder nur eine dritte Rundung?*
+> - ***Und der dringendste, der nicht den Fußball betrifft:*** **warum hat der Montagslauf seit dem 25.10.2026 keinen Commit erzeugt, und was geschieht mit den Spieltagen 7 bis 13 — jetzt acht offene Abrechnungen und neununddreißig Lehrenvorschläge?**
 
 ---
 
@@ -613,46 +626,47 @@
 
 | Angabe | Quelle | Grund der Verwerfung |
 |---|---|---|
-| ***„Stuttgart 0:5 Bayern", „Augsburg 2:0 Leverkusen" als Ergebnisse des 13. Spieltags*** | *`fussballdaten.de`-Spielplanseite* | ***Lehre 12*** — *Paarungen, die es am 13. Spieltag nicht gibt; der Spieltag ist Stuttgart – Union und Dortmund – Augsburg* |
-| **„Köln 3:1 Leipzig"** | *`zamin.uz`* | ***Lehre 12*** — *sechs Stellen nennen 4:1 mit vier namentlichen Torschützen und Minuten* |
-| **Anstoßzeit 16:30 für Partie 8** | *`playmakerstats`* | ***Lehre 12*** — *`dazn`, `comunio`, `eurosport` nennen 17:30, gestern ebenso `sportschau`/SWR und `goal`* |
-| **„Skarke" als Stuttgarter Torschütze** | *erste Suchzusammenfassung, unklar zugeordnet* | ***Lehre 12*** — *`stuttgarter-zeitung` und `dongqiudi` nennen `Führich` 37. und `El Khannouss` 65.* |
-| **H2H-Bilanz „18 Spiele, 10 Bayern-Siege, 4 Hoffenheim-Siege"** | *`playmakerstats`* | ***Lehre 12*** — *Bilanz ohne Zeitraum, nicht gegen den Spielplan prüfbar; **spricht für Bayern und damit gegen meinen Tipp**, und ich nenne sie trotzdem* |
-| **`Serge Gnabry` als verfügbar** | *`Kompany`-Zitat mit Bedingung („wenn im Training nichts mehr passiert")* | ***Lehre 11*** — *der Satz enthält seine eigene Bedingung; drei Vorschauen führen ihn weiter als Ausfall* |
-| **`Stefan Posch` als Ausfall** | *`comunio` (Infekt im Training) gegen dieselbe und andere Vorschauelfen* | ***Lehre 11*** — *eine Quelle für beide Richtungen ist eine offene Frage* |
-| **`Hlozek` in der Hoffenheimer Startelf** | *`comunio` gegen „andere Quellen"* | ***Lehre 11*** — *widersprüchlich; nicht verrechnet, ohne Tippfolge* |
-| **`Lukas Kwasniok` als Paderborns Trainer** | *`football.fandom.com`* | ***veraltet*** — *laut Wikipedia seit 06.06.2025 beim 1. FC Köln; heute `Ralf Kettemann` zweifach belegt* |
-| **Werder-Mittelfeldzentrum** | *drei Vorschauen mit drei verschiedenen Paarungen* | ***Lehre 10*** — *eine Vorschauelf ist kein Aufgebot; die amtliche kommt gegen 18:30, nach diesem Lauf* |
-| **Elversberg auf Tabellenplatz 7** | *`eurosport`* | ***ohne Folge*** — *Sortierfrage bei 19 Punkten; meine Zeile setzt Werder nach Tordifferenz davor, und Werder hat ein Spiel weniger* |
-| **Schalke mit 7 Punkten nach dem 13. Spieltag** | *`fussballnationalmannschaft`* | ***kein Widerspruch*** — *das ist der Stand **vor** dem Spiel; nach dem 3:1 sind es 10, von derselben Quelle genannt* |
-| **Hoffenheim-Trainer „Sebastian Ilzer"** | *eine Vorschau aus Februar 2026* | ***Lehre 12*** — *`Christian Ilzer` ist seit Wochen in diesem Stand belegt; dieselbe Suche liefert beide Vornamen* |
+| ***Alle neun Partien des 14. Spieltags am Samstag, 19.12.*** | *`sozone.de`* | ***Lehre 12*** — *drei Stellen nennen einen Freitagstermin, drei einen Sonntagstermin; dpa führt Schalke – Gladbach als Sonntagsspiel um 19:30* |
+| **Bayern – Werder am Samstag, 19.12.** (*drei verschiedene Uhrzeiten*) | *`fcbayern.com`-Adresse, ein Liveticker, eine Spielplanseite* | ***Lehre 12*** — *drei Stellen nennen übereinstimmend Freitag 18.12., 20:30; die Gegenseite widerspricht sich untereinander.* **Abweichung bleibt vermerkt** |
+| **`Sylla` und `Karaman` als Schalker Ausfälle** | *Ausfallübersicht, Stand „vor 51 Tagen"* | ***Lehre 10*** — *beide haben am 11.12. beim 3:1 in Hamburg getroffen* |
+| **`Can Uzun` und `Elias Baum` als Frankfurter Ausfälle** | *`buli-tipphilfe`* | ***Lehre 10*** — *`Uzun` hat am 12.12. das 2:2 vorbereitet, `Baum` auf der Linie geklärt* |
+| **Gladbach „mit fünf Punkten aus zwölf Spielen"** | *`zdfheute`* | ***überholt, kein Widerspruch*** — *nach dem 2:2 sind es sechs aus dreizehn; die Angabe datiert den Artikel vor den 13. Spieltag* |
+| **„Dortmund – Leverkusen" als Partie des 14. Spieltags** | *`bundesliga-tipp-prognose.de`* | ***Lehre 12*** — *eine Paarung, die es am 14. Spieltag nicht gibt; dieselbe Seite nennt Leipzig – Dortmund und Bayern – Werder korrekt* |
+| **Anstoß 12:00 Uhr für Kauno Žalgiris – Freiburg** | *`scfreiburg.com`-Spielübersicht* | ***Lehre 12*** — *dieselbe Vereinsseite nennt in der Newsmeldung 21:00 CET, ebenso SWR und `sportschau`* |
+| **Freiburgs Rotation in Kaunas als gesichert** | *SWR* (*„Playoffs schon sicher, Achtelfinale in Freiburger Hand"*) | ***Lehre 11*** — *eine Lagebeschreibung ist kein Schonungszitat; der Abschlag nach Lehre 3 bleibt deshalb* |
+| **`Marco Friedls` und `Derrick Köhns` Sperre als belegte Meldung** | *eigene Schlussfolgerung aus der Gelb-Roten Karte* | ***als Regelfolge gekennzeichnet, nicht als Beleg*** — *keine Vereins- oder DFB-Meldung zu diesen konkreten Fällen gefunden* |
+| **`Kimmichs` Rückkehr nach abgelaufener Rotsperre** | *eigene Annahme* | ***Lehre 11*** — *die Länge einer Rotsperre ist nicht belegt* |
+| **Augsburgs Fünferliste** (*`Banks`, `Brackelmann`, `Massengo`, `Matsima`, `Mounié`*) | *ältere Vorschau gegen jüngere Notiz („`Mounié` einziger offizieller Ausfall")* | ***Lehre 11*** — *zwei Angaben derselben Art für verschiedene Spieltage, keine für den 19.12.* |
+| **`Curdas` Oberschenkelfraktur** (*Paderborn*) | *eine Meldung ohne erkennbares Datum* | ***Lehre 13*** — *nicht verworfen, aber mangels zweiter Quelle nicht verwendet* |
+| **H2H „Union 2:4 Hoffenheim" und „Hoffenheim 3:1 Union"** | *Tickerseiten mit Saisonbeschriftung 2025/26* | ***Lehre 12*** — *nicht gegen den Spielplan geprüft; **zeigt gegen meinen Tipp**, und ich nenne es trotzdem* |
+| **Europa-League-Spieltag 6 am 10.12.2026** | *UEFA-Spielplanseite, einzeln* | ***verwendet, aber als einfach belegt gekennzeichnet*** — *keine zweite Quelle; für Lehre 3 folgenlos, weil der Abstand zum 14. Spieltag in jedem Fall über neun Tage liegt* |
+| **Tabellenpositionen in der Spielplanansicht** (*„Leverkusen (5.)", „Freiburg (3.)"*) | *`anstosszeiten.de`* | ***veraltet*** — *Positionen vor dem 13. Spieltag; die Paarungen und Termine derselben Seite sind davon unberührt* |
 
 ---
 
 ## Ausblick — was der nächste Lauf vorfindet
 
-- ***Dies ist der letzte Abendlauf vor den drei offenen Partien, und diesmal stimmt der Satz:*** **Mainz – Freiburg um 15:30, Hoffenheim – Bayern um 17:30, Werder – Leverkusen um 19:30; der nächste Lauf beginnt um 22:04 MEZ.** *Der Vortagsstand hat denselben Satz einen Tag zu früh geschrieben und daraus eine inhaltliche Entscheidung abgeleitet — siehe Korrektur 2.*
-- ***Der Lauf am Sonntagabend findet einen vollständig gespielten 13. Spieltag vor und wird deshalb den 14. Spieltag anlegen müssen.*** **Er sollte dabei prüfen, ob der 14. Spieltag vor der Winterpause liegt;** *dieser Stand hat dazu keine belegte Angabe und behauptet keine.*
-- ***Der Montagslauf am 14.12.2026 findet neun abzurechnende Partien und sechsunddreißig Punkte vor:*** **die vier Prüfaufträge aus dem Stand vom 10.12., die drei aus dem 11.12., die vier neuen aus diesem Lauf und die Lehrenvorschläge 1 bis 35.** *Sechs der neun Partien sind bereits mit Ergebnis und Einordnung versehen; drei folgen am Sonntag.*
-- ***Zwei Dinge soll er als Erstes tun, und das erste hat sich geändert:*** **er soll klären, warum er selbst seit dem 24.10.2026 nicht gelaufen ist.** *Danach: die Bilanztabelle in `lernen.md` berichtigen und die Spieltage 7 bis 13 abrechnen, die alle offen sind.*
-- ***Ein Befund steht schon fest und braucht die drei Sonntagsergebnisse nicht:*** **Lehre 8 hat an diesem Spieltag zweimal gegen meine Tipps recht gehabt, und zwar jedes Mal dort, wo ich ihre Warnung selbst in den Bericht geschrieben hatte.** *Das ist die Lehre dieses Spieltags, und sie ist mit zwei Belegen reif.*
-- ***Und eine Frage an das Verfahren, die jetzt mit Ergebnissen beantwortbar ist:*** **von fünfzehn Schwellenzweigen hätten zwei das exakte Ergebnis geliefert, und beide sind am Vortag aus richtigen Gründen gestorben; zwei haben ausgelöst, davon eine belegt falsch.** *Bei dieser Bilanz ist zu entscheiden,* ***ob das Schwellenwerk in dieser Form mehr Aufwand als Ertrag bringt.***
+- ***Vier Abendläufe liegen zwischen diesem Stand und dem ersten Anpfiff*** (*14.12. bis 17.12.*)**, und sie finden eine Lage vor, die sich in dieser Woche täglich verbessert:** **ab Mittwoch entstehen die `kicker`-Aufstellungsseiten, die `comunio`- und `ligainsider`-Vorschauen und die Pressekonferenzen.** *Der Lauf vom 17.12. findet zusätzlich die Freiburger Aufstellung aus Kaunas — die wertvollste Einzelinformation dieses Spieltags.*
+- ***Die größte offene Aufgabe sind die sieben fehlenden Direktvergleiche.*** **Sie sind in dieser Woche nachzuholen, und zwar vorrangig für die Partien 1, 6 und 7**, *weil dort Spitzenmannschaften mit langer gemeinsamer Geschichte aufeinandertreffen und ein datierbares Ergebnis wahrscheinlich ist.* **Bei Partie 3** (*Augsburg – Paderborn*) **ist mit wenig zu rechnen.**
+- ***Der Lauf am 14.12. sollte als Erstes prüfen, ob der Montagslauf gelaufen ist.*** **Ist `lernen.md` dann verändert, zieht er die Regelliste nach — so verlangt es die Projektanweisung.** *Ist sie es nicht, steht der Befund bei neun ausgefallenen Montagen und neununddreißig offenen Vorschlägen.*
+- ***Zwei Tippentscheidungen dieses Laufs sind vor dem Anpfiff überprüfbar und sollten überprüft werden:*** **der Abschlag bei Freiburg** (*S7, Donnerstagabend*) **und die Abweichung von der Rundung bei Bayern** (*S1, Freitag gegen 19:30*)**.** *Beide sind begründet und beide können falsch sein;* ***der Unterschied zu den Schwellen des 13. Spieltags ist, dass man es diesmal rechtzeitig sehen wird.***
+- ***Eine Frage an das Verfahren, die dieser Spieltag beantworten wird:*** **von neun Schwellen sind acht vor dem Anpfiff prüfbar — zum ersten Mal.** *Der Vortagsstand musste feststellen, dass von fünfzehn Zweigen zwei das exakte Ergebnis geliefert hätten und beide am Vortag gestorben waren.* ***Wenn das Schwellenwerk überhaupt etwas taugt, muss es an diesem Spieltag zu sehen sein.***
+- ***Und der Hinweis, der jeden Lauf dieser Woche betrifft:*** **nach dem 20.12. ist drei Wochen Pause.** *Der 15. Spieltag beginnt am 08.01.2027;* **die Abendläufe vom 21.12. bis Anfang Januar finden keinen „nächsten noch nicht angepfiffenen Spieltag" innerhalb weniger Tage vor, sondern einen, der drei Wochen entfernt ist.** ***Der Routine-Prompt verlangt, in einer Pause trotzdem den nächsten angesetzten Spieltag zu tippen und die Pause zu vermerken*** — **das ist ab dem 21.12. der 15. Spieltag, und dieser Stand sagt es vorher, damit es nicht als Überraschung behandelt wird.**
 
 ---
 
 ## Quellen dieses Laufs
 
-***Alle Angaben beruhen auf `WebSearch`-Zusammenfassungen; `WebFetch` ist zum dreiundsechzigsten Tag in Folge nicht nutzbar*** (*`www.bundesliga.com`, `getaddrinfo ENOTFOUND`*)**.**
+***Alle Angaben beruhen auf `WebSearch`-Zusammenfassungen; `WebFetch` ist zum vierundsechzigsten Tag in Folge nicht nutzbar*** (*`www.bundesliga.com`, `getaddrinfo ENOTFOUND`*)**.**
 
-**Partie 1:** *`hsv.de`, `bundesliga.com`-Spielbericht, `fussballnationalmannschaft` (zweifach), `sofascore`.*
-**Partie 2:** *`kicker`-Einzelkritik, `bundesliga.com`-Spielbericht, `beinsports`, `spox`, `vavel`, `sportnewsafrica`, `fussballnationalmannschaft`, `winonbetonline`.*
-**Partie 3:** *`stuttgarter-zeitung`, `sportschau`, `sport.de`-Liveticker, `dongqiudi`, `sky`, `news.de`, `eurosport`.*
-**Partie 4:** *`kicker`-Spielbericht, `sportschau`, `come-on-fc` (Spielbericht und Liveticker-Nachlese), `news.de`, `fussballnationalmannschaft`.*
-**Partie 5:** *`sport.de`-Liveticker, `eurosport`, `ad-hoc-news`, `dongqiudi`, `fussballnationalmannschaft`.*
-**Partie 6:** *`bundesliga.com`-Spielbericht, `radiofrankfurt`, `fuldainfo`, `ad-hoc-news`, `fussballnationalmannschaft`.*
-**Partie 7:** *`scfreiburg.com`-Matchcenter, `kicker`-Aufstellungsseite, `comunio`, `ligainsider`, `fussballnationalmannschaft`, `sport.de`.*
-**Partie 8:** *`t-online`, `ran`/`joyn`, `Yahoo`, `fussballnationalmannschaft`, `goal`, `headtopics`, `fcbinside`, `dazn`, `comunio`, `eurosport`, `playmakerstats`.*
-**Partie 9:** *`weser-kurier`, `kicker`-Aufstellungsseite, `fussballnationalmannschaft`, `90min`, `ms-aktuell`, `eurosport`.*
-**Tabelle:** *`sportschau`-Tabelle 13. Spieltag, `kicker`-Spieltagsansicht, DFB-Datencenter (über Suchzusammenfassung), `sport.de`, `fuldainfo`, `eurosport`.*
-**Trainer:** *englische Wikipedia (Saisonseiten 2026/27 Leverkusen und Bundesliga, Infobox Paderborn), `kicker`-Trainerseiten, `bundesliga.com`-Saisonvorschau, `sofascore`, `neunzigplus`.*
-**Git-Befunde:** *lokale Repo-Historie* (`git log`*,* `git cat-file`*,* `git rev-parse`)*, `origin/main` = `1fefdd4`.*
+**Spielplan 14. Spieltag:** *`anstosszeiten.de` (Spieltagsseite und Einzelspielseite), `bundesliga.com`-Spieltagsseite und `sozone.de` (beide über Suchzusammenfassung), `bundesliga-tipp-prognose.de`, `fotmob`, `fcbayern.com`, `sofascore`, `goal.com`, dpa über `news.de`.*
+**Winterpause und 15. Spieltag:** *`anstosszeiten.de`, `fcbayern.com`-Spieltagsseiten 15 und 17, `bundesliga.com`-Spieltagsseite 15, `90min`.*
+**Ergebnis Mainz – Freiburg:** *`t-online`-Liveticker, `bundesliga.com`-Spielbericht (deutsch und englisch), `sport.de`-Liveticker, `fussballnationalmannschaft`, `ad-hoc-news`, `fussballdaten`, `wochenblatt-reporter`, `insidebw`, SWR/`sportschau`.*
+**Ergebnis Hoffenheim – Bayern:** *`dazn`, `fussballnationalmannschaft` (zweifach), `t-online`-Liveticker, `bundesliga.com`-Liveticker, `yahoo`, `goal.com`, `ad-hoc-news`, `headtopics`.*
+**Ergebnis Werder – Leverkusen:** *`weltfussball`-Liveticker, `bundesliga.com`-Spielbericht (deutsch und englisch), `deichstube`, `nau.ch`, `eurosport` (Bericht und Liveticker), `sport.de`, `fussballdaten`, `lanacion`.*
+**Tabelle:** *`sportschau`-Tabelle 13. Spieltag, `kicker`-Tabelle, DFB-Datencenter (alle über Suchzusammenfassung), dazu die Platzierungsangaben der Spielberichte.*
+**Europapokal:** *UEFA-Seiten zu Champions League, Europa League und Conference League (über Suchzusammenfassung), `wettfreunde`, `sportschau`, `buli-tipphilfe`, `scfreiburg.com` („Getting going against Jablonec, finishing up in Lithuania"), SWR, `fussballdaten`, `blick` (Pokalspiel in Kaiserslautern).*
+**Personallagen:** *`ligainsider`-Übersicht „Verletzte und gesperrte Spieler der 1. Bundesliga 2026/27", `buli-tipphilfe`, `comunio`-Magazin, `fussballnationalmannschaft`, `fotmob`, `flashscore`, `rhein-zeitung`, `tufutbolero`.*
+**Trainer und Trainerdebatten:** *`zdfheute`, `90min`, `fussballdaten`, `fussballnationalmannschaft`, `gladbachtotal`, `sportschau`, dpa über `news.de`.*
+**H2H:** *`nordschleswiger`, `traunsteiner-tagblatt`, `sport1`, `fussballdaten` (Elversberg – HSV); `bundesliga.com`- und `ran`-Tickerseiten (Union – Hoffenheim).*
+**Git-Befunde:** *lokale Repo-Historie* (`git log --oneline -- lernen.md`*,* `git show --stat 60b48bc`*,* `git log --since=2026-10-24`*,* `git rev-parse origin/main`*,* `git ls-remote origin`)*.*
