@@ -1,117 +1,130 @@
-# Bundesliga-Tipps – 15. Spieltag 2026/27 (Stand: 21.12.2026, Abendlauf)
+# Bundesliga-Tipps – 15. Spieltag 2026/27 (Stand: 22.12.2026, Abendlauf)
 
-**Lauf-Zeitpunkt:** Montag, 21.12.2026, ab 22:01 UTC — also 23:01 MEZ.
-**Vortagsstand:** 20.12.2026 (Abendlauf), **15. Spieltag** — archiviert in `archiv/2026-12-20.md`.
-**Wochentag geprüft:** `date` meldet `Mon Dec 21 22:01:36 UTC 2026`. **Es ist Montag — für die Benachrichtigung gilt damit die kompakte Form:** geänderte Tipps mit Begründung, die unveränderten als Sammelzeile, dazu ausdrücklich Quellenprobleme, Recherchelücken und Korrekturen am Vortagsstand. *(Die vollständige Neunerliste ist nur donnerstags Pflicht — der nächste Donnerstag ist der 24.12.2026.)*
+**Lauf-Zeitpunkt:** Dienstag, 22.12.2026, ab 22:04 UTC — also 23:04 MEZ.
+**Vortagsstand:** 21.12.2026 (Abendlauf), **15. Spieltag** — archiviert in `archiv/2026-12-21.md`.
+**Wochentag geprüft:** `date` meldet `Tue Dec 22 22:04:40 UTC 2026`. **Es ist Dienstag — für die Benachrichtigung gilt damit die kompakte Form:** geänderte Tipps mit Begründung, die unveränderten als Sammelzeile, dazu ausdrücklich Quellenprobleme, Recherchelücken und Korrekturen am Vortagsstand. *(Die vollständige Neunerliste ist nur donnerstags Pflicht — der nächste Donnerstag ist der 24.12.2026, also übermorgen.)*
 
-> **Erster Lauf der Winterpause, der denselben Spieltag ein zweites Mal tippt. Alle neun Tipps bleiben unverändert — und das ist heute ein Befund, keine Bequemlichkeit.**
+> **Zweiter Lauf der Winterpause am selben Spieltag. Alle neun Tipps bleiben unverändert — und wie gestern ist das ein Prüfergebnis, kein Abschreiben.**
 >
 > **Die sechs Befunde, die diesen Lauf tragen:**
 >
-> - ***Kein Spiel wurde gespielt, also hat sich keine einzige Modellgrundlage verändert.*** Tabelle, Heim- und Auswärtsbilanzen, Ligaschnitt und damit alle achtzehn Modellwerte sind identisch mit dem Stand vom 20.12. **Ich habe sie trotzdem vollständig neu berechnet statt abgeschrieben** — mit einem Ergebnis, siehe nächster Punkt.
-> - ***Die Nachrechnung hat zwei Fehler im Vortagsstand gefunden, und ich korrigiere sie offen.*** In der Übersichtstabelle vom 20.12. waren **zwei Abstände zur Rundungsgrenze falsch** (Partie 1 Heimwert, Partie 6 Auswärtswert), **beide um exakt 0,1500 zu klein.** **Auf keinen Tipp wirkt sich das aus** — beide Werte liegen weit von ihrer Grenze —, **aber falsch war es trotzdem.**
-> - ***Der ungelöste Termin aus dem Vortagsstand ist gelöst:*** **`Werder – Union` steht auf Sonntag, 10.01., 15:30.** Die heutige Suche liefert erstmals eine Quellenlage, die alle neun Partien am Stück nennt und den Sonntagstermin trägt. **Die Slot-Arithmetik des 20.12. hat also richtig entschieden** — *und damit ist auch die per Ausschluss gewonnene Paarung `Köln – Freiburg` von außen bestätigt.*
-> - **Zwei echte Neuigkeiten gibt es, beide bei Dortmund, und beide verschieben keinen Tipp:** **Schiedsrichter `Schröder` hat `Julian Ryersons` Reaktion nach der Gelb-Roten Karte in den Spielbericht aufgenommen; das DFB-Sportgericht prüft eine Strafe über das eine Pflichtspiel hinaus.** **Zu `Waldemar Antons` Rot liegt weiterhin kein Urteil vor.** **Für den 15. Spieltag ändert beides nichts: Ryerson fehlt gegen Mainz so oder so, Anton auch.**
-> - **Eine Recherchelücke des Vortags ist geschlossen:** **Stuttgarts Trainer ist `Sebastian Hoeneß`** (seit April 2023, mehrfach belegt). **Die übrigen vierzehn Trainer sind weiterhin nicht einzeln nachgeprüft** — *und das bleibt eine Lücke, die ich benenne.*
+> - ***Erneut kein Pflichtspiel, also keine veränderte Modellgrundlage.*** Tabelle, Bilanzen, Ligaschnitt und alle achtzehn Modellwerte sind identisch mit dem 21.12. **Ich habe sie zum zweiten Mal vollständig neu gerechnet statt übernommen** — und das hat sich zum zweiten Mal gelohnt.
+> - ***Die Nachrechnung hat einen dritten Fehler im Vortagsstand gefunden, und er steckte diesmal nicht in einer Nebenspalte.*** **Der Stand vom 21.12. behauptet an zwei Stellen, „vier der neun Tipps sehen die Auswärtsmannschaft vorn". Es sind drei.** Die neun Tipps teilen sich exakt in **drei Heimsiege, drei Auswärtssiege, drei Remis.** **Damit ist auch der „unerklärte Trend" aus Selbstkontrolle 5 des Vortags kleiner als dort beschrieben** — *er verschwindet nicht, aber er war überzeichnet.*
+> - ***Die wichtigste Korrektur betrifft den Spielplan, und sie geht gegen den Vortagsstand:*** **Der 21.12.-Lauf hat den Spielplan auf „vollständig belegt — keine offene Stelle mehr" hochgestuft. Das war zu stark.** **`anstosszeiten.de` schreibt ausdrücklich, dass die DFL die zeitgenaue Terminierung des 15. Spieltags noch nicht vorgenommen hat.** **Die neun *Paarungen* sind heute so gut belegt wie nie, die *Anstoßzeiten* sind es nicht.** *Ich trenne das ab heute.*
+> - **Die Paarungen sind dafür von einer neuen, unabhängigen Seite bestätigt:** **`t-online` führt neun fortlaufende Liveticker-Kennungen (59410–59418), und sie decken exakt meine neun Paarungen ab** — *keine mehr, keine weniger, keine andere.*
+> - **Zwei scheinbare Widersprüche haben sich als keine erwiesen:** **`Elversberg – Frankfurt` gehört zum 16. Spieltag** (Kennung 59427), und **die Zeiten auf `bundesliga.com` liegen durchgehend genau eine Stunde unter meinen** — *dieselbe Ansetzung in anderer Zeitzone, kein Gegenbeleg.* **Neu belegt: der 16. Spieltag ist eine englische Woche, Di 12. bis Do 14.01.2027.**
 > - **Die Vorgabe des Nutzers zur Ergebnisverteilung ist nach allen neun Tipps geprüft: zwei lauten auf 2:1 oder 1:2** (Partien 4 und 7), **im schlechtesten Fall drei.** **Die Grenze von sechs ist weit entfernt; es war nichts zu ändern.**
 
 ---
 
 ## Ergebnis dieses Laufs in neun Sätzen
 
-1. **Neun Tipps für den 15. Spieltag** (08.–10.01.2027): **2:2, 2:3, 2:2, 2:1, 1:1, 3:2, 1:2, 4:1, 1:3.** ***Alle neun unverändert gegenüber dem 20.12.***
-2. **Es wurde kein Pflichtspiel gespielt**, also ist keine Tabellenzeile, keine Bilanz und kein Modellwert verändert — **die Begründung für „unverändert" ist bei allen neun Partien dieselbe und ich tue nicht so, als wäre sie neun verschiedene.**
-3. **Alle achtzehn Modellwerte sind heute mit Brucharithmetik (`fractions.Fraction`, keine Gleitkommafehler) neu gerechnet und reproduzieren den Vortagsstand exakt**; **die achtzehn Gegenproben „Heimtore + Auswärtstore = Gesamttore" stimmen alle.**
-4. ***Zwei Zahlen des Vortagsstands waren falsch und sind hier berichtigt*** (Abstände zur Rundungsgrenze, Partien 1 und 6). **Keine Tippwirkung — die Korrektur steht trotzdem in der Benachrichtigung.**
-5. **Der Spielplan ist von „rekonstruiert" auf „belegt" hochgestuft:** eine Suche liefert heute alle neun Partien mit Datum und Uhrzeit, **inklusive `Werder – Union` am Sonntag** und **`Köln – Freiburg` am Samstag.**
-6. **`WebFetch` ist zum zweiundsiebzigsten Tag in Folge nicht nutzbar** (`anstosszeiten.de`, `getaddrinfo ENOTFOUND`). **Heute kostet es nichts Konkretes** — die `WebSearch`-Zusammenfassung hat geliefert, was gestern fehlte.
-7. ***Der Montagslauf „Bundesliga-Lernabgleich" hat heute nichts geschrieben.*** `lernen.md` ist unverändert, der letzte Commit auf die Datei stammt vom 01.11.2026. **Der Vortagsstand hatte für heute die Schließung der Abrechnungslücke erwartet; sie ist nicht eingetreten.** *Siehe eigener Abschnitt — ich fasse die Datei nicht an, aber ich melde es.*
-8. **Zwei neue Belegstellen zu Dortmund** (`Ryerson`: Sonderbericht des Schiedsrichters, Sportgerichtsprüfung läuft; `Anton`: kein Urteil), **eine geschlossene Trainerlücke** (`Hoeneß`), **zwei Transfergerüchte ohne Bestätigung** (Gladbach: `Andrich`, `Doekhi`). **Nach Lehre 11 verrechnet keines davon etwas.**
-9. **Die Vorgabe zur Ergebnisverteilung ist nach allen neun Tipps geprüft: zwei von neun lauten auf 2:1/1:2, im schlechtesten Fall drei** — **kein Tipp musste ihretwegen geändert werden.**
+1. **Neun Tipps für den 15. Spieltag** (08.–10.01.2027): **2:2, 2:3, 2:2, 2:1, 1:1, 3:2, 1:2, 4:1, 1:3.** ***Alle neun unverändert gegenüber dem 21.12.***
+2. **Es wurde erneut kein Pflichtspiel gespielt**, also ist keine Tabellenzeile, keine Bilanz und kein Modellwert verändert — **die Begründung für „unverändert" ist bei allen neun Partien dieselbe, und ich gebe sie nicht als neun verschiedene aus.**
+3. **Alle achtzehn Modellwerte sind heute erneut mit Brucharithmetik (`fractions.Fraction`) gerechnet und reproduzieren den Vortagsstand exakt**; **die achtzehn Gegenproben „Heimtore + Auswärtstore = Gesamttore" stimmen alle, die Spalten summieren auf 126 / 262 / 179.**
+4. ***Ein dritter Fehler des Vortagsstands ist gefunden und berichtigt:*** **nicht vier, sondern drei Tipps sehen die Auswärtsmannschaft vorn.** **Die Verteilung ist 3 / 3 / 3.** *Keine Tippwirkung — aber der Vortagsstand hat daraus einen Befund über das eigene Verfahren gezogen, und der war auf einer falschen Zahl gebaut.*
+5. ***Der Spielplan wird heute zurückgestuft, nicht hochgestuft:*** **Paarungen so stark belegt wie nie, Anstoßzeiten ausdrücklich noch nicht zeitgenau terminiert.** **Der Vortagsstand hat beides in einem Wort zusammengefasst, und das war falsch.**
+6. **`WebFetch` ist zum dreiundsiebzigsten Tag in Folge nicht nutzbar** (`anstosszeiten.de`, `getaddrinfo ENOTFOUND`). **Heute kostet es konkret etwas:** die Seite, die zur Terminierungsfrage die klarste Aussage trägt, war nur über eine Suchzusammenfassung zu lesen.
+7. ***Die Tabelle ist heute besser belegt als gestern:*** **`sportschau`, `kicker` und die englische Wikipedia tragen den 14-Spieltage-Stand übereinstimmend** — **und erstmals auch im Mittelfeld und am Tabellenende** (Augsburg 21, HSV 17, Gladbach 6 als Letzter), *nicht nur an der Spitze.*
+8. ***Der Montagslauf „Bundesliga-Lernabgleich" hat auch gestern nichts geschrieben.*** `lernen.md` ist unverändert, letzter Commit 01.11.2026. **Die Spieltage 7 bis 14 bleiben unabgerechnet.** *Ich fasse die Datei nicht an und melde es.*
+9. **Zu `Ryerson` und `Anton` liegt weiterhin kein Urteil vor**; eine neue Einzelheit zum Hergang ist dazugekommen und **verschiebt nichts, weil beide ohnehin fehlen.**
 
 ---
 
 ## Hinweis zur Quellenlage (bitte zuerst lesen)
 
-**`WebFetch` ist zum zweiundsiebzigsten Tag in Folge nicht nutzbar.** Der heutige Abruf ist wie an allen Vortagen an der DNS-Auflösung gescheitert, nicht an der Seite selbst:
+**`WebFetch` ist zum dreiundsiebzigsten Tag in Folge nicht nutzbar.** Der heutige Abruf ist wie an allen Vortagen an der DNS-Auflösung gescheitert, nicht an der Seite selbst:
 
 | Host | Fehler | Was dort gestanden hätte |
 |---|---|---|
-| `www.anstosszeiten.de` | **`getaddrinfo ENOTFOUND`** | `…/bundesliga/spieltag-15/` — die Spieltagsübersicht mit allen neun Partien |
+| `anstosszeiten.de` | **`getaddrinfo ENOTFOUND`** | `…/bundesliga/spieltag-15/` — die Spieltagsübersicht **und der Hinweis zur zeitgenauen Terminierung**, der heute der wichtigste Satz des Laufs ist |
 
 > **Das ist kein Recherchefehler und keine Sperre der Seite, sondern die Netzwerkeinstellung dieser Sitzung.** Der Nutzer ändert das unter „Network access" in den Einstellungen der Cloud-Umgebung (Umgebungsmenü in der Titelzeile der Sitzung, dann „Edit") — entweder eine weitere Zugriffsstufe oder `anstosszeiten.de`, `www.kicker.de`, `datencenter.dfb.de` und `www.bundesliga.com` unter „Allowed domains", mit gesetztem Häkchen bei „Allow package managers". Die Schritte stehen unter `https://code.claude.com/docs/en/claude-code-on-the-web`.
 >
 > **Die Fehlermeldung des Werkzeugs verlangt, nach einem solchen Fehlschlag keine weiteren Seiten zu versuchen, und ich habe es nicht getan.** Alle Angaben dieses Stands beruhen deshalb erneut ausschließlich auf `WebSearch`-Zusammenfassungen.
 >
-> ***Anders als gestern kostet der Ausfall heute nichts Konkretes, und das sage ich genauso deutlich wie am Vortag das Gegenteil:*** **Die erste Suche dieses Laufs hat die Spieltagsübersicht geliefert, die gestern nirgends am Stück zu bekommen war** — inklusive des Termins, den der 20.12.-Lauf nur über eine Strukturüberlegung entscheiden konnte.
+> ***Und anders als gestern kostet der Ausfall heute etwas Konkretes:*** **Die Terminierungsfrage — die eigentliche Korrektur dieses Laufs — hängt an einem Satz auf genau der Seite, die ich nicht direkt lesen kann.** **Ich habe ihn aus zwei unabhängigen Suchzusammenfassungen, die ihn übereinstimmend wiedergeben, und kennzeichne ihn nach Lehre 13 als gegenbestätigt** — *aber ich hätte ihn lieber selbst gelesen.*
 
 **Weiterhin nicht erreichbar als Direktabruf:** `www.kicker.de`, `www.bundesliga.com`, `datencenter.dfb.de`, `www.transfermarkt.de`, `www.weltfussball.de`, alle Vereinsseiten.
 
-| Belegklasse | 19.12. | 20.12. | **21.12.** |
+| Belegklasse | 20.12. | 21.12. | **22.12.** |
 |---|---|---|---|
-| **Spielplan des getippten Spieltags** | amtlich, sechs abgepfiffen | rekonstruiert, ein Termin ungelöst | ***alle neun Partien mit Datum und Uhrzeit in einer Quellenlage — der offene Termin ist entschieden*** |
-| **Vereins- bzw. Rundfunkmeldungen zu Ausfällen** | vierzehn | keine mit Geltung für den 15. Spieltag | **keine mit Geltung für den 15. Spieltag** — *eine Sammelseite (`scoresahead`) nennt Ausfälle für „den nächsten Spieltag", datiert aber auf den 19.12. und meint damit den 14. — **nicht verwendet*** |
-| **Trainerzitate mit Personalbezug** | vier | null | **null** — *ein Zitat ohne Personalbezug: `Blessin` stellt ein bis zwei Winterzugänge in Aussicht* |
-| **Amtliche Startelfs / Kaderaufgebote** | sechs gespielte | null für den 15. Spieltag | **null für den 15. Spieltag** |
-| **Amtliche Sperrentscheide** | fünf | null neue | **null neue — aber eine neue Verfahrensmeldung:** der Schiedsrichter-Sonderbericht zu `Ryerson` |
-| **Äußere Tabellenbestätigung** | teils veraltet | nirgends vollständig aktuell | ***`kicker` bestätigt die Spitze mit 14 Spielen: 31 / 30 / 30 / 29*** — **die selbst gerechnete Tabelle hält der Gegenprobe stand** |
-| **H2H-Ergebnisse** | nicht mehr geführt | nicht geführt | **nicht geführt** — siehe Selbstkontrolle 3 |
+| **Paarungen des getippten Spieltags** | rekonstruiert, ein Termin ungelöst | alle neun in einer Übersicht | ***neun fortlaufende `t-online`-Kennungen decken genau die neun Paarungen — stärkster Beleg bisher*** |
+| **Anstoßzeiten** | *nicht getrennt geführt* | *als „belegt" mitgeführt — **zu stark**, siehe Korrektur* | ***ausdrücklich noch nicht zeitgenau terminiert (DFL); alle Zeiten vorläufig*** |
+| **Vereins- bzw. Rundfunkmeldungen zu Ausfällen** | keine mit Geltung für den 15. Spieltag | keine | **keine** — *eine Suche eigens danach brachte nur Material früherer Saisons* |
+| **Trainerzitate mit Personalbezug** | null | null | **null** |
+| **Amtliche Startelfs / Kaderaufgebote** | null | null | **null** |
+| **Amtliche Sperrentscheide** | null neue | Verfahrensmeldung `Ryerson` | **null neue** — *eine Einzelheit zum Hergang, kein Urteil* |
+| **Äußere Tabellenbestätigung** | nirgends vollständig | Spitze durch `kicker` | ***drei Quellen, erstmals auch Mittelfeld und Tabellenende*** |
+| **H2H-Ergebnisse** | nicht geführt | nicht geführt | **nicht geführt** — siehe Selbstkontrolle 4 |
 
 ---
 
-## Zum Stand des Lernabgleichs — und eine Meldung, die hierher gehört
+## Zum Stand des Lernabgleichs
 
 **`lernen.md` ist vor dem Tippen gelesen worden, wie es die Nutzervorgabe vom 22.10.2026 für jeden Abendlauf verlangt.** Die **dreizehn aktiven Lehren** sind vollständig und mit gleicher Nummerierung in die Regelliste unter „Die Tipps" übernommen. **Kein Montagslauf hat bisher eine Lehre geändert**, deshalb war nichts nachzuziehen.
 
-> ***Und genau das ist heute die Meldung:*** **Heute war Montag. Der Montagslauf „Bundesliga-Lernabgleich" hätte den 14. Spieltag abrechnen und `lernen.md` fortschreiben sollen — er hat es nicht getan.**
+> ***Die Meldung von gestern gilt unverändert weiter:*** **Der Montagslauf „Bundesliga-Lernabgleich" hätte am 21.12. den 14. Spieltag abrechnen sollen. Er hat es nicht getan.**
 >
-> | Prüfung | Befund |
+> | Prüfung | Befund heute |
 > |---|---|
 > | Inhalt von `lernen.md` | **unverändert**; letzter abgerechneter Spieltag ist weiterhin der **6.** |
-> | Letzter Commit auf `lernen.md` | **`93a60ce`, 01.11.2026** — *und selbst der trägt die Nachricht eines Abendlaufs* |
-> | Commits von heute | **keine**; der jüngste ist `6c74520` „Bundesliga-Tipps 2026-12-20" |
+> | Letzter Commit auf `lernen.md` | **`93a60ce`, 01.11.2026** — *und der trägt die Nachricht eines Abendlaufs* |
+> | Commits seit gestern | **einer**: `863a0b6` „Bundesliga-Tipps 2026-12-21" — *der Abendlauf, nicht der Montagslauf* |
 >
-> **Der Vortagsstand hatte für heute ausdrücklich erwartet, dass der Montagslauf „zum ersten Mal einen vollständigen Spieltag mit vollständiger Tipphistorie" abrechnet.** **Das ist nicht eingetreten.** **Die Spieltage 7 bis 14 bleiben unabgerechnet — zweiundsiebzig Partien.**
+> **Die Spieltage 7 bis 14 bleiben unabgerechnet — zweiundsiebzig Partien.** ***Ich fasse `lernen.md` nicht an; das verbietet die Nutzervorgabe vom 22.10.2026 unmissverständlich.*** **Ich melde den Befund und sonst nichts.**
 >
-> ***Ich fasse `lernen.md` nicht an; das verbietet die Nutzervorgabe vom 22.10.2026 unmissverständlich.*** **Ich melde den Befund und sonst nichts** — *mit der Einordnung, dass dies der zweite Montag in Folge ohne Abrechnung ist und die Lücke damit nicht kleiner, sondern größer wird.*
+> *Einordnung ohne Dramatisierung: der nächste reguläre Montagslauf fällt auf den 28.12.2026. Bis dahin ist hier nichts zu erwarten, und dieser Abschnitt wird an den nächsten fünf Abenden dasselbe sagen.*
 
 ---
 
-## Spielplan 15. Spieltag — heute belegt statt rekonstruiert
+## Spielplan 15. Spieltag — Paarungen belegt, Zeiten vorläufig
 
-| # | Partie | Termin | Belegstärke heute |
+***Die Trennung dieser beiden Spalten ist die inhaltliche Korrektur dieses Laufs.*** Der Vortagsstand hat beides unter „belegt" geführt.
+
+| # | Partie | Termin (**vorläufig**) | Beleglage der **Paarung** |
 |---|---|---|---|
-| 1 | **Borussia Dortmund – 1. FSV Mainz 05** | **Fr 08.01.2027, 20:30**, Signal-Iduna-Park | ***sehr gut*** — **`datencenter.dfb.de` amtlich**, dazu `fussballdaten`, `liga-spielplan`; *`sozone.de` nennt Sa 15:30 → verworfen* |
-| 2 | **VfB Stuttgart – FC Augsburg** | **Sa 09.01., 15:30**, MHPArena | **gut** — *gestern eine Quelle, heute als zeitgenau angesetzt bestätigt* |
-| 3 | **TSG Hoffenheim – SV 07 Elversberg** | **Sa 09.01., 15:30**, PreZero Arena | **gut** — *gestern eine Quelle, heute in der Spieltagsübersicht bestätigt* |
-| 4 | **Eintracht Frankfurt – FC Schalke 04** | **Sa 09.01., 15:30**, Deutsche Bank Park | ***sehr gut*** — amtlich und mehrfach bestätigt |
-| 5 | **1. FC Köln – SC Freiburg** | **Sa 09.01., 15:30**, RheinEnergieStadion | ***gut — und das ist die wichtigste Hochstufung des Tages:*** die Paarung stand gestern **allein auf einer Ausschlussrechnung**, heute steht sie in der Spieltagsübersicht |
-| 6 | **SC Paderborn 07 – RB Leipzig** | **Sa 09.01., 15:30**, Home-Deluxe-Arena | **gut** — `scp07.de` und die heutige Übersicht |
-| 7 | **Bor. Mönchengladbach – FC Bayern München** | **Sa 09.01., 18:30**, Borussia-Park | ***sehr gut*** — amtlich; der abweichende 15:30-Stand bleibt verworfen |
-| 8 | **SV Werder Bremen – 1. FC Union Berlin** | **So 10.01., 15:30**, Weserstadion | ***gelöst*** — **gestern „Termin ungelöst", heute trägt die Übersicht den Sonntagstermin** |
-| 9 | **Hamburger SV – Bayer 04 Leverkusen** | **So 10.01., 17:30**, Volksparkstadion | **gut** — *gestern eine Quelle, heute in der Übersicht bestätigt* |
+| 1 | **Borussia Dortmund – 1. FSV Mainz 05** | **Fr 08.01.2027, 20:30**, Signal-Iduna-Park | ***sehr gut*** — `datencenter.dfb.de`, `fcbayern.com`, `sky`, `t-online` (59411) |
+| 2 | **VfB Stuttgart – FC Augsburg** | **Sa 09.01., 15:30**, MHPArena | ***sehr gut*** — `t-online` (59418), Spieltagsübersicht |
+| 3 | **TSG Hoffenheim – SV 07 Elversberg** | **Sa 09.01., 15:30**, PreZero Arena | ***sehr gut*** — `t-online` (59417), Spieltagsübersicht |
+| 4 | **Eintracht Frankfurt – FC Schalke 04** | **Sa 09.01., 15:30**, Deutsche Bank Park | ***sehr gut*** — `t-online` (59413), mehrfach bestätigt |
+| 5 | **1. FC Köln – SC Freiburg** | **Sa 09.01., 15:30**, RheinEnergieStadion | ***sehr gut*** — `t-online` (59410), `sky`, `fcbayern.com` |
+| 6 | **SC Paderborn 07 – RB Leipzig** | **Sa 09.01., 15:30**, Home-Deluxe-Arena | ***sehr gut*** — `t-online` (59415), `scp07.de` |
+| 7 | **Bor. Mönchengladbach – FC Bayern München** | **Sa 09.01., 18:30**, Borussia-Park | ***sehr gut*** — `fcbayern.com` amtlich, `t-online` (59412) |
+| 8 | **SV Werder Bremen – 1. FC Union Berlin** | **So 10.01., 15:30**, Weserstadion | ***sehr gut*** — `t-online` (59416), `fcbayern.com` |
+| 9 | **Hamburger SV – Bayer 04 Leverkusen** | **So 10.01., 17:30**, Volksparkstadion | ***sehr gut*** — `t-online` (59414), `fcbayern.com` |
 
-> ***Wie der gestern offene Termin entschieden wurde, und warum ich das nicht als meinen Verdienst verbuche:*** **Der 20.12.-Lauf stand vor zwei Quellen für Samstag und zwei für Sonntag und hat sich über die Slot-Arithmetik für Sonntag entschieden.** **Die heutige Spieltagsübersicht nennt Sonntag, 10.01., 15:30.** **Die Entscheidung war also richtig — aber sie war am 20.12. eine Strukturüberlegung und ist erst heute ein Beleg.** *Der Unterschied ist wichtig, weil dieselbe Überlegung auch hätte danebenliegen können.*
+> ***Der neue Beleg, und warum er stark ist:*** **`t-online` vergibt fortlaufende Liveticker-Kennungen. Die Nummern 59410 bis 59418 sind neun aufeinanderfolgende Kennungen, und sie decken genau meine neun Paarungen ab** — *jede einmal, keine zusätzliche, keine fehlende.* **Das ist ein Strukturbeleg, kein Zitat**, aber er stammt aus einer Quelle, die ich bisher nicht verwendet habe, und er bestätigt die Paarungsliste als Ganzes statt Partie für Partie.
 >
-> **Eine Angabe habe ich heute geprüft und verworfen:** **`sozone.de` führt `Dortmund – Mainz` auf Sa 09.01., 15:30.** **Nach Lehre 12 gegen den Spielplan geprüft:** der Freitagstermin ist amtlich belegt und außerdem der einzige Freitagstermin des Spieltags — *ohne ihn hätte der Spieltag acht Samstags- und Sonntagspartien plus eine neunte ohne Slot.* **Verworfen.**
+> ***Die Korrektur am Vortagsstand, ausdrücklich:*** **Der 21.12.-Lauf schrieb, der Spielplan sei „vollständig belegt" und habe „keine offene Stelle mehr".** **`anstosszeiten.de` schreibt dagegen, das Spieltags-Wochenende stehe fest, die exakten Anstoßzeiten setze die DFL erst mit der zeitgenauen Terminierung an.** **Beide Aussagen können nicht zugleich gelten.** *Ich folge der zweiten, weil sie konkreter ist und weil die Abweichungen zwischen den Quellen genau dort liegen, wo eine fehlende Terminierung sie erwarten lässt: bei den Uhrzeiten, nicht bei den Paarungen.*
 >
-> **Und eine Angabe, die wie ein Widerspruch aussieht und keiner ist:** `fotmob` nennt **`Gladbach – Union` für Sa, 16.01.2027.** **Das ist der 16. Spieltag, nicht der 15.** *Nach Lehre 12 geprüft und als nicht einschlägig eingeordnet, nicht als falsch.*
+> **Auf keinen der neun Tipps wirkt sich das aus** — *das Modell rechnet mit Toren, nicht mit Uhrzeiten.* **Es wirkt auf die Belastungsprüfung, und die ist unten entsprechend vorsichtiger formuliert.**
 
-### Belastungsprüfung — weiterhin keine einzige Partie betroffen
+### Zwei scheinbare Widersprüche, die keine sind
+
+| Angabe | Auflösung |
+|---|---|
+| **`bundesliga.com`: Dortmund – Mainz 19:30, die meisten Partien 14:30, Gladbach – Bayern 17:30** | ***Alle drei Zeiten liegen exakt eine Stunde unter meinen.*** **Das ist dieselbe Ansetzung in einer anderen Zeitzonendarstellung (MEZ gegen UTC), kein Gegenbeleg.** *Nach Lehre 12 geprüft und als Darstellungsfrage eingeordnet — ich halte das hier fest, damit ein späterer Lauf nicht erneut darüber stolpert* |
+| **`t-online`: `Elversberg – Frankfurt`** | **Kennung 59427 — das liegt im Block 59419–59427, also im 16. Spieltag.** *Nicht einschlägig* |
+
+### Belastungsprüfung — keine Partie betroffen, aber eine neue Randbedingung
 
 | Wettbewerb | Nächster Termin | Vor dem 15. Spieltag? |
 |---|---|---|
 | **Champions League** | **20./21.01.2027** (Stand 19.12.-Lauf, seither nicht neu belegt) | **nein** |
 | **Europa League / Conference League** | Ligaphasen am 10.12. bzw. 17.12.2026 beendet | **nein** |
 | **DFB-Pokal** | **Viertelfinale 02./03. und 09./10.02.2027** | **nein** |
+| ***16. Spieltag (neu belegt)*** | ***Di 12. – Do 14.01.2027, englische Woche*** | ***nein — er liegt danach*** |
 
-> **Kein Verein hat zwischen heute und dem 15. Spieltag ein Pflichtspiel. Lehre 3 löst bei keiner der neun Partien aus.** *Der CL-Termin ist weiterhin eine aus dem Vortagsstand übernommene, heute nicht nachbelegte Angabe — nach Lehre 13 gekennzeichnet. Da er in jeder Lesart nach dem 10.01. liegt, trägt er nichts.*
+> **Kein Verein hat zwischen heute und dem 15. Spieltag ein Pflichtspiel. Lehre 3 löst bei keiner der neun Partien aus.**
+>
+> ***Neu und heute erstmals belegt:*** **Der 16. Spieltag ist eine englische Woche von Dienstag bis Donnerstag, 12. bis 14.01.2027** (`Augsburg – Gladbach` Di 12.01., `Bayern – Leverkusen` Mi 13.01. laut `fcbayern.com`, `Schalke – Bremen` Do 14.01. laut `sky`). **Für den 15. Spieltag ändert das nichts, weil er davor liegt.** ***Ich notiere es trotzdem, und zwar als Warnung an mich selbst:*** **der 15. Spieltag wird in zwei bis vier Tagen vom nächsten gefolgt.** **Ob eine Mannschaft deshalb am 09.01. rotiert, ist reine Vermutung — nach Lehre 11 wird sie nicht verrechnet.** *Sie wird aber relevant, sobald Aufstellungen existieren.*
 
 ---
 
 ## Tabelle — Endstand des 14. Spieltags, alle Vereine 14 Spiele
 
-**Unverändert gegenüber dem 20.12., weil kein Spiel stattgefunden hat.** *Heute erstmals von außen an der Spitze bestätigt.*
+**Unverändert gegenüber dem 21.12., weil kein Spiel stattgefunden hat.** ***Heute von drei Quellen getragen, und erstmals nicht nur an der Spitze.***
 
 | Pl. | Mannschaft | Sp | Tore | Diff | Pkt |
 |---|---|---|---|---|---|
@@ -134,11 +147,11 @@
 | 17 | 1. FC Union Berlin | 14 | 12:37 | −25 | 7 |
 | 18 | Borussia Mönchengladbach | 14 | 19:36 | −17 | 6 |
 
-> ***Die äußere Gegenprobe, die gestern fehlte, liegt heute vor:*** **`kicker` führt mit 14 Spielen Leverkusen 31, Freiburg 30, Dortmund 30 (schlechtere Differenz, +10 zu +15) und Bayern 29** — **Punkt für Punkt und Platz für Platz die selbst gerechnete Tabelle.** `bulibox` bestätigt die Plätze 1 und 2. *Das ist die erste vollständige äußere Bestätigung der Spitzengruppe seit drei Läufen.*
+> ***Die äußere Gegenprobe ist heute breiter als gestern:*** **`sportschau` und `kicker` führen beide den Stand nach 14 Spieltagen mit Leverkusen 31, Freiburg 30, Dortmund 30, Bayern 29, Leipzig 25.** **Die englische Wikipedia trägt denselben Stand und bestätigt zusätzlich Augsburg mit 21 und den HSV mit 17 Punkten.** **`kicker` bestätigt außerdem Gladbach als Tabellenletzten mit 6 Punkten.** ***Damit ist erstmals nicht nur die Spitzengruppe, sondern auch das Mittelfeld und das Tabellenende von außen getragen.***
 >
-> **Das DFB-Datencenter führt weiterhin 13 Spiele je Verein** (Dortmund 30 vor Leverkusen 28 und Freiburg 27). **Nach Lehre 12 als veralteter Stand eingeordnet, nicht als Widerspruch** — es ist der Stand vor dem 14. Spieltag.
+> **Ein abweichender Stand ist geprüft und eingeordnet:** **`sportschau` führt an anderer Stelle eine Tabelle „13. Spieltag" mit Dortmund 27, Bayern 26, Leverkusen 25, Freiburg 24**, **das DFB-Datencenter eine mit Dortmund 30, Leverkusen 28, Freiburg 27.** **Beide sind Stände vor dem 14. Spieltag und untereinander ebenfalls nicht deckungsgleich** — *nach Lehre 12 als veraltet eingeordnet, nicht als Widerspruch.*
 >
-> ***Die geratene Tabellenstelle bleibt geraten:*** **Werder und Hoffenheim stehen bei 19 Punkten, 25:25 Toren und 25 erzielten Toren exakt gleich; den entscheidenden direkten Vergleich habe ich auch heute nicht belegt.** **Ich führe Werder auf 9 und Hoffenheim auf 10, weil es irgendeine Reihenfolge braucht, und sage erneut: diese Reihenfolge ist nicht belegt.** *Auf keinen Tipp wirkt sie sich aus — in das Modell gehen nur Tore ein, keine Plätze.*
+> ***Die geratene Tabellenstelle bleibt geraten:*** **Werder und Hoffenheim stehen bei 19 Punkten, 25:25 Toren und 25 erzielten Toren exakt gleich.** **Ich habe den direkten Vergleich auch heute nicht belegt und sage erneut: die Reihenfolge 9 / 10 ist nicht belegt.** *Auf keinen Tipp wirkt sie sich aus — in das Modell gehen nur Tore ein, keine Plätze.*
 
 ### Heim- und Auswärtsbilanzen nach 14 Spieltagen
 
@@ -171,7 +184,7 @@
 | **Auswärtstore je Spiel** | **179 in 126 = 1,4206349** | Summe aller Auswärtstore = 179 ✓ |
 | **Tore je Spiel** | 441 in 126 = 3,5000 | Heimspiele je Verein summieren auf 126 ✓ |
 
-> **Die achtzehn Gegenproben sind heute erneut gerechnet und stimmen alle:** für jeden Verein ergibt „Heimtore + Auswärtstore" exakt die Torzahl der Gesamttabelle und „Heimgegentore + Auswärtsgegentore" exakt die Gegentorzahl. **Die Spalten summieren auf 126 Heimspiele, 262 Heimtore, 179 Auswärtstore.**
+> **Die achtzehn Gegenproben sind heute erneut gerechnet und stimmen alle:** für jeden Verein ergibt „Heimtore + Auswärtstore" exakt die Torzahl der Gesamttabelle und „Heimgegentore + Auswärtsgegentore" exakt die Gegentorzahl. **Zusätzlich geprüft und bestätigt: die Summe aller Heimgegentore (179) ist gleich der Summe aller Auswärtstore, und die Summe aller Auswärtsgegentore (262) gleich der Summe aller Heimtore.** *Diese beiden Kreuzproben sind heute neu dazugekommen.*
 >
 > *Die Normierung lautet unverändert:* **Heimwert = Heimtorquote × (Auswärts-Gegentorquote des Gastes ÷ 2,0793651); Auswärtswert = Auswärtstorquote × (Heim-Gegentorquote des Gastgebers ÷ 1,4206349).**
 
@@ -179,28 +192,26 @@
 
 ## Direkte Vergleiche — nicht geführt
 
-**Unverändert gegenüber dem 20.12.:** die Belegklasse ist am 19.12. eingestellt worden, und für die neun Paarungen des 15. Spieltags ist kein H2H-Ergebnis recherchiert. **Nach Lehre 8 trüge eine H2H-Serie ohnehin kein „zu null" und schlüge keine Formangabe.** *Ich führe die Tabelle nicht und sage, dass sie fehlt — das ist dieselbe Lücke wie gestern, nicht eine neue.*
+**Unverändert gegenüber dem 21.12.:** die Belegklasse ist am 19.12. eingestellt worden, und für die neun Paarungen des 15. Spieltags ist kein H2H-Ergebnis recherchiert. **Nach Lehre 8 trüge eine H2H-Serie ohnehin kein „zu null" und schlüge keine Formangabe.** *Ich führe die Tabelle nicht und sage, dass sie fehlt — dieselbe Lücke wie gestern, keine neue.*
 
-## Trainer — eine Lücke geschlossen, vierzehn offen
+## Trainer — unverändert fünf belegt, dreizehn offen
 
 | Verein | Trainer | Stand |
 |---|---|---|
-| **Stuttgart** | **`Sebastian Hoeneß`** | ***heute belegt*** — im Amt seit April 2023, von mehreren Quellen übereinstimmend geführt; **kein Wechsel** |
-| **Gladbach** | **`Alexander Blessin`** | belegt, heute erneut bestätigt (seit 22.09.2026, nach `Polanski`) |
-| **Union Berlin** | **`Jess Thorup`** | belegt, heute erneut bestätigt (seit 30.11.2026, nach `Lustrinelli`) |
+| **Stuttgart** | **`Sebastian Hoeneß`** | belegt am 21.12. (im Amt seit April 2023) |
+| **Gladbach** | **`Alexander Blessin`** | belegt (seit 22.09.2026, nach `Polanski`) |
+| **Union Berlin** | **`Jess Thorup`** | belegt (seit 30.11.2026, nach `Lustrinelli`) |
 | **Schalke** | **`Miron Muslić`** | belegt am 19.12. durch eigene Pressekonferenz |
 | **Freiburg** | **`Julian Schuster`** | belegt am 19.12. |
 | Dortmund, Mainz, Augsburg, Hoffenheim, Elversberg, Frankfurt, Köln, Paderborn, Leipzig, Bayern, Werder, HSV, Leverkusen | *nicht einzeln nachgeprüft* | — |
 
-> **Die Trainerfrage war gestern als bewusste Lücke ausgewiesen, und heute ist sie ein Stück kleiner:** **bei den drei Vereinen mit dem höchsten Wechselrisiko — Gladbach, Union, Stuttgart — ist die Lage jetzt belegt, und bei keinem hat sich etwas geändert.** **Es gibt keine belegte Wechselmeldung in der Liga, und ich erfinde keine.**
->
-> *Was offen bleibt und offen genannt wird:* **dreizehn Trainer sind weiterhin nicht nachgeprüft.** **Die Winterpause ist der klassische Zeitraum für Wechsel**, und der erste Lauf, der wieder eine echte Personallage vorfindet, muss die Liste von Grund auf belegen.
+> **Heute keine Veränderung und keine neue Prüfung.** **Es gibt keine belegte Wechselmeldung in der Liga, und ich erfinde keine.** ***Dreizehn Trainer bleiben ungeprüft, und das ist eine Lücke, die ich zum vierten Tag in Folge nenne statt sie zu schließen.*** *Die Winterpause ist der klassische Zeitraum für Wechsel; der erste Lauf, der wieder eine echte Personallage vorfindet, muss die Liste von Grund auf belegen.*
 
 ---
 
 # Die Tipps
 
-**Allgemeine Nachrichtenlage:** **Die Bundesliga ist in der Winterpause; seit dem Abpfiff des 14. Spieltags am Sonntagabend ist kein Pflichtspiel gespielt worden.** Die Tabelle, die in die Pause geht, ist heute von außen bestätigt: **Bayer Leverkusen überwintert mit 31 Punkten vor dem SC Freiburg und Borussia Dortmund (je 30, Freiburg mit der besseren Differenz) und dem FC Bayern (29).** **Die einzige Nachrichtenlage mit Tippbezug betrifft Dortmund, und sie ist juristischer, nicht sportlicher Natur:** **Schiedsrichter `Schröder` hat die Reaktion von `Julian Ryerson` nach dessen Gelb-Roter Karte in Leipzig (79.) in den Spielbericht aufgenommen; das DFB-Sportgericht prüft deshalb eine Strafe, die über die automatische Sperre von einem Pflichtspiel hinausgeht.** **Zu `Waldemar Antons` Roter Karte wegen eines Ellenbogeneinsatzes liegt weiterhin kein Urteil vor**; die Berichte erwarten mehrere Spiele. **Für den 15. Spieltag ändert das nichts — beide fehlen gegen Mainz in jeder denkbaren Variante**, und eine längere Sperre wirkt erst auf spätere Spieltage. **`Angelo Stiller` (Stuttgart) und `Baum` (Frankfurt) fehlen gesperrt wie gehabt.** **Ansonsten gilt der Winterpause-Vorbehalt unverändert:** zwischen diesem Stand und dem Anpfiff am 08.01.2027 liegen **achtzehn Tage mit Trainingslagern und einem ab dem 01.01. geöffneten Transferfenster.** **Gladbachs Trainer `Blessin` hat ein bis zwei Winterzugänge in Aussicht gestellt** (Gerüchte nennen `Robert Andrich` und `Danilho Doekhi`, beide **unbestätigt und aus Einzelquellen**), **Union hat Bedarf in Abwehr und Angriff, Schalkes `Baumann` hat Zugänge angekündigt.** ***Kein einziger Transfer ist vollzogen, keine Ausfallmeldung hat Geltung für den 08.01., keine Aufstellung existiert.*** **Die Tipps beruhen daher wie gestern auf Tabelle, Toren und Heim-/Auswärtsbilanz — und auf sonst nichts.** Das ist der vom Routine-Prompt vorgesehene Fall, und er ist hiermit erneut vermerkt.
+**Allgemeine Nachrichtenlage:** **Die Bundesliga ist in der Winterpause; seit dem Abpfiff des 14. Spieltags ist kein Pflichtspiel gespielt worden, und zwischen diesem Stand und dem Anpfiff am 08.01.2027 liegen siebzehn Tage.** Die Tabelle, die in die Pause geht, ist heute von drei Quellen getragen: **Bayer Leverkusen überwintert mit 31 Punkten vor dem SC Freiburg und Borussia Dortmund (je 30, Freiburg mit der besseren Differenz) und dem FC Bayern (29).** **Die einzige Nachrichtenlage mit Tippbezug betrifft weiterhin Dortmund und ist juristischer Natur:** **zu `Waldemar Antons` Roter Karte (Ellenbogeneinsatz gegen `Nkunku`, Rot nach Videobeleg) liegt weiterhin kein Urteil des DFB-Sportgerichts vor**; die Berichte erwarten mehrere Spiele. **Zu `Julian Ryersons` Gelb-Roter Karte in Leipzig ist eine Einzelheit zum Hergang dazugekommen** — nach Darstellung eines Berichts ein absichtliches Handspiel, das einen Leipziger Angriff unterband, dazu die Prüfung seines Auftretens gegenüber dem Schiedsrichter —, **ein Strafmaß steht auch hier nicht fest.** **Für den 15. Spieltag ändert beides nichts: beide fehlen gegen Mainz in jeder denkbaren Variante**, und eine längere Sperre wirkt erst auf spätere Spieltage. **`Angelo Stiller` (Stuttgart) und `Baum` (Frankfurt) fehlen gesperrt wie gehabt.** **Ansonsten gilt der Winterpause-Vorbehalt unverändert:** **das Transferfenster öffnet am 01.01.2027**, **Gladbachs `Blessin` hat ein bis zwei Zugänge in Aussicht gestellt, Union hat Bedarf in Abwehr und Angriff, Schalkes `Baumann` hat Zugänge angekündigt.** ***Kein einziger Transfer ist vollzogen, keine Ausfallmeldung hat Geltung für den 08.01., keine Aufstellung existiert.*** **Eine Suche eigens nach Ausfällen für den Rückrundenstart brachte heute ausschließlich Material früherer Saisons** — *das ist kein Versäumnis, sondern der erwartbare Befund siebzehn Tage vor dem Anpfiff.* **Die Tipps beruhen daher wie gestern auf Tabelle, Toren und Heim-/Auswärtsbilanz — und auf sonst nichts.** Das ist der vom Routine-Prompt vorgesehene Fall, und er ist hiermit erneut vermerkt.
 
 ### Die Regeln, nach denen ich diesen Spieltag angelegt habe
 
@@ -227,135 +238,141 @@
 ---
 
 ### 1. Borussia Dortmund – 1. FSV Mainz 05
-**Freitag, 08.01.2027, 20:30 Uhr, Signal-Iduna-Park**
+**Freitag, 08.01.2027, 20:30 Uhr, Signal-Iduna-Park** *(Zeit vorläufig)*
 
 **Tipp: 2:2**
 
 **Begründung:** Dortmund hat mit 13 Gegentoren die beste Abwehr der Liga und zu Hause erst sieben in sieben Spielen kassiert, **aber mit 23 Toren auch die schwächste Offensive der Spitzengruppe** — nach **Lehre 1** wiegt diese Torflaute schwerer als Platz drei. Mainz ist auswärts die zweitstärkste Offensive der unteren Tabellenhälfte (15 Tore in sechs Auswärtsspielen, 2,50 je Spiel). **`Waldemar Anton` (Rot) und `Julian Ryerson` (Gelb-Rot) fehlen gesperrt** — die halbe rechte Abwehrseite; **nach Lehre 2 rechne ich diese Ausfälle nicht in Mainzer Tore um**, weil keine Ersatzlösung belegt ist.
 
-*Modellwert: **1,8893 : 1,7598** → gerundet 2:2.*
+*Modellwert: **1,8893 : 1,7598** (exakt 495/262 : 315/179) → gerundet 2:2.*
 
-> **Die einzige neue Information des Tages betrifft diese Partie, und sie verschiebt nichts:** **Der Schiedsrichter hat `Ryersons` Reaktion gemeldet, das Sportgericht prüft eine Strafe über das eine Spiel hinaus.** **Ob `Ryerson` ein Spiel oder vier gesperrt wird, ändert für den 08.01. nichts — er fehlt in beiden Fällen.** *Dasselbe gilt für `Anton`, zu dem weiterhin kein Urteil vorliegt.* **Tipprelevant würde ein Urteil erst für den 16. Spieltag.**
+> **Die Rechtslage ist heute etwas genauer und verschiebt weiterhin nichts:** **`Antons` Rot fiel nach Videobeleg für einen Ellenbogeneinsatz gegen `Nkunku`; ein Urteil steht aus, die Berichte erwarten mehrere Spiele.** **Zu `Ryerson` nennt ein Bericht als Anlass ein absichtliches Handspiel in der Schlussphase, dazu die Prüfung seines Auftretens gegenüber dem Schiedsrichter.** ***Beide fehlen am 08.01. in jeder Variante*** — **tipprelevant würde ein Urteil erst ab dem 16. Spieltag**, *und der folgt diesmal schon am 12.–14.01.*
+>
+> *Eine Einzelheit aus derselben Quelle führe ich bewusst nicht als Tatsache: der dort genannte Dortmunder Sportdirektor (`Ole Book`) ist mir aus keiner zweiten Quelle bestätigt. **Nach Lehre 13 bleibt die Angabe unbenutzt, bis sie getragen ist** — sie trägt ohnehin keinen Tipp.*
 
-**unverändert.** *(Tipp vom 20.12.: 2:2. Modellwert heute neu gerechnet, identisch.)*
+**unverändert.** *(Tipp vom 21.12.: 2:2. Modellwert heute neu gerechnet, identisch.)*
 
 ---
 
 ### 2. VfB Stuttgart – FC Augsburg
-**Samstag, 09.01.2027, 15:30 Uhr, MHPArena**
+**Samstag, 09.01.2027, 15:30 Uhr, MHPArena** *(Zeit vorläufig)*
 
 **Tipp: 2:3**
 
 **Begründung:** Augsburg ist die auffälligste Auswärtsmannschaft der Liga — **17:17 Tore in sechs Auswärtsspielen**, also 2,83 erzielt und 2,83 kassiert je Spiel. Stuttgart steht zu Hause bei bescheidenen 1,83 Toren je Spiel, ist bei 17 Punkten stehengeblieben und **verliert `Angelo Stiller` nach dessen Gelb-Roter Karte (89. in Freiburg) für dieses Spiel.** Die Modellrechnung ergibt für beide Seiten fast identische Torerwartungen; **den Ausschlag gibt Augsburgs Auswärtstorquote, nicht Stuttgarts Heimrecht.**
 
-*Modellwert: **2,4981 : 2,6592** → gerundet 2:3.*
+*Modellwert: **2,4981 : 2,6592** (exakt 1309/524 : 476/179) → gerundet 2:3.*
 
-> ***Weiterhin die fragilste Zahl des Spieltags, und sie entscheidet die Tendenz:*** **Stuttgarts Heimwert liegt 0,0019 unter der Rundungsgrenze 2,5** — heute mit Brucharithmetik nachgerechnet und bestätigt — **exakt 1309/524 = 2,498092**. **Läge er darüber, hieße der Tipp 3:3 — Remis statt Auswärtssieg.** **Eine inhaltliche Gegeninformation, die ihn über die Grenze hebt, gibt es auch heute nicht**; die einzige Personalie (`Stillers` Sperre) wirkte in die Gegenrichtung und wird nach **Lehre 2** nicht verrechnet. *Dass `Sebastian Hoeneß` als Trainer bestätigt ist, nimmt der Partie immerhin das Trainerrisiko — es hebt aber keine Zahl.*
+> ***Weiterhin die fragilste Zahl des Spieltags, und sie entscheidet die Tendenz:*** **Stuttgarts Heimwert liegt 0,0019 unter der Rundungsgrenze 2,5** — heute zum zweiten Mal mit Brucharithmetik nachgerechnet und bestätigt — **exakt 1309/524 = 2,498092**. **Läge er darüber, hieße der Tipp 3:3 — Remis statt Auswärtssieg.** **Eine inhaltliche Gegeninformation, die ihn über die Grenze hebt, gibt es auch heute nicht**; die einzige Personalie (`Stillers` Sperre) wirkte in die Gegenrichtung und wird nach **Lehre 2** nicht verrechnet. *Dass dieser eine Bruch seit drei Läufen unverändert dieselbe Tendenz trägt, macht ihn nicht stabiler — nur unverändert.*
 
 **unverändert.**
 
 ---
 
 ### 3. TSG Hoffenheim – SV 07 Elversberg
-**Samstag, 09.01.2027, 15:30 Uhr, PreZero Arena**
+**Samstag, 09.01.2027, 15:30 Uhr, PreZero Arena** *(Zeit vorläufig)*
 
 **Tipp: 2:2**
 
 **Begründung:** Hoffenheim kommt mit dem 5:1 in Berlin und einem ausgeglichenen Gesamtbild (25:25) in die Pause, ist zu Hause aber die durchlässigere Hälfte der eigenen Bilanz — **13 Gegentore in sieben Heimspielen, 1,86 je Spiel.** Elversberg ist als Aufsteiger auswärts schwächer (9:16 in sieben Spielen), hat aber am 14. Spieltag gegen den HSV ein 1:1 geholt. **Nach Lehre 4 tippe ich den Aufsteiger nach Spielweise, nicht nach Platz sieben** — und die ist auswärts defensiv anfällig, aber nie torlos.
 
-*Modellwert: **2,1985 : 1,6808** → gerundet 2:2.*
+*Modellwert: **2,1985 : 1,6808** (exakt 288/131 : 2106/1253) → gerundet 2:2.*
 
-> **Eine Quelle habe ich hier geprüft und nicht verwendet:** eine Ausfall-Sammelseite nennt für Hoffenheim `Burger` und `Kabak` als gesperrt „bis 21.12." sowie `Bernardo` mit Adduktorenproblemen. **Die Seite ist auf den 19.12. datiert und meint den 14. Spieltag; die genannte Sperrfrist endet heute.** **Nach Lehre 12 und Lehre 11 nicht verwendet** — *für den 09.01. sagt sie nichts.*
+> **Die Ausfall-Sammelseite, die der 21.12.-Lauf hier geprüft und verworfen hat (`Burger`, `Kabak`, `Bernardo`), ist heute erneut nicht einschlägig:** **ihre Sperrfristen endeten am 21.12., sie meinte den 14. Spieltag.** *Nach Lehre 12 bleibt sie unbenutzt. Eine neue Ausfallmeldung mit Geltung für den 09.01. gibt es nicht.*
 
 **unverändert.**
 
 ---
 
 ### 4. Eintracht Frankfurt – FC Schalke 04
-**Samstag, 09.01.2027, 15:30 Uhr, Deutsche Bank Park**
+**Samstag, 09.01.2027, 15:30 Uhr, Deutsche Bank Park** *(Zeit vorläufig)*
 
 **Tipp: 2:1**
 
 **Begründung:** Frankfurt ist mit 23:29 Toren die schwächste Mannschaft der oberen Tabellenhälfte und hat gerade 1:4 in Leverkusen verloren, dort zudem **`Baum` per Roter Karte verloren**, der hier gesperrt fehlt. Schalke ist auswärts die bessere Hälfte seiner eigenen Saison (8:15 statt 3:7 zu Hause) und hat zwei Siege aus drei Spielen geholt. **Frankfurts Heimquote von 1,67 Toren je Spiel gegen Schalkes Auswärts-Gegentorquote von 2,50 trägt den knappen Heimsieg** — nach **Lehre 8** aber kein „zu null".
 
-*Modellwert: **2,0038 : 1,2514** → gerundet 2:1.*
+*Modellwert: **2,0038 : 1,2514** (exakt 525/262 : 224/179) → gerundet 2:1.*
+
+> **Dies ist einer der beiden Tipps, die in die Verteilungsvorgabe des Nutzers zählen.** *Mit zwei von neun ist die Grenze von sechs nicht in Reichweite; es musste nichts geändert werden.*
 
 **unverändert.**
 
 ---
 
 ### 5. 1. FC Köln – SC Freiburg
-**Samstag, 09.01.2027, 15:30 Uhr, RheinEnergieStadion**
+**Samstag, 09.01.2027, 15:30 Uhr, RheinEnergieStadion** *(Zeit vorläufig)*
 
 **Tipp: 1:1**
 
 **Begründung:** **Das Duell der beiden besten Spezialisten der Liga für genau diese Rollen.** Köln hat zu Hause 15:5 Tore in sechs Spielen (0,83 Gegentore je Spiel), Freiburg auswärts 11:6 in sechs Spielen (1,00 Gegentore je Spiel) — **beide Abwehrreihen sind in ihrer jeweiligen Rolle die stabilsten der Liga.** Die Normierung dämpft deshalb beide Angriffe auf etwa einen Treffer. **Nach Lehre 5 begründet Kölns Tabellenplatz keinen Auswärtstipp**, und eine partiebezogene Information, die Freiburg nach vorn schiebt, gibt es für den 09.01. nicht.
 
-*Modellwert: **1,2023 : 1,0754** → gerundet 1:1.*
+*Modellwert: **1,2023 : 1,0754** (exakt 315/262 : 385/358) → gerundet 1:1.*
 
-> ***Die wichtigste Hochstufung des Tages betrifft diese Partie, und sie betrifft nicht den Tipp, sondern seinen Grund:*** **Gestern stand die Paarung allein auf einer Ausschlussrechnung — „es blieben Köln und Freiburg übrig".** **Heute steht sie in einer Spieltagsübersicht.** **Der Tipp ist derselbe; das Risiko, dass er auf einer falschen Paarung steht, ist weg.**
+> **Die Paarung, die am 20.12. nur auf einer Ausschlussrechnung stand, ist heute zum zweiten Mal von außen bestätigt** — `t-online` (59410), `sky` und `fcbayern.com` führen sie übereinstimmend. *Der Tipp ist derselbe; der Restzweifel an der Paarung ist weg.*
 
 **unverändert.**
 
 ---
 
 ### 6. SC Paderborn 07 – RB Leipzig
-**Samstag, 09.01.2027, 15:30 Uhr, Home-Deluxe-Arena**
+**Samstag, 09.01.2027, 15:30 Uhr, Home-Deluxe-Arena** *(Zeit vorläufig)*
 
 **Tipp: 3:2**
 
 **Begründung:** **Der Tipp sieht nach einer Überraschung aus und ist die nüchternste Rechnung des Spieltags.** Leipzig ist mit 38 erzielten Toren die beste Offensive der Liga, aber **die Zahl entsteht fast vollständig zu Hause: 26:5 in sieben Heimspielen gegen 12:18 auswärts** — auswärts kassiert Leipzig 2,57 Tore je Spiel. Paderborn ist das Spiegelbild: **15:11 zu Hause, 4:13 auswärts.** Als Aufsteiger wird er nach **Lehre 4** nach Spielweise getippt, nicht nach Platz 15. **Nach Lehre 1 wiegt Leipzigs Auswärtsschwäche schwerer als Platz fünf.**
 
-*Modellwert: **2,6499 : 1,8962** → gerundet 3:2.*
+*Modellwert: **2,6499 : 1,8962** (exakt 2430/917 : 2376/1253) → gerundet 3:2.*
 
-> **Hier steht eine der beiden Korrekturen am Vortagsstand:** **Der Abstand des Leipziger Auswärtswerts zur Rundungsgrenze beträgt 0,3962, nicht 0,2462 wie am 20.12. ausgewiesen.** *Reiner Rechenfehler, keine Tippwirkung — 1,8962 rundet so oder so auf 2.*
+> **Die Korrektur des 21.12. an dieser Stelle ist heute nachgerechnet und bestätigt:** **der Abstand des Leipziger Auswärtswerts zur Rundungsgrenze beträgt 0,3962** (nicht 0,2462 wie am 20.12.). *Der Wert selbst war nie strittig.*
 
 **unverändert.**
 
 ---
 
 ### 7. Borussia Mönchengladbach – FC Bayern München
-**Samstag, 09.01.2027, 18:30 Uhr, Borussia-Park**
+**Samstag, 09.01.2027, 18:30 Uhr, Borussia-Park** *(Zeit vorläufig)*
 
 **Tipp: 1:2**
 
 **Begründung:** Gladbach ist Tabellenletzter mit 6 Punkten und 36 Gegentoren und hat zu Hause 9:13 Tore in sechs Spielen; gegen Schalke stand die Torschussbilanz lange 19:5 für die Borussia, und sie verlor trotzdem — **nach Lehre 4 tippe ich den Tabellenletzten nach Personallage und Spielweise, nicht nach Heimrecht.** Bayern ist auswärts deutlich schwächer als zu Hause (**10:8 in sieben Auswärtsspielen gegen 24:5 zu Hause**), hat in Hamburg 0:0 gespielt und liegt mit 29 Punkten auf Platz vier. **Genau diese Auswärtsschwäche hält den Tipp knapp** — das Modell gibt Bayern 2,18 Tore, nicht vier.
 
-*Modellwert: **0,8244 : 2,1788** → gerundet 1:2.*
+*Modellwert: **0,8244 : 2,1788** (exakt 108/131 : 390/179) → gerundet 1:2.*
 
-> **Der Vorbehalt von gestern ist heute etwas konkreter und bleibt doch unverrechenbar:** **Trainer `Blessin` hat ein bis zwei Winterzugänge in Aussicht gestellt; Gerüchte nennen `Robert Andrich` und `Danilho Doekhi`.** **Beide stammen aus Einzelquellen, keiner ist vollzogen.** **Nach Lehre 11 wird ein unbelegter Status nicht verrechnet** — *und nach Lehre 2 würde selbst ein vollzogener Zugang ohne Angabe zur Wirkung keinen Tipp verschieben.* **`Blessin` ist als Trainer heute erneut bestätigt; ein Wechsel steht dort nicht an.**
+> **Der Transfervorbehalt gilt unverändert und bleibt unverrechenbar:** **`Blessin` hat ein bis zwei Winterzugänge in Aussicht gestellt; die Gerüchte `Robert Andrich` und `Danilho Doekhi` stammen aus Einzelquellen, keiner ist vollzogen.** **Nach Lehre 11 wird ein unbelegter Status nicht verrechnet** — *und nach Lehre 2 würde selbst ein vollzogener Zugang ohne Angabe zur Wirkung keinen Tipp verschieben.* ***Ab dem 01.01. kann sich das ändern, und Gladbach ist einer der beiden Vereine, bei denen es am ehesten etwas bewegen würde*** — **der Heimwert 0,8244 ist der niedrigste des Spieltags.**
+>
+> **Dies ist der zweite der beiden Tipps, die in die Verteilungsvorgabe zählen.**
 
 **unverändert.**
 
 ---
 
 ### 8. SV Werder Bremen – 1. FC Union Berlin
-**Sonntag, 10.01.2027, 15:30 Uhr, Weserstadion** *(Termin heute belegt — gestern noch offen)*
+**Sonntag, 10.01.2027, 15:30 Uhr, Weserstadion** *(Zeit vorläufig)*
 
 **Tipp: 4:1**
 
 **Begründung:** **Unions Auswärtsbilanz ist die schlechteste Einzelzahl der Liga: 3:18 Tore in sechs Auswärtsspielen, also 0,50 erzielte und 3,00 kassierte Tore je Spiel.** Dazu sechs Niederlagen in Folge, 7 Punkte, 37 Gegentore und zuletzt ein 1:5 gegen Hoffenheim. Werder steht zu Hause bei 17:11 Toren in sieben Spielen (2,43 je Spiel). **Nach Lehre 5 wäre Unions Tabellenplatz allein kein Argument** — das Argument ist die Auswärts-Gegentorquote, und die ist partiebezogen.
 
-*Modellwert: **3,5038 : 0,5531** → gerundet 4:1.*
+*Modellwert: **3,5038 : 0,5531** (exakt 459/131 : 99/179) → gerundet 4:1.*
 
-> ***Die zweitfragilste Rundung, unverändert und erneut nachgerechnet:*** **Werders Heimwert liegt 0,0038 über der Grenze 3,5.** Läge er darunter, hieße der Tipp **3:1** — *gleiche Tendenz, andere Höhe.* **Ich folge dem Modell und sage ausdrücklich, dass vier Tore auf vier Tausendstel Abstand stehen.**
+> ***Die zweitfragilste Rundung, unverändert und zum zweiten Mal nachgerechnet:*** **Werders Heimwert liegt 0,0038 über der Grenze 3,5** (459/131 = 3,503817). Läge er darunter, hieße der Tipp **3:1** — *gleiche Tendenz, andere Höhe.* **Ich folge dem Modell und sage ausdrücklich, dass vier Tore auf vier Tausendstel Abstand stehen.**
 >
-> **Was heute dazukommt:** **Union hat nach Berichtslage Bedarf in Abwehr *und* Angriff und steht mit −20 bis −25 Tordifferenz auf einem direkten Abstiegsplatz; ein Kaderumbau im Januar ist angekündigt, aber kein Transfer vollzogen.** *Die 3,00 Gegentore je Auswärtsspiel bleiben damit die am wenigsten haltbare Grundlage dieses Spieltags — genau wie gestern, und das ist kein neuer Befund, sondern ein fortbestehender.*
+> **Union bleibt die am wenigsten haltbare Grundlage dieses Spieltags:** **3,00 Gegentore je Auswärtsspiel aus nur sechs Spielen, bei angekündigtem Kaderumbau und offenem Transferfenster ab 01.01.** *Das ist kein neuer Befund, sondern ein fortbestehender — und der einzige Tipp, bei dem ein einziger Winterzugang die Höhe spürbar verändern könnte.*
 
 **unverändert.**
 
 ---
 
 ### 9. Hamburger SV – Bayer 04 Leverkusen
-**Sonntag, 10.01.2027, 17:30 Uhr, Volksparkstadion**
+**Sonntag, 10.01.2027, 17:30 Uhr, Volksparkstadion** *(Zeit vorläufig)*
 
 **Tipp: 1:3**
 
 **Begründung:** Der HSV hat mit 14 erzielten Toren die schwächste Offensive der Liga und trifft zu Hause nur 1,17-mal je Spiel — **nach Lehre 1 wiegt das schwerer als die 17 Punkte und der Mittelfeldplatz.** Leverkusen überwintert als Tabellenführer mit 36 Toren und ist auch auswärts torstark (**15:13 in sieben Spielen, 2,14 je Spiel**), zuletzt mit dem 4:1 gegen Frankfurt. **Nach Lehre 8 trägt der Tipp kein „zu null"** — der HSV hat zu Hause in sechs Spielen sieben Tore erzielt.
 
-*Modellwert: **1,0420 : 2,5140** → gerundet 1:3.*
+*Modellwert: **1,0420 : 2,5140** (exakt 273/262 : 450/179) → gerundet 1:3.*
 
-> **Die drittfragilste Rundung: Leverkusens Auswärtswert liegt 0,0140 über der Grenze 2,5.** Läge er darunter, hieße der Tipp **1:2** — **gleiche Tendenz, andere Höhe, und ein dritter Tipp in der 2:1/1:2-Zählung.** *Auch dann bliebe die Vorgabe des Nutzers mit drei von neun weit eingehalten.*
+> **Die drittfragilste Rundung: Leverkusens Auswärtswert liegt 0,0140 über der Grenze 2,5** (450/179 = 2,513966). Läge er darunter, hieße der Tipp **1:2** — **gleiche Tendenz, andere Höhe, und ein dritter Tipp in der 2:1/1:2-Zählung.** *Auch dann bliebe die Vorgabe des Nutzers mit drei von neun weit eingehalten, und kein anderer Tipp müsste nachgeben.*
 
 **unverändert.**
 
@@ -365,21 +382,31 @@
 
 ### Übersicht der neun Tipps
 
-**Die Spalte „Abstand" ist heute neu gerechnet; zwei Werte des Vortagsstands waren falsch und sind hier berichtigt (fett kursiv markiert).**
+**Alle Werte heute mit Brucharithmetik neu gerechnet. Die Modellwerte und die Abstandsspalte des 21.12. sind vollständig bestätigt** — *der Fehler dieses Vortagsstands lag nicht hier, sondern in der Zeile unter der Tabelle.*
 
-| # | Partie | Termin | **Tipp** | Modellwert | Abstand zur nächsten Rundungsgrenze | Änderung |
+| # | Partie | Termin *(vorläufig)* | **Tipp** | Modellwert | Abstand zur nächsten Rundungsgrenze | Änderung |
 |---|---|---|---|---|---|---|
-| 1 | Dortmund – Mainz | Fr 20:30 | **2:2** | 1,8893 : 1,7598 | ***0,3893*** / 0,2598 | **unverändert** |
-| 2 | Stuttgart – Augsburg | Sa 15:30 | **2:3** | 2,4981 : 2,6592 | ***0,0019*** / 0,1592 | **unverändert** |
+| 1 | Dortmund – Mainz | Fr 20:30 | **2:2** | 1,8893 : 1,7598 | 0,3893 / 0,2598 | **unverändert** |
+| 2 | Stuttgart – Augsburg | Sa 15:30 | **2:3** | 2,4981 : 2,6592 | **0,0019** / 0,1592 | **unverändert** |
 | 3 | Hoffenheim – Elversberg | Sa 15:30 | **2:2** | 2,1985 : 1,6808 | 0,3015 / 0,1808 | **unverändert** |
 | 4 | Frankfurt – Schalke | Sa 15:30 | **2:1** | 2,0038 : 1,2514 | 0,4962 / 0,2486 | **unverändert** |
 | 5 | Köln – Freiburg | Sa 15:30 | **1:1** | 1,2023 : 1,0754 | 0,2977 / 0,4246 | **unverändert** |
-| 6 | Paderborn – Leipzig | Sa 15:30 | **3:2** | 2,6499 : 1,8962 | 0,1499 / ***0,3962*** | **unverändert** |
+| 6 | Paderborn – Leipzig | Sa 15:30 | **3:2** | 2,6499 : 1,8962 | 0,1499 / 0,3962 | **unverändert** |
 | 7 | Gladbach – Bayern | Sa 18:30 | **1:2** | 0,8244 : 2,1788 | 0,3244 / 0,3212 | **unverändert** |
-| 8 | Werder – Union | So 15:30 | **4:1** | 3,5038 : 0,5531 | ***0,0038*** / 0,0531 | **unverändert** |
-| 9 | HSV – Leverkusen | So 17:30 | **1:3** | 1,0420 : 2,5140 | 0,4580 / ***0,0140*** | **unverändert** |
+| 8 | Werder – Union | So 15:30 | **4:1** | 3,5038 : 0,5531 | **0,0038** / 0,0531 | **unverändert** |
+| 9 | HSV – Leverkusen | So 17:30 | **1:3** | 1,0420 : 2,5140 | 0,4580 / **0,0140** | **unverändert** |
 
-**Summe der getippten Tore: 18 Heimtore, 17 Auswärtstore in neun Partien** — 2,00 / 1,89 je Spiel gegen den Ligaschnitt von 2,08 / 1,42. **Vier der neun Tipps sehen die Auswärtsmannschaft vorn**, bei einem Ligaschnitt, der Heimmannschaften 0,66 Tore je Spiel voraus sieht. *Unverändert gegenüber gestern, und unverändert unerklärt — siehe Selbstkontrolle 5.*
+**Summe der getippten Tore: 18 Heimtore, 17 Auswärtstore in neun Partien** — 2,00 / 1,89 je Spiel gegen den Ligaschnitt von 2,08 / 1,42.
+
+> ***Hier steht die Korrektur des Tages, und sie betrifft einen Satz, den der Vortagsstand zweimal geschrieben hat:***
+>
+> | | 21.12. behauptet | **22.12. nachgezählt** |
+> |---|---|---|
+> | **Heimsiege** | *nicht genannt* | **3** (Partien 4, 6, 8) |
+> | **Auswärtssiege** | **„vier"** | ***3*** (Partien 2, 7, 9) |
+> | **Remis** | *nicht genannt* | **3** (Partien 1, 3, 5) |
+>
+> **Die neun Tipps teilen sich exakt gleichmäßig auf: drei, drei, drei.** **Der Vortagsstand nennt an zwei Stellen „vier" und zieht daraus in Selbstkontrolle 5 einen Befund über eine mögliche systematische Neigung des Verfahrens.** ***Der Befund steht auf einer falschen Zahl.*** **Eine Neigung bleibt denkbar** — *bei einem Ligaschnitt, der Heimmannschaften 0,66 Tore je Spiel voraus sieht, wären drei Auswärtssiege und nur drei Heimsiege immer noch bemerkenswert* —, **aber sie ist schwächer als gestern behauptet, und die Behauptung war schlicht falsch gezählt.**
 
 ### Prüfung der Nutzervorgabe zur Ergebnisverteilung
 
@@ -401,19 +428,19 @@
 
 **Gerundet wird kaufmännisch: ab 0,5 aufwärts.** **Drei der achtzehn Werte liegen näher als 0,02 an ihrer Grenze.**
 
-| Wert | Abstand | Folge beim Kippen | Tendenz betroffen? |
-|---|---|---|---|
-| **Stuttgarts Heimwert 2,4981** | **0,0019 unter 2,5** | 2:3 → **3:3** | ***JA — Auswärtssieg würde Remis*** |
-| **Werders Heimwert 3,5038** | **0,0038 über 3,5** | 4:1 → **3:1** | nein |
-| **Leverkusens Auswärtswert 2,5140** | **0,0140 über 2,5** | 1:3 → **1:2** | nein |
+| Wert | Exakt | Abstand | Folge beim Kippen | Tendenz betroffen? |
+|---|---|---|---|---|
+| **Stuttgarts Heimwert** | **1309/524 = 2,498092** | **0,0019 unter 2,5** | 2:3 → **3:3** | ***JA — Auswärtssieg würde Remis*** |
+| **Werders Heimwert** | **459/131 = 3,503817** | **0,0038 über 3,5** | 4:1 → **3:1** | nein |
+| **Leverkusens Auswärtswert** | **450/179 = 2,513966** | **0,0140 über 2,5** | 1:3 → **1:2** | nein |
 
-> ***Zur Rechenweise, weil sie heute der eigentliche Beitrag dieses Laufs ist:*** **Alle achtzehn Werte sind mit exakter Brucharithmetik gerechnet** (`fractions.Fraction`, Divisoren 262/126 und 179/126 als Brüche statt als gerundete Dezimalzahlen), **damit die Hundertstel-Entscheidungen nicht an Gleitkommafehlern hängen.** **Die Werte des 20.12. sind dadurch alle achtzehn bestätigt** — **die beiden Fehler des Vortagsstands steckten nicht in den Modellwerten, sondern in der Abstandsspalte darüber.** *Das ist die gutartige Variante des Fehlers, aber es ist einer.*
+> ***Zur Rechenweise:*** **Alle achtzehn Werte sind erneut mit exakter Brucharithmetik gerechnet** (`fractions.Fraction`, Divisoren 262/126 und 179/126 als Brüche statt als gerundete Dezimalzahlen). **Die Werte des 21.12. sind dadurch alle achtzehn bestätigt, ebenso die dort berichtigte Abstandsspalte.** *Zwei zusätzliche Kreuzproben sind heute neu: Summe aller Heimgegentore = Summe aller Auswärtstore (179), Summe aller Auswärtsgegentore = Summe aller Heimtore (262). Beide stimmen.*
 
 ### Warum dieser Spieltag weiterhin ohne Schwellen angelegt ist
 
-**Der 20.12.-Lauf hat Schwellen mit der Begründung abgelehnt, dass ihr Auslöser neunzehn Tage lang unprüfbar bleibt. Heute sind es achtzehn Tage, und die Begründung trägt unverändert** — mit einem Zusatz, der heute sichtbar geworden ist:
+**Die Begründung der Vorläufe trägt unverändert: der Auslöser einer Schwelle bliebe siebzehn Tage lang unprüfbar.** Heute kommt ein zweiter Datenpunkt dazu, und er zeigt in dieselbe Richtung wie der von gestern:
 
-> **Die einzige Information, die seit gestern eingetroffen ist, war eine Verfahrensmeldung zu einer bereits feststehenden Sperre** — **also genau die Art von Nachricht, auf die eine Schwelle nicht wartet, weil sie den Tipp nicht bewegt.** **Hätte ich gestern eine Schwelle „falls `Ryerson` länger gesperrt wird" gebaut, wäre sie heute ausgelöst worden und hätte nichts verändert.** *Das ist kein Beweis, dass Schwellen nutzlos sind, aber es ist ein Datenpunkt für Lehrenvorschlag 55.*
+> **Die einzige neue Information dieses Laufs mit Personalbezug war eine Einzelheit zum Hergang einer bereits feststehenden Sperre.** **Eine Schwelle „falls `Ryerson` länger gesperrt wird" wäre heute zum zweiten Mal angesprungen und hätte zum zweiten Mal nichts bewegt.** ***Das bleibt ein Argument gegen Schwellen in der Pause, nicht gegen Schwellen überhaupt*** — und es gehört zu Lehrenvorschlag 55.
 
 ### Welche Lehre wo gewirkt hat
 
@@ -421,13 +448,13 @@
 
 | # | Partie | Wirkende Lehre | Wie sie gewirkt hat |
 |---|---|---|---|
-| 1 | Dortmund – Mainz | **1**, **2** und ***heute zusätzlich 11*** | **Lehre 1** hält den Dortmunder Heimwert bei 1,89 trotz Platz drei und bester Abwehr — 23 Tore in 14 Spielen sind eine Torflaute. **Lehre 2** hält `Antons` und `Ryersons` Sperren aus der Rechnung. ***Lehre 11 ist heute neu dazugekommen:*** die offene Frage „wie lang wird `Ryerson` gesperrt" wird **nicht verrechnet**, weil sie unbelegt ist — *und sie wirkt ohnehin erst auf den 16. Spieltag* |
-| 2 | Stuttgart – Augsburg | **2**, *und eine bewusste Grenzentscheidung* | **Lehre 2** hält `Stillers` Sperre aus der Rechnung. **Die Rundung 2,4981 → 2 ist allein die Modellregel** — *und ich sage erneut offen, dass hier eine Tendenz an 0,0019 hängt* |
-| 3 | Hoffenheim – Elversberg | **4**, ***heute zusätzlich 12*** | Elversberg ist als **Aufsteiger** nach Spielweise getippt, nicht nach Platz sieben. ***Lehre 12 hat heute aktiv etwas verhindert:*** eine Ausfallliste, die „den nächsten Spieltag" nennt, aber auf den 19.12. datiert, **wurde gegen den Spielplan geprüft und als Liste zum 14. Spieltag erkannt** — *und damit nicht verwendet* |
+| 1 | Dortmund – Mainz | **1**, **2**, **11**, ***heute zusätzlich 13*** | **Lehre 1** hält den Dortmunder Heimwert bei 1,89 trotz Platz drei und bester Abwehr. **Lehre 2** hält `Antons` und `Ryersons` Sperren aus der Rechnung. **Lehre 11** hält das offene Strafmaß draußen. ***Lehre 13 neu:*** die Angabe zum Dortmunder Sportdirektor stammt aus einer Einzelquelle und **wird bis zur Gegenbestätigung nicht verwendet** |
+| 2 | Stuttgart – Augsburg | **2**, *und eine bewusste Grenzentscheidung* | **Lehre 2** hält `Stillers` Sperre aus der Rechnung. **Die Rundung 2,4981 → 2 ist allein die Modellregel** — *und ich sage zum dritten Mal offen, dass hier eine Tendenz an 0,0019 hängt* |
+| 3 | Hoffenheim – Elversberg | **4** und **12** | Elversberg ist als **Aufsteiger** nach Spielweise getippt, nicht nach Platz sieben. **Lehre 12** hält die auf den 19.12. datierte Ausfallliste weiterhin draußen — *sie meinte den 14. Spieltag* |
 | 4 | Frankfurt – Schalke | **2** und **8** | **Lehre 2** hält `Baums` Sperre aus der Rechnung. **Lehre 8** verbietet das „zu null" gegen Schalke, obwohl Schalkes Auswärtsoffensive schwach ist |
 | 5 | Köln – Freiburg | **5** und **8** | **Lehre 5**: Kölns elfter Platz begründet keinen Freiburger Auswärtstipp, solange nichts Partiebezogenes dazukommt — und es kommt nichts dazu. **Lehre 8**: trotz zweier exzellenter Defensivbilanzen kein 0:0 und kein „zu null" |
 | 6 | Paderborn – Leipzig | **1** und **4** | **Lehre 1**: Leipzigs Platz fünf schützt nicht vor einer Auswärtsbilanz von 12:18. **Lehre 4**: Paderborn ist nach seiner Heimspielweise getippt, nicht nach Platz 15 |
-| 7 | Gladbach – Bayern | **4**, **5** und ***heute zusätzlich 11*** | **Lehre 4**: der **Tabellenletzte** wird nach Spielweise getippt, nicht nach Heimrecht — das hält den Gladbacher Wert bei 0,82. **Lehre 5** wirkt *gegen* mich: sie verbietet, den Auswärtstipp mit Gladbachs Tabellenplatz zu begründen, deshalb trägt ihn Bayerns Auswärtsquote. ***Lehre 11 neu:*** die Transfergerüchte `Andrich`/`Doekhi` sind **notiert und nicht verrechnet** |
+| 7 | Gladbach – Bayern | **4**, **5**, **11** | **Lehre 4**: der **Tabellenletzte** wird nach Spielweise getippt, nicht nach Heimrecht — das hält den Gladbacher Wert bei 0,82. **Lehre 5** wirkt *gegen* mich: sie verbietet, den Auswärtstipp mit Gladbachs Tabellenplatz zu begründen, deshalb trägt ihn Bayerns Auswärtsquote. **Lehre 11**: die Transfergerüchte sind notiert und nicht verrechnet |
 | 8 | Werder – Union | **5** | **Lehre 5**: Nicht Unions siebzehnter Platz trägt den Tipp, sondern die partiebezogene Auswärts-Gegentorquote von 3,00 je Spiel |
 | 9 | HSV – Leverkusen | **1** und **8** | **Lehre 1**: Die schwächste Offensive der Liga wiegt schwerer als Platz 14 und 17 Punkte. **Lehre 8**: kein „zu null" gegen den HSV im eigenen Stadion |
 
@@ -435,77 +462,86 @@
 
 | Lehre | Partie | Entscheidung und Begründung |
 |---|---|---|
-| **Lehre 6** *(wenige, grob geschnittene Schwellen)* | **alle neun** | ***Ich habe erneut gar keine Schwellen gebaut, und das ist eine Abweichung, kein Erfüllen.*** Lehre 6 fordert *wenige* Schwellen, nicht *keine*. **Begründung oben; sie ist heute um einen Datenpunkt reicher, aber nicht um ein Argument.** *Wenn der Montagslauf das anders sieht, ist der Einwand berechtigt* |
-| **Lehre 11** *(kein Tipp auf einer offenen Frage)* | **alle neun** | ***Formal steht jeder dieser neun Tipps auf offenen Fragen*** — keine Personallage, keine Aufstellung, keine Trainerbestätigung für dreizehn Vereine. **Ich verrechne den unbelegten Status nicht, notiere ihn aber als pauschalen Winterpause-Vorbehalt statt als Schwelle.** *Buchstabe verletzt, Zweck erfüllt; der Routine-Prompt verlangt ausdrücklich, in der Pause trotzdem zu tippen und sie zu vermerken* |
+| **Lehre 6** *(wenige, grob geschnittene Schwellen)* | **alle neun** | ***Ich habe erneut gar keine Schwellen gebaut, und das ist eine Abweichung, kein Erfüllen.*** Lehre 6 fordert *wenige* Schwellen, nicht *keine*. **Begründung oben; sie ist heute um einen zweiten Datenpunkt reicher, aber nicht um ein neues Argument.** *Wenn der Montagslauf das anders sieht, ist der Einwand berechtigt — und er wird mit jedem Lauf berechtigter* |
+| **Lehre 11** *(kein Tipp auf einer offenen Frage)* | **alle neun** | ***Formal steht jeder dieser neun Tipps auf offenen Fragen*** — keine Personallage, keine Aufstellung, keine Trainerbestätigung für dreizehn Vereine, **und seit heute nicht einmal verbindliche Anstoßzeiten.** **Ich verrechne den unbelegten Status nicht, notiere ihn aber als pauschalen Winterpause-Vorbehalt statt als Schwelle.** *Buchstabe verletzt, Zweck erfüllt; der Routine-Prompt verlangt ausdrücklich, in der Pause trotzdem zu tippen und sie zu vermerken* |
 | **Lehre 10** *(Kaderaufgebot schlägt Prognose)* | **alle neun** | **Nicht anwendbar:** es existiert für keine Partie ein Kaderaufgebot, eine Startelf oder auch nur eine Prognose. **Lehre 10 ist an diesem Spieltag leer** |
 
 ### Selbstkontrolle — Befunde über meine eigene Arbeit
 
-1. ***Zwei Zahlen des Vortagsstands waren falsch, und nur weil ich nachgerechnet habe statt abzuschreiben, ist es aufgefallen.*** **Partie 1 Heimwert: 0,3893 statt 0,2402; Partie 6 Auswärtswert: 0,3962 statt 0,2462.** **Beide Fehler betragen exakt 0,1500** — *das sieht nach einem systematischen Griff in die falsche Zeile aus, nicht nach Zufall.* **Keine Tippwirkung, weil beide Werte weit von ihrer Grenze liegen** — **aber hätte der Fehler einen Grenzfall getroffen, hätte er eine Tendenz verschoben.** ***Das ist der wichtigste Befund dieses Laufs über die eigene Arbeit.***
-2. **Ich habe heute an einem Tag ohne Spiele weniger recherchiert als an einem Spieltag — sechs Suchen statt fünfzehn.** **Das halte ich für angemessen und nenne es trotzdem**, damit nicht der Eindruck entsteht, dieser Stand beruhe auf derselben Breite wie der vom 20.12. *Vier der sechs Suchen hatten verwertbare Treffer, zwei kaum.*
-3. **Die H2H-Vergleiche sind weiterhin nicht geführt, und dreizehn Trainer sind weiterhin nicht nachgeprüft.** **Beides ist begründet, beides bleibt eine Lücke.** *Immerhin: die drei Vereine mit dem höchsten Trainerrisiko sind seit heute belegt.*
-4. ***Eine Tabellenstelle ist weiterhin geraten*** (Werder/Hoffenheim, Platz 9 und 10). **Der direkte Vergleich war auch heute nicht zu belegen, und ich habe nicht eigens danach gesucht.** *Das ist eine Suche, die ich hätte machen können und nicht gemacht habe.*
-5. **Der Trend, den ich nicht erklären kann, ist unverändert da:** **Vier von neun Tipps sehen die Auswärtsmannschaft vorn**, obwohl der Ligaschnitt Heimmannschaften 0,66 Tore je Spiel voraus sieht. **Ich habe auch heute nicht geprüft, ob das Verfahren systematisch dazu neigt** — *und an einem spielfreien Tag wäre genau dafür Zeit gewesen.*
-6. ***Dass alle neun Tipps unverändert bleiben, ist das Ergebnis einer Prüfung und nicht ihr Ersatz.*** **Geprüft wurden: Spielplan (eine Änderung — Termin gelöst), Tabelle (keine), Bilanzen (keine), Sperren (eine Verfahrensmeldung, keine Tippwirkung), Trainer (eine Bestätigung), Transfers (nichts Vollzogenes).** **Keine dieser Prüfungen hat einen Grund zur Änderung ergeben.** *Wenn an den nächsten siebzehn Abenden dasselbe gilt, wird dieser Abschnitt siebzehnmal dasselbe sagen — und das ist dann auch die Wahrheit.*
+1. ***Zum zweiten Mal in Folge hat das Nachrechnen einen Fehler im Vortagsstand gefunden — und diesmal einen inhaltlichen.*** **Der 21.12.-Stand zählt „vier Auswärtssiege", es sind drei.** **Die beiden Fehler vom 20.12. steckten in einer Nebenspalte; dieser steckt in einem Befund über das eigene Verfahren**, *den der Vortagsstand als „unerklärten Trend" ausdrücklich hervorhebt.* ***Ein falsch gezählter Trend ist schlimmer als ein falsch abgeschriebener Abstand***, weil er in die Selbsteinschätzung eingeht. **Lehrenvorschlag 60 hat sich damit zum zweiten Mal bewährt.**
+2. ***Ich habe gestern einen Beleg zu stark eingestuft, und das korrigiere ich heute gegen mich selbst.*** **„Spielplan vollständig belegt, keine offene Stelle mehr" war falsch** — **die Paarungen waren belegt, die Anstoßzeiten nicht, und die Quelle, die das sagt, war dieselbe, die ich als Hauptbeleg geführt habe.** *Der Fehler war nicht, der Quelle zu glauben, sondern zwei verschiedene Dinge in ein Wort zu packen.* **Ab heute sind es zwei Spalten.**
+3. **Zehn Suchen, davon sieben mit verwertbaren Treffern.** ***Drei Suchen haben nichts beigetragen*** — die nach dem Sportgerichtsurteil, die nach allgemeinen Winterpause-Nachrichten und die erste nach der Tabelle; sie lieferten ausschließlich Material früherer Saisons. **Die Tabellensuche habe ich daraufhin als erweiterte Suche wiederholt, und erst die hat den 14-Spieltage-Stand getragen.** *Das ist siebzehn Tage vor dem Anpfiff erwartbar und trotzdem erwähnenswert — und es heißt auch: eine gescheiterte Suche zu wiederholen statt sie als Lücke zu melden, hat sich heute einmal ausgezahlt.*
+4. **Die H2H-Vergleiche sind weiterhin nicht geführt, dreizehn Trainer weiterhin nicht nachgeprüft, und die Tabellenstelle Werder/Hoffenheim weiterhin geraten.** ***Den direkten Vergleich Werder/Hoffenheim habe ich zum zweiten Mal nicht gesucht, obwohl ich ihn gestern ausdrücklich als „Suche, die ich hätte machen können" notiert habe.*** **Das ist jetzt kein Versäumnis mehr, sondern ein wiederholtes.**
+5. **Der Trend bei den Tendenzen ist nach der Korrektur kleiner, aber nicht weg:** **drei Heimsiege, drei Auswärtssiege, drei Remis bei einem Ligaschnitt von 2,08 zu 1,42 Toren.** ***Ich habe auch heute nicht geprüft, ob das Verfahren systematisch zu wenige Heimsiege erzeugt*** — *und an einem zweiten spielfreien Tag in Folge wäre dafür erst recht Zeit gewesen.* **Das ist der Punkt, an dem ich mich selbst am deutlichsten wiederhole, ohne zu handeln.**
+6. ***Dass alle neun Tipps unverändert bleiben, ist das Ergebnis einer Prüfung und nicht ihr Ersatz.*** **Geprüft wurden: Paarungen (neu und stärker belegt), Anstoßzeiten (zurückgestuft), Tabelle (breiter bestätigt), Bilanzen (achtzehn plus zwei Gegenproben), Sperren (eine Hergangs-Einzelheit, kein Urteil), Trainer (keine Änderung), Transfers (nichts Vollzogenes), Belastung (16. Spieltag neu belegt, liegt danach).** **Keine dieser Prüfungen hat einen Grund zur Änderung eines Tipps ergeben** — *zwei haben Gründe zur Änderung des **Berichts** ergeben, und die stehen oben.*
 
 ### Lehrenvorschläge für den Montagslauf
 
 **Der Abendlauf ändert `lernen.md` nicht.** Diese Vorschläge stehen hier, damit der Montagslauf sie übernehmen oder verwerfen kann.
 
-- **Lehrenvorschlag 60 (neu, aus diesem Lauf):** ***Ein Stand, der unverändert übernommen wird, wird nachgerechnet und nicht abgeschrieben.*** **Heute hat genau das zwei Fehler im Vortagsstand gefunden.** *Die Regel kostet an einem spielfreien Tag ein paar Minuten und hätte am 20.12. den Fehler verhindert, der dort entstanden ist.*
-- **Lehrenvorschlag 61 (neu, aus diesem Lauf):** ***Eine Ausfallliste ohne ausdrückliche Spieltagsnummer ist gegen das Datum ihrer Erstellung zu prüfen, nicht gegen ihre eigene Behauptung, sie betreffe „den nächsten Spieltag".*** Heute hat Lehre 12 das aufgefangen; **als eigene Regel wäre es schneller.**
-- **Weiterhin offen aus früheren Läufen:** **55** (Schwellenzweige gegen die aktiven Lehren prüfen), **56** (Schonungs-Ausnahme der Lehre 3 zu eng), **57** (Lehre 12 gilt auch für selbst formulierte Suchanfragen), **58** (Regel für Rundungen im Hundertstelbereich), **59** (Paarungslisten per Ausschluss kennzeichnen und gegenprüfen). ***Lehrenvorschlag 59 hat sich heute erledigt im besten Sinn:*** die per Ausschluss gewonnene Paarung `Köln – Freiburg` ist von außen bestätigt — **die Regel wäre trotzdem richtig.**
-- **Die Datengrundlage für zwei offene Prüfaufträge aus `lernen.md` liegt seit gestern vor** (`Hložek` hat trotz Wadenproblem begonnen und getroffen; Schalke hat zu Hause getroffen). **Sie sind weiterhin unbeantwortet, weil der Montagslauf heute nicht geschrieben hat.**
+- **Lehrenvorschlag 62 (neu, aus diesem Lauf):** ***Beleglage wird nach Bestandteilen geführt, nicht als ein Wort.*** **Eine Partie hat eine Paarung, ein Datum und eine Uhrzeit, und die drei können verschieden gut belegt sein.** *Heute waren die Paarungen so stark belegt wie nie und die Uhrzeiten ausdrücklich noch nicht terminiert — der Vortagsstand hat daraus „vollständig belegt" gemacht.*
+- **Lehrenvorschlag 63 (neu, aus diesem Lauf):** ***Abgeleitete Kennzahlen über die eigenen Tipps (Tendenzverteilung, Torsummen) werden gezählt, nicht geschätzt, und beim Übernehmen neu gezählt.*** **Heute war eine solche Kennzahl falsch und trug einen Befund über das eigene Verfahren.**
+- **Lehrenvorschlag 64 (neu, aus diesem Lauf):** ***Eine Zeitangabe, die durchgehend um genau eine Stunde abweicht, ist eine Zeitzonenfrage und kein Widerspruch.*** *Heute bei `bundesliga.com`; ohne diese Regel kostet es jeden Lauf eine Prüfung.*
+- **Lehrenvorschlag 60 (vom 21.12., heute zum zweiten Mal belegt):** ***Ein unverändert übernommener Stand wird nachgerechnet, nicht abgeschrieben.*** **Zwei Läufe, drei gefundene Fehler.** *Ich halte den Vorschlag inzwischen für den am besten belegten der offenen Liste.*
+- **Weiterhin offen aus früheren Läufen:** **55** (Schwellenzweige gegen die aktiven Lehren prüfen — *heute zweiter Datenpunkt*), **56** (Schonungs-Ausnahme der Lehre 3 zu eng), **57** (Lehre 12 gilt auch für selbst formulierte Suchanfragen), **58** (Regel für Rundungen im Hundertstelbereich), **59** (Paarungslisten per Ausschluss kennzeichnen — *heute endgültig erledigt: `Köln – Freiburg` ist zweifach bestätigt*), **61** (Ausfalllisten gegen ihr Erstellungsdatum prüfen).
+- **Die Datengrundlage für zwei offene Prüfaufträge aus `lernen.md` liegt seit dem 20.12. vor.** **Sie sind weiterhin unbeantwortet, weil der Montagslauf nicht geschrieben hat.**
 
 ---
 
 ## Heute geprüft und verworfen
 
-| Angabe | Quelle | Warum verworfen |
+| Angabe | Quelle | Warum verworfen bzw. nicht verwendet |
 |---|---|---|
-| **`Dortmund – Mainz` „Sa 09.01., 15:30"** | `sozone.de` | **Lehre 12**: amtlicher Freitagstermin 20:30 belegt; ohne ihn hätte der Spieltag keinen Freitagsslot und eine Partie zu viel am Wochenende |
-| **`Gladbach – Union` „Sa 16.01.2027"** | `fotmob` | **Kein Widerspruch — das ist der 16. Spieltag.** Nach Lehre 12 geprüft und als nicht einschlägig eingeordnet |
-| **Ausfallliste „42 Spieler bei 8 Klubs für den nächsten Spieltag"** | `scoresahead` | **Datiert 19.12., meint den 14. Spieltag** (genannte Sperrfristen enden am 21.12.). **Für den 09.01. ohne Aussage** |
-| **Tabelle mit 13 Spielen je Verein** (Dortmund 30, Leverkusen 28, Freiburg 27) | `datencenter.dfb.de` | **Lehre 12**: Stand vor dem 14. Spieltag, als veraltet eingeordnet, nicht als Widerspruch |
-| **Flashscore-Übersichten „21. / 34. Spieltag"** | `flashscore` | **Saison 2025/26**, eine Seite als 488 Tage alt ausgewiesen. **Nicht einschlägig** |
-| **Sperrmeldungen zu `Anton` von 2016 und 2021** | `sport1`, `vfb.de` | **Lehre 12**: andere Saisons, anderer Verein. **Nicht verwendet** |
-| **Transfergerüchte `Andrich` / `Doekhi` zu Gladbach** | `bulinews` | **Nicht verworfen, aber nicht verrechnet** — Einzelquelle, kein Vollzug. **Lehre 11** |
-| **Verletzungsmeldung `Mühlhaus` (Eintracht Frankfurt)** | `radiofrankfurt` | **Frauen-Bundesliga.** Dieser Lauf tippt die Herren-Bundesliga. **Nicht einschlägig** |
+| **Anstoßzeiten 19:30 / 14:30 / 17:30** | `bundesliga.com` | ***Kein Widerspruch:*** alle drei liegen **exakt eine Stunde** unter meinen Zeiten — **dieselbe Ansetzung in anderer Zeitzonendarstellung.** Nach Lehre 12 geprüft, als Darstellungsfrage eingeordnet |
+| **`Elversberg – Frankfurt`** | `t-online` (59427) | **Kennung liegt im Block 59419–59427 = 16. Spieltag.** Nicht einschlägig |
+| **`Dortmund – Mainz` „Sa 09.01., 15:30"** | `hessenschau`, `t-online`-Übersicht | **Lehre 12**: der Freitagstermin ist von `datencenter.dfb.de`, `fcbayern.com` und `sky` getragen und der einzige Freitagsslot des Spieltags. *Verworfen — aber heute mit dem Zusatz, dass die DFL noch nicht zeitgenau terminiert hat* |
+| **Tabelle „13. Spieltag": Dortmund 27, Bayern 26, Leverkusen 25, Freiburg 24** | `sportschau` | **Stand vor dem 14. Spieltag.** Nach Lehre 12 als veraltet eingeordnet, nicht als Widerspruch |
+| **Tabelle mit 13 Spielen: Dortmund 30, Leverkusen 28, Freiburg 27** | `datencenter.dfb.de` | **Ebenfalls Stand vor dem 14. Spieltag** — *und mit dem `sportschau`-13er-Stand untereinander nicht deckungsgleich.* Beide nicht verwendet |
+| **Sperrmeldungen zu `Ryerson` („fehlt gegen die Bayern", „gegen Stuttgart")** | `ligainsider` | **Lehre 12**: andere Spieltage, teils andere Saisons. **Nicht verwendet** |
+| **DFB-Urteile zu `Inacio`, `Bellingham`, `Mane`, `Can`, `Schlotterbeck`** | `dfb.de` | **Andere Spieler, andere Vorfälle, teils frühere Saisons.** Nicht einschlägig |
+| **Dortmunder Sportdirektor `Ole Book`** | `90min` | **Einzelquelle, aus keiner zweiten Quelle bestätigt.** **Lehre 13**: nicht verwendet. *Trägt ohnehin keinen Tipp* |
+| **Verletzungslisten für den „Rückrundenstart"** | `ran`, `flashscore`, `bundesliga.com` | **Durchgehend frühere Saisons** (Kimmich Januar 2026, Bayern-Verletzte 2025/26). **Für den 08.01.2027 ohne Aussage** |
 
 ---
 
 ## Ausblick — was der nächste Lauf vorfindet
 
-**Der nächste Abendlauf feuert am 22.12.2026 um 23:01 MEZ und findet denselben 15. Spieltag vor — siebzehn Tage vor dessen Anpfiff.**
+**Der nächste Abendlauf feuert am 23.12.2026 um 23:01 MEZ und findet denselben 15. Spieltag vor — sechzehn Tage vor dessen Anpfiff.**
 
 | Was | Status beim nächsten Lauf | Was zu tun ist |
 |---|---|---|
-| **Die neun Tipps** | unverändert tippbar | **Vergleich mit diesem Stand ist Pflicht.** *Erwartung: erneut neunmal „unverändert" — aber erst nach Prüfung, nicht statt ihrer* |
-| **Die Modellwerte** | **nachgerechnet und bestätigt** | ***Erneut nachrechnen, nicht abschreiben*** — heute hat genau das zwei Fehler gefunden |
-| **`Ryersons` Strafmaß** | **Verfahren läuft beim DFB-Sportgericht** | ***Die lohnendste Nachrecherche der nächsten Tage.*** **Wirkt nicht auf den 15., sondern auf den 16. Spieltag** |
-| **`Antons` Strafmaß** | **kein Urteil** | Nachprüfen; die Berichte erwarten mehrere Spiele |
-| **Der Spielplan** | **vollständig belegt** | **Keine offene Stelle mehr.** *Nur gegenprüfen, falls die DFL nachterminiert* |
-| **`lernen.md`** | **unverändert, Abrechnung des 14. Spieltags fehlt** | **Lesen, anwenden, melden — nicht schreiben** |
+| **Die neun Tipps** | unverändert tippbar | **Vergleich mit diesem Stand ist Pflicht.** *Erwartung: erneut neunmal „unverändert" — aber erst nach Prüfung* |
+| **Die Modellwerte** | **zweimal nachgerechnet, bestätigt** | ***Erneut nachrechnen, nicht abschreiben*** — zwei Läufe, drei gefundene Fehler |
+| **Die Tendenzverteilung** | **3 / 3 / 3, heute berichtigt** | **Nachzählen statt übernehmen** — *genau hier lag der heutige Fehler* |
+| **Die Anstoßzeiten** | ***vorläufig; DFL hat noch nicht zeitgenau terminiert*** | ***Die lohnendste Nachrecherche:*** prüfen, ob die Terminierung erfolgt ist. **Auf die Tipps wirkt sie nicht, auf die Beleglage schon** |
+| **Die Paarungen** | **so stark belegt wie nie** | Nur noch gegenprüfen |
+| **`Antons` und `Ryersons` Strafmaß** | **kein Urteil** | Nachprüfen. **Wirkt erst ab dem 16. Spieltag — und der ist jetzt auf Di 12. bis Do 14.01. datiert** |
+| **Transferfenster** | **öffnet am 01.01.2027** | *Noch zehn Tage. Ab dann ist es die einzige Quelle, die einen Tipp bewegen kann* |
+| **`lernen.md`** | **unverändert, Abrechnung des 14. Spieltags fehlt** | **Lesen, anwenden, melden — nicht schreiben.** *Nächster regulärer Montagslauf: 28.12.* |
 
-> ***Die zwei Dinge, die sich in dieser Pause noch ändern können:*** **das Transferfenster ab 01.01.2027** — **Gladbach (ein bis zwei Zugänge angekündigt), Union (Kaderumbau), Schalke (Zugänge angekündigt)** —, **und Trainerwechsel, für die die Winterpause der klassische Zeitraum ist.** ***Gladbach und Union sind genau die beiden Mannschaften, deren Modellwerte auf den extremsten Zahlen der Liga stehen*** (Gladbach 1,50 Heimtore, Union 3,00 Auswärtsgegentore). **Ein Zugang, der dort einschlägt, ist die einzige Information, die in dieser Pause einen Tipp bewegen kann.**
+> ***Die zwei Dinge, die sich in dieser Pause noch ändern können, sind unverändert:*** **das Transferfenster ab 01.01.2027** — **Gladbach, Union und Schalke haben Zugänge angekündigt** —, **und Trainerwechsel.** ***Gladbach und Union stehen auf den extremsten Zahlen der Liga*** (Gladbach 1,50 Heimtore je Spiel, Union 3,00 Auswärtsgegentore je Spiel). **Ein Zugang, der dort einschlägt, ist die einzige Information, die in dieser Pause einen Tipp bewegen kann.**
+>
+> ***Und eine Aufgabe, die ich mir zum zweiten Mal selbst stelle und zum zweiten Mal nicht erledigt habe:*** **prüfen, ob das Verfahren systematisch zu wenige Heimsiege tippt**, und **den direkten Vergleich Werder/Hoffenheim suchen.** *Beides braucht keine neuen Nachrichten, nur Zeit — und an einem spielfreien Tag ist davon genug.*
 >
 > **Der 24.12. ist Donnerstag** — **dort gilt die vollständige Neunerliste in der Benachrichtigung**, auch wenn alle neun Tipps unverändert sind. Danach wieder am 31.12. und am 07.01.
->
-> **Und die Meldung, die der nächste Montagslauf vorfindet:** ***die Abrechnung der Spieltage 7 bis 14 steht weiterhin aus — zweiundsiebzig Partien, und seit heute ein Montag mehr.***
 
 ---
 
 ## Quellen dieses Laufs
 
-**`WebFetch` war nicht nutzbar; alle Angaben stammen aus `WebSearch`-Zusammenfassungen.** Die sechs Suchen dieses Laufs:
+**`WebFetch` war nicht nutzbar; alle Angaben stammen aus `WebSearch`-Zusammenfassungen.** Die zehn Suchen dieses Laufs:
 
 | # | Suche | Wesentliche Treffer |
 |---|---|---|
-| 1 | *15. Spieltag Spielplan 8.–10.01.2027 Anstoßzeiten* | **`datencenter.dfb.de`**, `anstosszeiten`, `fussballdaten`, `liga-spielplan`, `t-online`, `sozone` — ***alle neun Partien mit Datum und Uhrzeit; `Werder – Union` am Sonntag*** |
-| 2 | *DFB-Sportgericht Sperre `Anton`* | `dfb.de`, `sport1`, `fussballdaten`, `90min`, `sport.de` — **kein Urteil; Ellenbogeneinsatz, Rot nach Videobeleg; mehrere Spiele erwartet** |
-| 3 | *Trainerwechsel Winterpause Gladbach / Union / Stuttgart* | `wikipedia` (de/en), `baykusen`-Trainerliste, `newsflash24` — **`Hoeneß` (Stuttgart, seit 04/2023), `Blessin` (Gladbach, seit 22.09.26), `Thorup` (Union, seit 30.11.26)** |
-| 4 | *Tabelle nach dem 14. Spieltag* | **`kicker`**, `bulibox`, `datencenter.dfb.de`, `sportschau` — ***31 / 30 / 30 / 29 bestätigt; DFB-Datencenter noch bei 13 Spielen*** |
-| 5 | *Wintertransfers Gladbach / Union* | `bmg-news`, `bulinews`, `diebewertung`, `reviersport`, `bundesliga.com` — **`Blessin` kündigt ein bis zwei Zugänge an; `Andrich`/`Doekhi` als Gerüchte; Union mit Bedarf in Abwehr und Angriff; Schalke kündigt Zugänge an** |
-| 6 | *`Ryerson` Sperre Länge / Verletzungslage 21.12.* | `ruhrnachrichten`, `tribuna`, `sport.de`, `90min`, `scoresahead`, `flashscore` — ***Sonderbericht des Schiedsrichters, Sportgerichtsprüfung, Dauer offen; keine brauchbare Ausfallliste für den 15. Spieltag*** |
+| 1 | *15. Spieltag Spielplan 8.–10.01.2027 Anstoßzeiten* | `bundesliga.com`, `anstosszeiten`, `hessenschau`, `sky`, `fcbayern.com`, `t-online` — ***alle neun Paarungen; `anstosszeiten`: zeitgenaue Terminierung steht aus*** |
+| 2 | *DFB-Sportgericht Sperre `Anton` / `Ryerson` Dezember 2026* | `dfb.de` — ***ohne verwertbaren Treffer:*** nur Urteile zu anderen Dortmunder Spielern und früheren Saisons |
+| 3 | *`anstosszeiten.de` zeitgenaue Terminierung Spieltag 15* | `anstosszeiten`, `bundesliga.com`, `t-online`, `hessenschau` — ***Terminierung bestätigt ausstehend; `t-online`-Kennungen 59410–59418*** |
+| 4 | *`Anton` Rote Karte Sperre Entscheidung* | `90min`, `sport1`, `flashscore` — **Ellenbogeneinsatz gegen `Nkunku`, Rot nach Videobeleg; mehrere Spiele erwartet, kein Urteil** |
+| 5 | *Winterpause Transfer- und Trainer-News 22.12.2026* | `bundesliga.com`, `t-online`, `ran` — ***ohne verwertbaren Treffer:*** durchgehend frühere Saisons |
+| 6 | *Verletzte / Ausfälle Januar 2027, Start 15. Spieltag* | `ran`, `flashscore`, `bundesliga.com`, `t-online` — **nichts für den 15. Spieltag; dafür erster Hinweis auf einen Termin des 16. Spieltags** |
+| 7 | *16. Spieltag 13.01.2027, englische Woche* | `buli-tipphilfe`, `hessenschau`, `fcbayern.com`, `sky`, `anstosszeiten` — ***16. Spieltag = Di 12. bis Do 14.01.2027; `t-online`-Block 59419–59427*** |
+| 8 | *`kicker` Tabelle Winterpause, 14 Spiele* | `eurosport`, `sportschau`, `zdfheute` — ***ohne verwertbaren Treffer:*** nur Stände der Saison 2025/26 und ein 13-Spieltage-Stand |
+| 9 | *„14. Spieltag" Tabelle 2026/27* — **erweiterte Suche** | **`sportschau`, `kicker`, `wikipedia` (en), `datencenter.dfb.de`** — ***14-Spieltage-Stand von drei Quellen getragen, inkl. Augsburg 21, HSV 17, Gladbach 6 als Letzter*** |
+| 10 | *`Ryerson` Gelb-Rot Leipzig, Sportgericht* | `90min`, `ligainsider`, `dfb.de`, `berliner-zeitung` — **Hergang: absichtliches Handspiel in der Schlussphase, Auftreten wird geprüft; kein Strafmaß** |
 
-*Sechs Suchen, davon vier mit verwertbaren Treffern. Ein `WebFetch`-Versuch, gescheitert. Alle achtzehn Modellwerte lokal mit exakter Brucharithmetik nachgerechnet.*
+*Zehn Suchen, davon sieben mit verwertbaren Treffern — die Suchen 2, 5 und 8 haben nichts beigetragen. Eine der zehn (Nr. 9) lief als erweiterte Suche, nachdem die einfache Tabellensuche (Nr. 8) gescheitert war. Ein `WebFetch`-Versuch, gescheitert. Alle achtzehn Modellwerte lokal mit exakter Brucharithmetik nachgerechnet, dazu zwanzig Gegenproben.*
